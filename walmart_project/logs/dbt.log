@@ -1,0 +1,36 @@
+[0m14:13:19.895989 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711c61089940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711c6337ca50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711c5fbaf9d0>]}
+
+
+============================== 14:13:19.899813 | 5b15c6c6-9a46-49bb-b977-b4688f203838 ==============================
+[0m14:13:19.899813 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:13:19.900556 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'write_json': 'True', 'warn_error': 'None', 'empty': 'False', 'invocation_command': 'dbt ', 'profiles_dir': '/home/tmxcode/Desktop/Data_Project_DBT/walmart_project', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'target_path': 'None', 'hints_enabled': 'True', 'log_path': '/home/tmxcode/Desktop/Data_Project_DBT/walmart_project/logs', 'log_format': 'default', 'log_cache_events': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'partial_parse': 'True', 'fail_fast': 'False', 'use_colors': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'cache_selected_only': 'False', 'quiet': 'False', 'maximum_seed_size_mib': '1'}
+[0m14:13:21.223820 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m14:13:21.224467 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m14:13:21.225009 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m14:13:21.898194 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '5b15c6c6-9a46-49bb-b977-b4688f203838', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711c60db2b10>]}
+[0m14:13:21.973465 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '5b15c6c6-9a46-49bb-b977-b4688f203838', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711c60dd9150>]}
+[0m14:13:21.974412 [info ] [MainThread]: Registered adapter: databricks=1.13.2
+[0m14:13:22.215847 [debug] [MainThread]: checksum: ee80a3227dd07f0b1adbdf801366f7fe3e9c26ef73bf49e047fe3d079ad3df15, vars: {}, profile: walmart_project, target: dev, version: 1.12.8
+[0m14:13:22.331819 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:13:22.332464 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m14:13:22.332949 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:13:22.341908 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.walmart_project.example
+[0m14:13:22.354120 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '5b15c6c6-9a46-49bb-b977-b4688f203838', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711c4915ec50>]}
+[0m14:13:22.618722 [debug] [MainThread]: Wrote artifact WritableManifest to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/manifest.json
+[0m14:13:22.631452 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/semantic_manifest.json
+[0m14:13:22.765694 [debug] [MainThread]: Wrote artifact OsiDocument to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/osi_document.json
+[0m14:13:23.113536 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '5b15c6c6-9a46-49bb-b977-b4688f203838', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711c483d5130>]}
+[0m14:13:23.114168 [info ] [MainThread]: Found 1 model, 789 macros
+[0m14:13:23.115918 [warn ] [MainThread]: [[33mWARNING[0m]: Nothing to do. Try checking your model configs and model specification args
+[0m14:13:23.118378 [debug] [MainThread]: Command end result
+[0m14:13:23.173542 [debug] [MainThread]: Wrote artifact WritableManifest to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/manifest.json
+[0m14:13:23.175916 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/semantic_manifest.json
+[0m14:13:23.178143 [debug] [MainThread]: Wrote artifact OsiDocument to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/osi_document.json
+[0m14:13:23.182014 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/run_results.json
+[0m14:13:23.182919 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": true, "command_wall_clock_time": 3.3972356, "process_in_blocks": "2240", "process_kernel_time": 0.337677, "process_mem_max_rss": "292332", "process_out_blocks": "6128", "process_user_time": 4.532671}
+[0m14:13:23.184034 [debug] [MainThread]: Command `cli build` succeeded at 14:13:23.183861 after 3.40 seconds
+[0m14:13:23.184713 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711c5fb3bd90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711c48e50d70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711c489ad980>]}
+[0m14:13:23.185294 [debug] [MainThread]: Flushing usage events
+[0m14:13:23.398720 [debug] [MainThread]: An error was encountered while trying to flush usage events
