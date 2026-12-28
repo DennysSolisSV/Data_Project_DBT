@@ -37,3 +37,6 @@ tmxcode@tmxcode:~/Desktop/Data_Project_DBT$ source .venv/bin/activate
 
 uv add dbt-core
 uv add dbt-databricks
+
+
+prueba
