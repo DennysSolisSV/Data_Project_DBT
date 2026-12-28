@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+
+walmart_project/profiles.yml
