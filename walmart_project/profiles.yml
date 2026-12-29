@@ -6,7 +6,7 @@ walmart_project:
       http_path: /sql/1.0/warehouses/091930d08f00fad7
       schema: dbt_schema
       threads: 1
-      token: dapi7736e387a627807a692fdba0b25d194d
+      token: dapic7a5fcf9f64c2b115c88309f6377a29e
       type: databricks
   target: dev
 
