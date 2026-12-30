@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="first_name", model=get_where_subquery(ref('employees_t'))) }}

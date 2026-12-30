@@ -1,0 +1,1 @@
+{{ test_greater_than(column_name="price", model=get_where_subquery(ref('products_t'))) }}

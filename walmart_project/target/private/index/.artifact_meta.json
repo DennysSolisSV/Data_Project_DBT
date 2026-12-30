@@ -1,0 +1,21 @@
+{
+  "target_dir": "/home/code/Desktop/dataengineer/Data_Project_DBT/walmart_project/target",
+  "fingerprints": {
+    "run_results.json": {
+      "size": 5751,
+      "modified_secs": 1798596542
+    },
+    "manifest.json": {
+      "size": 901659,
+      "modified_secs": 1798596542
+    },
+    "semantic_manifest.json": {
+      "size": 234,
+      "modified_secs": 1798596515
+    }
+  },
+  "write_source": "DirectWrite",
+  "context_dir": null,
+  "context_fingerprints": {},
+  "source_identity": null
+}

@@ -11,8 +11,7 @@ SELECT
     current_timestamp() AS processed_at
 FROM 
     {{ source('walmart_databricks', 'order_items') }} 
-WHERE 
-    is_active = 'Y'
+
 
 {% if is_incremental() %}
 

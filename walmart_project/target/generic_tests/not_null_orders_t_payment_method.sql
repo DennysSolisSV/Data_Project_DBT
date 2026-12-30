@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="payment_method", model=get_where_subquery(ref('orders_t'))) }}

@@ -10650,3 +10650,2450 @@ having count(*) > 1
 [0m14:13:36.848107 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79fc3f886e10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79fc20d1caa0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79fc20d1c260>]}
 [0m14:13:36.848560 [debug] [MainThread]: Flushing usage events
 [0m14:13:36.963715 [debug] [MainThread]: An error was encountered while trying to flush usage events
+==================== 2026-12-30T01:27:26.502455Z | 01a2c48f-2a19-7501-b80e-e68668d36c4f ====================
+01:27:26.503935 [info ]: dbt 2.0.20
+01:27:26.505332 [info ]: Started loading project
+01:27:26.508700 [info ]: Loading profiles.yml
+01:27:26.537617 [debug]:    Started loading packages
+01:27:26.543130 [debug]:     Loaded [  0.01s] packages
+01:27:26.546500 [info ]: Finished loading project [  0.04s]
+01:27:26.547167 [info ]: Started parsing (9 nodes)
+01:27:26.733459 [debug]:    Started building model nodes
+01:27:26.732967 [debug]: Finished parsing models/silver_t/properties.yml [  0.00s]
+01:27:26.736868 [debug]:   Finished [  0.00s] building model nodes
+01:27:26.738801 [debug]:    Started resolving data tests
+01:27:26.738862 [debug]:   Finished [  0.00s] resolving data tests
+01:27:26.737549 [debug]: Finished parsing models/source/sources.yml [  0.00s]
+01:27:26.754255 [debug]: Finished parsing models/silver_t/customers_t.sql [  0.01s]
+01:27:26.768244 [debug]:    Started building model nodes
+01:27:26.768308 [debug]:   Finished [  0.00s] building model nodes
+01:27:26.768900 [debug]:    Started resolving data tests
+01:27:26.768962 [debug]:   Finished [  0.00s] resolving data tests
+01:27:26.769378 [debug]:    Started building model nodes
+01:27:26.769421 [debug]:   Finished [  0.00s] building model nodes
+01:27:26.775298 [debug]:    Started resolving data tests
+01:27:26.775369 [debug]:   Finished [  0.00s] resolving data tests
+01:27:26.776280 [debug]: Finished parsing models/silver_t/employees_t.sql [  0.02s]
+01:27:26.785603 [debug]: Finished parsing models/silver_t/order_items_t.sql [  0.01s]
+01:27:26.797271 [debug]: Finished parsing models/silver_t/orders_t.sql [  0.01s]
+01:27:26.800567 [debug]: Finished parsing models/silver_t/products_t.sql [  0.00s]
+01:27:26.812290 [debug]: Finished parsing models/silver_t/stores_t.sql [  0.00s]
+01:27:26.813237 [debug]: Finished parsing models/source/test.sql [  0.00s]
+01:27:26.816262 [debug]:    Started building model nodes
+01:27:26.860613 [debug]:   Finished [  0.04s] building model nodes
+01:27:26.879494 [debug]:    Started resolving data tests
+01:27:26.889285 [debug]: Finished parsing target/generic_tests/not_null_employees_t_employee_id.sql [  0.01s]
+01:27:26.891646 [debug]: Finished parsing target/generic_tests/unique_employees_t_employee_id.sql [  0.00s]
+01:27:26.892774 [debug]: Finished parsing target/generic_tests/not_null_employees_t_first_name.sql [  0.00s]
+01:27:26.900815 [debug]: Finished parsing target/generic_tests/not_null_employees_t_last_name.sql [  0.01s]
+01:27:26.901819 [debug]: Finished parsing target/generic_tests/not_null_orders_t_order_id.sql [  0.00s]
+01:27:26.904107 [debug]: Finished parsing target/generic_tests/unique_orders_t_order_id.sql [  0.00s]
+01:27:26.908379 [debug]: Finished parsing target/generic_tests/not_null_orders_t_payment_method.sql [  0.00s]
+01:27:26.909515 [debug]: Finished parsing target/generic_tests/not_null_orders_t_total_amount.sql [  0.00s]
+01:27:26.918718 [debug]: Finished parsing target/generic_tests/greater_than_orders_t_total_amount.sql [  0.00s]
+01:27:26.923357 [debug]: Finished parsing target/generic_tests/not_null_products_t_price.sql [  0.00s]
+01:27:26.924304 [debug]: Finished parsing target/generic_tests/greater_than_products_t_price.sql [  0.00s]
+01:27:26.925099 [debug]: Finished parsing target/generic_tests/not_null_products_t_product_id.sql [  0.00s]
+01:27:26.925822 [debug]: Finished parsing target/generic_tests/unique_products_t_product_id.sql [  0.00s]
+01:27:26.926935 [debug]: Finished parsing target/generic_tests/not_null_products_t_product_name.sql [  0.00s]
+01:27:26.931729 [debug]:   Finished [  0.05s] resolving data tests
+01:27:26.932991 [debug]:    Started typechecking macros
+01:27:27.548392 [debug]:   Finished [  0.62s] typechecking macros
+01:27:27.551447 [info ]: Finished parsing [  1.00s] (9 nodes, 0 skipped, 0 errors)
+01:27:27.555019 [info ]: Started scheduling
+01:27:27.555472 [info ]: Finished scheduling [  0.00s]
+01:27:27.562997 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "walmart", schema: "silver_t", table: "employees_t" }) and interval: None
+01:27:27.563052 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "walmart", schema: "silver_t", table: "products_t" }) and interval: None
+01:27:27.563076 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "walmart", schema: "silver_t", table: "orders_t" }) and interval: None
+01:27:27.577494 [info ]: Started building task graph
+01:27:27.579651 [info ]: Finished building task graph [  0.00s]
+01:27:27.595771 [info ]: Started rendering (14 nodes)
+01:27:27.596277 [info ]: Started test dbt_test__audit.unique_products_t_product_id
+01:27:27.596350 [debug]: Started rendering test dbt_test__audit.unique_products_t_product_id
+01:27:27.597085 [info ]: Started test dbt_test__audit.unique_orders_t_order_id
+01:27:27.597524 [debug]: Started rendering test dbt_test__audit.unique_orders_t_order_id
+01:27:27.597564 [info ]: Started test dbt_test__audit.unique_employees_t_employee_id
+01:27:27.597587 [debug]: Started rendering test dbt_test__audit.unique_employees_t_employee_id
+01:27:27.597621 [info ]: Started test dbt_test__audit.not_null_products_t_product_name
+01:27:27.597642 [debug]: Started rendering test dbt_test__audit.not_null_products_t_product_name
+01:27:27.597891 [info ]: Started test dbt_test__audit.not_null_products_t_product_id
+01:27:27.597927 [debug]: Started rendering test dbt_test__audit.not_null_products_t_product_id
+01:27:27.597959 [info ]: Started test dbt_test__audit.not_null_products_t_price
+01:27:27.597980 [debug]: Started rendering test dbt_test__audit.not_null_products_t_price
+01:27:27.598004 [info ]: Started test dbt_test__audit.not_null_orders_t_total_amount
+01:27:27.598017 [debug]: Started rendering test dbt_test__audit.not_null_orders_t_total_amount
+01:27:27.598080 [info ]: Started test dbt_test__audit.not_null_orders_t_payment_method
+01:27:27.598093 [debug]: Started rendering test dbt_test__audit.not_null_orders_t_payment_method
+01:27:27.598129 [info ]: Started test dbt_test__audit.not_null_orders_t_order_id
+01:27:27.598150 [debug]: Started rendering test dbt_test__audit.not_null_orders_t_order_id
+01:27:27.598183 [info ]: Started test dbt_test__audit.not_null_employees_t_last_name
+01:27:27.598205 [debug]: Started rendering test dbt_test__audit.not_null_employees_t_last_name
+01:27:27.598237 [info ]: Started test dbt_test__audit.not_null_employees_t_first_name
+01:27:27.598250 [debug]: Started rendering test dbt_test__audit.not_null_employees_t_first_name
+01:27:27.598295 [info ]: Started test dbt_test__audit.not_null_employees_t_employee_id
+01:27:27.598308 [debug]: Started rendering test dbt_test__audit.not_null_employees_t_employee_id
+01:27:27.598347 [info ]: Started test dbt_test__audit.greater_than_products_t_price
+01:27:27.598375 [debug]: Started rendering test dbt_test__audit.greater_than_products_t_price
+01:27:27.598413 [info ]: Started test dbt_test__audit.greater_than_orders_t_total_amount
+01:27:27.598426 [debug]: Started rendering test dbt_test__audit.greater_than_orders_t_total_amount
+01:27:27.608506 [debug]: Compiled SQL for node test.walmart_project.unique_products_t_product_id.df1897612f at target/compiled/walmart_project/target/generic_tests/unique_products_t_product_id.sql
+01:27:27.609513 [debug]: Finished rendering [  0.01s] test dbt_test__audit.unique_products_t_product_id [success]
+01:27:27.609869 [info ]: Started analyzing (14 nodes)
+01:27:27.610070 [debug]: Started analyzing test dbt_test__audit.unique_products_t_product_id
+01:27:27.613725 [debug]: Compiled SQL for node test.walmart_project.unique_orders_t_order_id.2d8d10a28b at target/compiled/walmart_project/target/generic_tests/unique_orders_t_order_id.sql
+01:27:27.614740 [debug]: Compiled SQL for node test.walmart_project.unique_employees_t_employee_id.b1107b6654 at target/compiled/walmart_project/target/generic_tests/unique_employees_t_employee_id.sql
+01:27:27.622127 [debug]: Compiled SQL for node test.walmart_project.not_null_products_t_product_name.83672bbfbd at target/compiled/walmart_project/target/generic_tests/not_null_products_t_product_name.sql
+01:27:27.629274 [debug]: Compiled SQL for node test.walmart_project.not_null_products_t_product_id.ce54de85ec at target/compiled/walmart_project/target/generic_tests/not_null_products_t_product_id.sql
+01:27:27.633714 [debug]: Compiled SQL for node test.walmart_project.not_null_products_t_price.1039e9eb74 at target/compiled/walmart_project/target/generic_tests/not_null_products_t_price.sql
+01:27:27.634634 [debug]: Compiled SQL for node test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba at target/compiled/walmart_project/target/generic_tests/not_null_orders_t_total_amount.sql
+01:27:27.638759 [debug]: Compiled SQL for node test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2 at target/compiled/walmart_project/target/generic_tests/not_null_orders_t_payment_method.sql
+01:27:27.647025 [debug]: Compiled SQL for node test.walmart_project.not_null_orders_t_order_id.b12105be37 at target/compiled/walmart_project/target/generic_tests/not_null_orders_t_order_id.sql
+01:27:27.649996 [debug]: Compiled SQL for node test.walmart_project.not_null_employees_t_last_name.365c3f1d8c at target/compiled/walmart_project/target/generic_tests/not_null_employees_t_last_name.sql
+01:27:27.655027 [debug]: Compiled SQL for node test.walmart_project.not_null_employees_t_first_name.b40d9bc240 at target/compiled/walmart_project/target/generic_tests/not_null_employees_t_first_name.sql
+01:27:27.659160 [debug]: Compiled SQL for node test.walmart_project.not_null_employees_t_employee_id.f8f9467a05 at target/compiled/walmart_project/target/generic_tests/not_null_employees_t_employee_id.sql
+01:27:27.660021 [debug]: Compiled SQL for node test.walmart_project.greater_than_products_t_price.4c1c38b750 at target/compiled/walmart_project/target/generic_tests/greater_than_products_t_price.sql
+01:27:27.661637 [debug]: Compiled SQL for node test.walmart_project.greater_than_orders_t_total_amount.68f650d56e at target/compiled/walmart_project/target/generic_tests/greater_than_orders_t_total_amount.sql
+01:27:27.674920 [debug]: Finished analyzing [  0.06s] test dbt_test__audit.unique_products_t_product_id [success]
+01:27:27.675258 [info ]: Started running (14 nodes)
+01:27:27.675364 [info ]: Started running test dbt_test__audit.unique_products_t_product_id
+01:27:27.677045 [debug]: Finished rendering [  0.08s] test dbt_test__audit.unique_orders_t_order_id [success]
+01:27:27.677364 [debug]: Started analyzing test dbt_test__audit.unique_orders_t_order_id
+01:27:27.677478 [debug]: Finished rendering [  0.08s] test dbt_test__audit.unique_employees_t_employee_id [success]
+01:27:27.679819 [debug]: Started analyzing test dbt_test__audit.unique_employees_t_employee_id
+01:27:27.680469 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.unique_orders_t_order_id [success]
+01:27:27.683911 [info ]: Started running test dbt_test__audit.unique_orders_t_order_id
+01:27:27.684016 [debug]: Finished rendering [  0.09s] test dbt_test__audit.not_null_products_t_product_name [success]
+01:27:27.684477 [debug]: Started analyzing test dbt_test__audit.not_null_products_t_product_name
+01:27:27.686262 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.unique_employees_t_employee_id [success]
+01:27:27.686382 [info ]: Started running test dbt_test__audit.unique_employees_t_employee_id
+01:27:27.686451 [debug]: Finished rendering [  0.09s] test dbt_test__audit.not_null_products_t_product_id [success]
+01:27:27.686542 [debug]: Started analyzing test dbt_test__audit.not_null_products_t_product_id
+01:27:27.689358 [debug]: Writing runtime sql for node "test.walmart_project.unique_products_t_product_id.df1897612f"
+01:27:27.686616 [debug]: Finished rendering [  0.09s] test dbt_test__audit.not_null_products_t_price [success]
+01:27:27.689719 [debug]: Started analyzing test dbt_test__audit.not_null_products_t_price
+01:27:27.694827 [debug]: Databricks driver resolved: databricks 0.21.0.dev+dbt0.21.15
+01:27:27.692078 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.not_null_products_t_product_name [success]
+01:27:27.696784 [info ]: Started running test dbt_test__audit.not_null_products_t_product_name
+01:27:27.696882 [debug]: Finished rendering [  0.10s] test dbt_test__audit.not_null_orders_t_total_amount [success]
+01:27:27.697189 [debug]: Started analyzing test dbt_test__audit.not_null_orders_t_total_amount
+01:27:27.697308 [debug]: Finished rendering [  0.10s] test dbt_test__audit.not_null_orders_t_payment_method [success]
+01:27:27.697398 [debug]: Started analyzing test dbt_test__audit.not_null_orders_t_payment_method
+01:27:27.697599 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.not_null_products_t_product_id [success]
+01:27:27.700418 [info ]: Started running test dbt_test__audit.not_null_products_t_product_id
+01:27:27.700739 [debug]: Finished rendering [  0.10s] test dbt_test__audit.not_null_orders_t_order_id [success]
+01:27:27.700840 [debug]: Started analyzing test dbt_test__audit.not_null_orders_t_order_id
+01:27:27.701138 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.not_null_products_t_price [success]
+01:27:27.701239 [info ]: Started running test dbt_test__audit.not_null_products_t_price
+01:27:27.701278 [debug]: Finished rendering [  0.10s] test dbt_test__audit.not_null_employees_t_last_name [success]
+01:27:27.701351 [debug]: Started analyzing test dbt_test__audit.not_null_employees_t_last_name
+01:27:27.701436 [debug]: Finished rendering [  0.10s] test dbt_test__audit.not_null_employees_t_first_name [success]
+01:27:27.701522 [debug]: Started analyzing test dbt_test__audit.not_null_employees_t_first_name
+01:27:27.701753 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_orders_t_total_amount [success]
+01:27:27.701843 [info ]: Started running test dbt_test__audit.not_null_orders_t_total_amount
+01:27:27.701886 [debug]: Finished rendering [  0.10s] test dbt_test__audit.not_null_employees_t_employee_id [success]
+01:27:27.701957 [debug]: Started analyzing test dbt_test__audit.not_null_employees_t_employee_id
+01:27:27.702078 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_orders_t_payment_method [success]
+01:27:27.702150 [info ]: Started running test dbt_test__audit.not_null_orders_t_payment_method
+01:27:27.702185 [debug]: Finished rendering [  0.10s] test dbt_test__audit.greater_than_products_t_price [success]
+01:27:27.702255 [debug]: Started analyzing test dbt_test__audit.greater_than_products_t_price
+01:27:27.702321 [debug]: Finished rendering [  0.10s] test dbt_test__audit.greater_than_orders_t_total_amount [success]
+01:27:27.702376 [info ]: Finished rendering [  0.11s] (14 nodes, 0 skipped, 0 errors)
+01:27:27.705073 [debug]: Started analyzing test dbt_test__audit.greater_than_orders_t_total_amount
+01:27:27.706241 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.not_null_orders_t_order_id [success]
+01:27:27.706349 [info ]: Started running test dbt_test__audit.not_null_orders_t_order_id
+01:27:27.707123 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.not_null_employees_t_last_name [success]
+01:27:27.707224 [info ]: Started running test dbt_test__audit.not_null_employees_t_last_name
+01:27:27.707508 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.not_null_employees_t_first_name [success]
+01:27:27.707599 [info ]: Started running test dbt_test__audit.not_null_employees_t_first_name
+01:27:27.708474 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.not_null_employees_t_employee_id [success]
+01:27:27.708583 [info ]: Started running test dbt_test__audit.not_null_employees_t_employee_id
+01:27:27.709262 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.greater_than_products_t_price [success]
+01:27:27.709864 [info ]: Started running test dbt_test__audit.greater_than_products_t_price
+01:27:27.710266 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.greater_than_orders_t_total_amount [success]
+01:27:27.710326 [info ]: Finished analyzing [  0.10s] (14 nodes, 0 skipped, 0 errors)
+01:27:27.710572 [info ]: Started running test dbt_test__audit.greater_than_orders_t_total_amount
+01:27:27.739264 [debug]: Started thread pool wait
+01:27:27.748517 [debug]: Started thread pool wait
+01:27:27.754928 [debug]: Started thread pool wait
+01:27:27.754989 [debug]: Started thread pool wait
+01:27:27.758198 [debug]: Started thread pool wait
+01:27:27.758254 [debug]: Started thread pool wait
+01:27:27.760972 [debug]: Started thread pool wait
+01:27:27.762744 [debug]: Started thread pool wait
+01:27:27.762793 [debug]: Started thread pool wait
+01:27:27.762813 [debug]: Started thread pool wait
+01:27:27.762870 [debug]: Started thread pool wait
+01:27:27.762891 [debug]: Started thread pool wait
+01:27:27.762911 [debug]: Started thread pool wait
+01:27:32.695060 [debug]: create_debug_span(...).entered() took 71.601µs
+01:27:35.552915 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.855493154s
+01:27:35.554313 [debug]: reader.schema() took 13.901µs
+01:27:35.561811 [debug]: batch-consume loop (for res in reader) took 7.395766ms
+01:27:35.566145 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.868858654s
+01:27:35.566943 [debug]: concat_batches + normalize_result_column_names took 548.313µs
+01:27:35.567162 [debug]: record_current_span_status_from_attrs took 13.4µs
+01:27:35.567538 [debug]: Query executed on node test.walmart_project.unique_products_t_product_id.df1897612f:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-2a19-7501-b80e-e68668d36c4f", "node_id": "test.walmart_project.unique_products_t_product_id.df1897612f", "profile_name": "walmart_project", "target_name": "dev"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    product_id as unique_field,
+    count(*) as n_records
+
+from `walmart`.`silver_t`.`products_t`
+where product_id is not null
+group by product_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+01:27:35.567593 [debug]: drop(query_span_guard) (span exit/export) took 59.202µs
+01:27:35.568388 [debug]: Finished thread pool wait [  7.83s]
+01:27:35.569295 [info ]: Finished running [  7.89s] test dbt_test__audit.unique_products_t_product_id [pass]
+01:27:35.570083 [debug]: Writing runtime sql for node "test.walmart_project.unique_orders_t_order_id.2d8d10a28b"
+01:27:35.569934 [info ]:     Passed test  unique_products_t_product_id [1 of 14 in 7.97s]
+01:27:35.572076 [debug]: create_debug_span(...).entered() took 26.5µs
+01:27:36.349252 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 776.726352ms
+01:27:36.349880 [debug]: reader.schema() took 6.9µs
+01:27:36.355712 [debug]: batch-consume loop (for res in reader) took 5.383021ms
+01:27:36.357624 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 785.13744ms
+01:27:36.357769 [debug]: concat_batches + normalize_result_column_names took 12.5µs
+01:27:36.357812 [debug]: record_current_span_status_from_attrs took 11.9µs
+01:27:36.357844 [debug]: Query executed on node test.walmart_project.unique_orders_t_order_id.2d8d10a28b:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-2a19-7501-b80e-e68668d36c4f", "node_id": "test.walmart_project.unique_orders_t_order_id.2d8d10a28b", "profile_name": "walmart_project", "target_name": "dev"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    order_id as unique_field,
+    count(*) as n_records
+
+from `walmart`.`silver_t`.`orders_t`
+where order_id is not null
+group by order_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+01:27:36.358423 [debug]: drop(query_span_guard) (span exit/export) took 581.713µs
+01:27:36.359993 [debug]: Finished thread pool wait [  8.61s]
+01:27:36.359728 [info ]: Finished running [  0.85s] test dbt_test__audit.unique_orders_t_order_id [pass]
+01:27:36.360775 [info ]:     Passed test  unique_orders_t_order_id [2 of 14 in 0.93s]
+01:27:36.363294 [debug]: Writing runtime sql for node "test.walmart_project.unique_employees_t_employee_id.b1107b6654"
+01:27:36.364866 [debug]: create_debug_span(...).entered() took 25.3µs
+01:27:37.002957 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 637.640714ms
+01:27:37.003855 [debug]: reader.schema() took 7.2µs
+01:27:37.008012 [debug]: batch-consume loop (for res in reader) took 4.084491ms
+01:27:37.011741 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 646.459211ms
+01:27:37.011956 [debug]: concat_batches + normalize_result_column_names took 12.9µs
+01:27:37.012526 [debug]: record_current_span_status_from_attrs took 18µs
+01:27:37.012598 [debug]: Query executed on node test.walmart_project.unique_employees_t_employee_id.b1107b6654:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-2a19-7501-b80e-e68668d36c4f", "node_id": "test.walmart_project.unique_employees_t_employee_id.b1107b6654", "profile_name": "walmart_project", "target_name": "dev"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    employee_id as unique_field,
+    count(*) as n_records
+
+from `walmart`.`silver_t`.`employees_t`
+where employee_id is not null
+group by employee_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+01:27:37.013259 [debug]: drop(query_span_guard) (span exit/export) took 668.015µs
+01:27:37.013936 [debug]: Finished thread pool wait [  9.26s]
+01:27:37.015887 [debug]: Writing runtime sql for node "test.walmart_project.not_null_products_t_product_name.83672bbfbd"
+01:27:37.015610 [info ]: Finished running [  0.72s] test dbt_test__audit.unique_employees_t_employee_id [pass]
+01:27:37.017413 [debug]: create_debug_span(...).entered() took 28.8µs
+01:27:37.016779 [info ]:     Passed test  unique_employees_t_employee_id [3 of 14 in 0.80s]
+01:27:37.487324 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 469.809028ms
+01:27:37.487421 [debug]: reader.schema() took 7µs
+01:27:37.491378 [debug]: batch-consume loop (for res in reader) took 3.915287ms
+01:27:37.494356 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 476.877887ms
+01:27:37.494427 [debug]: concat_batches + normalize_result_column_names took 12.2µs
+01:27:37.494469 [debug]: record_current_span_status_from_attrs took 11.401µs
+01:27:37.494526 [debug]: Query executed on node test.walmart_project.not_null_products_t_product_name.83672bbfbd:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-2a19-7501-b80e-e68668d36c4f", "node_id": "test.walmart_project.not_null_products_t_product_name.83672bbfbd", "profile_name": "walmart_project", "target_name": "dev"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select product_name
+from `walmart`.`silver_t`.`products_t`
+where product_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+01:27:37.494898 [debug]: drop(query_span_guard) (span exit/export) took 374.608µs
+01:27:37.495486 [debug]: Finished thread pool wait [  9.74s]
+01:27:37.497097 [debug]: Writing runtime sql for node "test.walmart_project.not_null_products_t_product_id.ce54de85ec"
+01:27:37.495859 [info ]: Finished running [  0.54s] test dbt_test__audit.not_null_products_t_product_name [pass]
+01:27:37.498647 [debug]: create_debug_span(...).entered() took 27.001µs
+01:27:37.497584 [info ]:     Passed test  not_null_products_t_product_name [4 of 14 in 0.63s]
+01:27:37.815401 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 316.601694ms
+01:27:37.815479 [debug]: reader.schema() took 6.5µs
+01:27:37.820024 [debug]: batch-consume loop (for res in reader) took 4.498201ms
+01:27:37.822847 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 324.083562ms
+01:27:37.822951 [debug]: concat_batches + normalize_result_column_names took 13.3µs
+01:27:37.822992 [debug]: record_current_span_status_from_attrs took 11.5µs
+01:27:37.823026 [debug]: Query executed on node test.walmart_project.not_null_products_t_product_id.ce54de85ec:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-2a19-7501-b80e-e68668d36c4f", "node_id": "test.walmart_project.not_null_products_t_product_id.ce54de85ec", "profile_name": "walmart_project", "target_name": "dev"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select product_id
+from `walmart`.`silver_t`.`products_t`
+where product_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+01:27:37.823442 [debug]: drop(query_span_guard) (span exit/export) took 418.609µs
+01:27:37.824194 [debug]: Finished thread pool wait [ 10.07s]
+01:27:37.825543 [info ]: Finished running [  0.39s] test dbt_test__audit.not_null_products_t_product_id [pass]
+01:27:37.826432 [debug]: Writing runtime sql for node "test.walmart_project.not_null_products_t_price.1039e9eb74"
+01:27:37.826771 [info ]:     Passed test  not_null_products_t_product_id [5 of 14 in 0.48s]
+01:27:37.827897 [debug]: create_debug_span(...).entered() took 25.801µs
+01:27:38.154603 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 326.604613ms
+01:27:38.155510 [debug]: reader.schema() took 11.7µs
+01:27:38.161950 [debug]: batch-consume loop (for res in reader) took 6.360243ms
+01:27:38.165653 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 337.704162ms
+01:27:38.165762 [debug]: concat_batches + normalize_result_column_names took 12.7µs
+01:27:38.165803 [debug]: record_current_span_status_from_attrs took 11µs
+01:27:38.165872 [debug]: Query executed on node test.walmart_project.not_null_products_t_price.1039e9eb74:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-2a19-7501-b80e-e68668d36c4f", "node_id": "test.walmart_project.not_null_products_t_price.1039e9eb74", "profile_name": "walmart_project", "target_name": "dev"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select price
+from `walmart`.`silver_t`.`products_t`
+where price is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+01:27:38.165927 [debug]: drop(query_span_guard) (span exit/export) took 58.601µs
+01:27:38.166495 [debug]: Finished thread pool wait [ 10.41s]
+01:27:38.167922 [info ]: Finished running [  0.40s] test dbt_test__audit.not_null_products_t_price [pass]
+01:27:38.168232 [info ]:     Passed test  not_null_products_t_price [6 of 14 in 0.50s]
+01:27:38.169535 [debug]: Writing runtime sql for node "test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba"
+01:27:38.170607 [debug]: create_debug_span(...).entered() took 27.401µs
+01:27:38.483287 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 312.48409ms
+01:27:38.483404 [debug]: reader.schema() took 10.4µs
+01:27:38.490734 [debug]: batch-consume loop (for res in reader) took 7.216061ms
+01:27:38.492970 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 322.23601ms
+01:27:38.493050 [debug]: concat_batches + normalize_result_column_names took 12.701µs
+01:27:38.493098 [debug]: record_current_span_status_from_attrs took 11.501µs
+01:27:38.493163 [debug]: Query executed on node test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-2a19-7501-b80e-e68668d36c4f", "node_id": "test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba", "profile_name": "walmart_project", "target_name": "dev"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select total_amount
+from `walmart`.`silver_t`.`orders_t`
+where total_amount is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+01:27:38.493221 [debug]: drop(query_span_guard) (span exit/export) took 60.701µs
+01:27:38.494057 [info ]: Finished running [  0.38s] test dbt_test__audit.not_null_orders_t_total_amount [pass]
+01:27:38.494435 [info ]:     Passed test  not_null_orders_t_total_amount [7 of 14 in 0.49s]
+01:27:38.494938 [debug]: Finished thread pool wait [ 10.73s]
+01:27:38.497038 [debug]: Writing runtime sql for node "test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2"
+01:27:38.498424 [debug]: create_debug_span(...).entered() took 27.001µs
+01:27:38.795085 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 296.548534ms
+01:27:38.795199 [debug]: reader.schema() took 6.8µs
+01:27:38.801301 [debug]: batch-consume loop (for res in reader) took 6.066936ms
+01:27:38.805533 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 307.043669ms
+01:27:38.805625 [debug]: concat_batches + normalize_result_column_names took 14.201µs
+01:27:38.805706 [debug]: record_current_span_status_from_attrs took 14.701µs
+01:27:38.805761 [debug]: Query executed on node test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-2a19-7501-b80e-e68668d36c4f", "node_id": "test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2", "profile_name": "walmart_project", "target_name": "dev"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select payment_method
+from `walmart`.`silver_t`.`orders_t`
+where payment_method is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+01:27:38.805818 [debug]: drop(query_span_guard) (span exit/export) took 81.902µs
+01:27:38.806455 [debug]: Finished thread pool wait [ 11.04s]
+01:27:38.808314 [info ]: Finished running [  0.37s] test dbt_test__audit.not_null_orders_t_payment_method [pass]
+01:27:38.808602 [info ]:     Passed test  not_null_orders_t_payment_method [8 of 14 in 0.48s]
+01:27:38.809440 [debug]: Writing runtime sql for node "test.walmart_project.not_null_orders_t_order_id.b12105be37"
+01:27:38.810996 [debug]: create_debug_span(...).entered() took 68.102µs
+01:27:39.110956 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 299.810104ms
+01:27:39.111035 [debug]: reader.schema() took 6.6µs
+01:27:39.135975 [debug]: batch-consume loop (for res in reader) took 24.884256ms
+01:27:39.144809 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 333.735261ms
+01:27:39.144890 [debug]: concat_batches + normalize_result_column_names took 14µs
+01:27:39.144933 [debug]: record_current_span_status_from_attrs took 11.801µs
+01:27:39.145007 [debug]: Query executed on node test.walmart_project.not_null_orders_t_order_id.b12105be37:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-2a19-7501-b80e-e68668d36c4f", "node_id": "test.walmart_project.not_null_orders_t_order_id.b12105be37", "profile_name": "walmart_project", "target_name": "dev"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from `walmart`.`silver_t`.`orders_t`
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+01:27:39.145078 [debug]: drop(query_span_guard) (span exit/export) took 113.502µs
+01:27:39.145645 [debug]: Finished thread pool wait [ 11.38s]
+01:27:39.147078 [info ]: Finished running [  0.40s] test dbt_test__audit.not_null_orders_t_order_id [pass]
+01:27:39.147361 [info ]:     Passed test  not_null_orders_t_order_id [9 of 14 in 0.50s]
+01:27:39.154180 [debug]: Writing runtime sql for node "test.walmart_project.not_null_employees_t_last_name.365c3f1d8c"
+01:27:39.155370 [debug]: create_debug_span(...).entered() took 30µs
+01:27:39.526810 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 371.328394ms
+01:27:39.526904 [debug]: reader.schema() took 6.501µs
+01:27:39.530272 [debug]: batch-consume loop (for res in reader) took 3.326774ms
+01:27:39.533208 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 377.705036ms
+01:27:39.533288 [debug]: concat_batches + normalize_result_column_names took 12.3µs
+01:27:39.533330 [debug]: record_current_span_status_from_attrs took 11.601µs
+01:27:39.533729 [debug]: Query executed on node test.walmart_project.not_null_employees_t_last_name.365c3f1d8c:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-2a19-7501-b80e-e68668d36c4f", "node_id": "test.walmart_project.not_null_employees_t_last_name.365c3f1d8c", "profile_name": "walmart_project", "target_name": "dev"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select last_name
+from `walmart`.`silver_t`.`employees_t`
+where last_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+01:27:39.533783 [debug]: drop(query_span_guard) (span exit/export) took 58.3µs
+01:27:39.534622 [debug]: Finished thread pool wait [ 11.77s]
+01:27:39.534928 [info ]: Finished running [  0.45s] test dbt_test__audit.not_null_employees_t_last_name [pass]
+01:27:39.536357 [debug]: Writing runtime sql for node "test.walmart_project.not_null_employees_t_first_name.b40d9bc240"
+01:27:39.536042 [info ]:     Passed test  not_null_employees_t_last_name [10 of 14 in 0.55s]
+01:27:39.538088 [debug]: create_debug_span(...).entered() took 26.301µs
+01:27:40.236091 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 697.903879ms
+01:27:40.236199 [debug]: reader.schema() took 6.201µs
+01:27:40.247429 [debug]: batch-consume loop (for res in reader) took 11.18265ms
+01:27:40.254035 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 715.87608ms
+01:27:40.254115 [debug]: concat_batches + normalize_result_column_names took 14.5µs
+01:27:40.254158 [debug]: record_current_span_status_from_attrs took 11.7µs
+01:27:40.254192 [debug]: Query executed on node test.walmart_project.not_null_employees_t_first_name.b40d9bc240:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-2a19-7501-b80e-e68668d36c4f", "node_id": "test.walmart_project.not_null_employees_t_first_name.b40d9bc240", "profile_name": "walmart_project", "target_name": "dev"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select first_name
+from `walmart`.`silver_t`.`employees_t`
+where first_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+01:27:40.254267 [debug]: drop(query_span_guard) (span exit/export) took 79.201µs
+01:27:40.254929 [debug]: Finished thread pool wait [ 12.49s]
+01:27:40.259865 [info ]: Finished running [  0.78s] test dbt_test__audit.not_null_employees_t_first_name [pass]
+01:27:40.260119 [info ]:     Passed test  not_null_employees_t_first_name [11 of 14 in 0.89s]
+01:27:40.262250 [debug]: Writing runtime sql for node "test.walmart_project.not_null_employees_t_employee_id.f8f9467a05"
+01:27:40.263946 [debug]: create_debug_span(...).entered() took 28.1µs
+01:27:40.549409 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 285.342062ms
+01:27:40.549538 [debug]: reader.schema() took 11.3µs
+01:27:40.558497 [debug]: batch-consume loop (for res in reader) took 8.891398ms
+01:27:40.563102 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 299.090969ms
+01:27:40.563185 [debug]: concat_batches + normalize_result_column_names took 14.501µs
+01:27:40.563233 [debug]: record_current_span_status_from_attrs took 12.7µs
+01:27:40.563284 [debug]: Query executed on node test.walmart_project.not_null_employees_t_employee_id.f8f9467a05:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-2a19-7501-b80e-e68668d36c4f", "node_id": "test.walmart_project.not_null_employees_t_employee_id.f8f9467a05", "profile_name": "walmart_project", "target_name": "dev"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select employee_id
+from `walmart`.`silver_t`.`employees_t`
+where employee_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+01:27:40.564066 [debug]: drop(query_span_guard) (span exit/export) took 797.218µs
+01:27:40.564736 [debug]: Finished thread pool wait [ 12.80s]
+01:27:40.565202 [info ]: Finished running [  0.36s] test dbt_test__audit.not_null_employees_t_employee_id [pass]
+01:27:40.566253 [info ]:     Passed test  not_null_employees_t_employee_id [12 of 14 in 0.47s]
+01:27:40.568242 [debug]: Writing runtime sql for node "test.walmart_project.greater_than_products_t_price.4c1c38b750"
+01:27:40.569512 [debug]: create_debug_span(...).entered() took 26.401µs
+01:27:41.337498 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 767.88331ms
+01:27:41.339128 [debug]: reader.schema() took 9.1µs
+01:27:41.343221 [debug]: batch-consume loop (for res in reader) took 3.982289ms
+01:27:41.348076 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 778.495746ms
+01:27:41.348158 [debug]: concat_batches + normalize_result_column_names took 16.401µs
+01:27:41.348223 [debug]: record_current_span_status_from_attrs took 14.001µs
+01:27:41.348273 [debug]: Query executed on node test.walmart_project.greater_than_products_t_price.4c1c38b750:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-2a19-7501-b80e-e68668d36c4f", "node_id": "test.walmart_project.greater_than_products_t_price.4c1c38b750", "profile_name": "walmart_project", "target_name": "dev"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+
+select *
+from `walmart`.`silver_t`.`products_t`
+where price <= 0
+
+
+  
+  
+      
+    ) dbt_internal_test
+01:27:41.348380 [debug]: drop(query_span_guard) (span exit/export) took 112.103µs
+01:27:41.350326 [debug]: Finished thread pool wait [ 13.59s]
+01:27:41.350784 [info ]: Finished running [  0.84s] test dbt_test__audit.greater_than_products_t_price [pass]
+01:27:41.351929 [debug]: Writing runtime sql for node "test.walmart_project.greater_than_orders_t_total_amount.68f650d56e"
+01:27:41.351755 [info ]:     Passed test  greater_than_products_t_price [13 of 14 in 0.95s]
+01:27:41.353223 [debug]: create_debug_span(...).entered() took 25µs
+01:27:41.666613 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 313.231073ms
+01:27:41.666855 [debug]: reader.schema() took 11.5µs
+01:27:41.673275 [debug]: batch-consume loop (for res in reader) took 6.352642ms
+01:27:41.677801 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 324.513024ms
+01:27:41.677878 [debug]: concat_batches + normalize_result_column_names took 13.801µs
+01:27:41.677925 [debug]: record_current_span_status_from_attrs took 11.6µs
+01:27:41.678218 [debug]: Query executed on node test.walmart_project.greater_than_orders_t_total_amount.68f650d56e:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-2a19-7501-b80e-e68668d36c4f", "node_id": "test.walmart_project.greater_than_orders_t_total_amount.68f650d56e", "profile_name": "walmart_project", "target_name": "dev"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+
+select *
+from `walmart`.`silver_t`.`orders_t`
+where total_amount <= 0
+
+
+  
+  
+      
+    ) dbt_internal_test
+01:27:41.678273 [debug]: drop(query_span_guard) (span exit/export) took 58.601µs
+01:27:41.679533 [info ]: Finished running [  0.38s] test dbt_test__audit.greater_than_orders_t_total_amount [pass]
+01:27:41.680712 [info ]: Finished running [ 14.01s] (14 nodes, 0 skipped, 0 errors)
+01:27:41.681602 [info ]:     Passed test  greater_than_orders_t_total_amount [14 of 14 in 0.49s]
+01:27:42.199640 [info ]: 
+==================== Execution Summary =====================
+Finished 'test' successfully for target 'dev' [15.7s]
+Processed: 14 tests
+Summary: 14 total | 14 success
+==================== 2026-12-30T01:27:54.510171Z | 01a2c48f-9780-7260-8644-a7cedfb18120 ====================
+01:27:54.511367 [info ]: dbt 2.0.20
+01:27:54.516270 [info ]: Started loading project
+01:27:54.521907 [info ]: Loading profiles.yml
+01:27:54.582774 [debug]:    Started loading packages
+01:27:54.586481 [debug]:     Loaded [  0.00s] packages
+01:27:54.590890 [info ]: Finished loading project [  0.07s]
+01:27:54.598565 [info ]: Started parsing (9 nodes)
+01:27:54.975288 [debug]: Finished parsing models/silver_t/properties.yml [  0.00s]
+01:27:54.979266 [debug]: Finished parsing models/source/sources.yml [  0.00s]
+01:27:54.982438 [debug]:    Started building model nodes
+01:27:54.986464 [debug]:   Finished [  0.00s] building model nodes
+01:27:54.986978 [debug]:    Started resolving data tests
+01:27:54.987023 [debug]:   Finished [  0.00s] resolving data tests
+01:27:54.994654 [debug]:    Started building model nodes
+01:27:54.997984 [debug]:   Finished [  0.00s] building model nodes
+01:27:54.998561 [debug]:    Started resolving data tests
+01:27:54.998603 [debug]:   Finished [  0.00s] resolving data tests
+01:27:55.006520 [debug]:    Started building model nodes
+01:27:55.009839 [debug]:   Finished [  0.00s] building model nodes
+01:27:55.010353 [debug]:    Started resolving data tests
+01:27:55.010399 [debug]:   Finished [  0.00s] resolving data tests
+01:27:55.011303 [debug]: Finished parsing models/silver_t/customers_t.sql [  0.02s]
+01:27:55.021020 [debug]: Finished parsing models/silver_t/employees_t.sql [  0.00s]
+01:27:55.027022 [debug]: Finished parsing models/silver_t/order_items_t.sql [  0.00s]
+01:27:55.033182 [debug]: Finished parsing models/silver_t/orders_t.sql [  0.00s]
+01:27:55.042164 [debug]: Finished parsing models/silver_t/products_t.sql [  0.00s]
+01:27:55.047181 [debug]: Finished parsing models/silver_t/stores_t.sql [  0.00s]
+01:27:55.052867 [debug]: Finished parsing models/source/test.sql [  0.00s]
+01:27:55.054355 [debug]:    Started building model nodes
+01:27:55.089886 [debug]:   Finished [  0.04s] building model nodes
+01:27:55.098695 [debug]:    Started resolving data tests
+01:27:55.103297 [debug]: Finished parsing target/generic_tests/not_null_employees_t_employee_id.sql [  0.00s]
+01:27:55.104034 [debug]: Finished parsing target/generic_tests/unique_employees_t_employee_id.sql [  0.00s]
+01:27:55.105520 [debug]: Finished parsing target/generic_tests/not_null_employees_t_first_name.sql [  0.00s]
+01:27:55.106237 [debug]: Finished parsing target/generic_tests/not_null_employees_t_last_name.sql [  0.00s]
+01:27:55.108620 [debug]: Finished parsing target/generic_tests/not_null_orders_t_order_id.sql [  0.00s]
+01:27:55.109565 [debug]: Finished parsing target/generic_tests/unique_orders_t_order_id.sql [  0.00s]
+01:27:55.112049 [debug]: Finished parsing target/generic_tests/not_null_orders_t_payment_method.sql [  0.00s]
+01:27:55.116122 [debug]: Finished parsing target/generic_tests/not_null_orders_t_total_amount.sql [  0.00s]
+01:27:55.117128 [debug]: Finished parsing target/generic_tests/greater_than_orders_t_total_amount.sql [  0.00s]
+01:27:55.119079 [debug]: Finished parsing target/generic_tests/not_null_products_t_price.sql [  0.00s]
+01:27:55.122033 [debug]: Finished parsing target/generic_tests/greater_than_products_t_price.sql [  0.00s]
+01:27:55.122807 [debug]: Finished parsing target/generic_tests/not_null_products_t_product_id.sql [  0.00s]
+01:27:55.123508 [debug]: Finished parsing target/generic_tests/unique_products_t_product_id.sql [  0.00s]
+01:27:55.124182 [debug]: Finished parsing target/generic_tests/not_null_products_t_product_name.sql [  0.00s]
+01:27:55.132191 [debug]:   Finished [  0.03s] resolving data tests
+01:27:55.135635 [debug]:    Started typechecking macros
+01:27:55.457999 [debug]:   Finished [  0.32s] typechecking macros
+01:27:55.459921 [info ]: Finished parsing [  0.86s] (9 nodes, 0 skipped, 0 errors)
+01:27:55.521737 [info ]: Started scheduling
+01:27:55.524970 [info ]: Finished scheduling [  0.00s]
+01:27:55.535956 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "walmart", schema: "bronze", table: "order_items" }) and interval: None
+01:27:55.536408 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "walmart", schema: "bronze", table: "orders" }) and interval: None
+01:27:55.536708 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "walmart", schema: "bronze", table: "customers" }) and interval: None
+01:27:55.536842 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "walmart", schema: "bronze", table: "products" }) and interval: None
+01:27:55.536866 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "walmart", schema: "bronze", table: "stores" }) and interval: None
+01:27:55.537236 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "walmart", schema: "bronze", table: "employees" }) and interval: None
+01:27:55.546579 [info ]:    Started downloading referenced relations (1 items)
+01:27:55.547880 [debug]: Databricks driver resolved: databricks 0.21.0.dev+dbt0.21.15
+01:27:56.283914 [debug]:    Started downloading `walmart`.`silver_t`
+01:27:56.284150 [debug]: create_debug_span(...).entered() took 26.1µs
+01:27:56.965900 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 681.639009ms
+01:27:56.965984 [debug]: reader.schema() took 6.2µs
+01:27:56.971666 [debug]: batch-consume loop (for res in reader) took 5.640122ms
+01:27:56.976873 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 692.657048ms
+01:27:56.977024 [debug]: concat_batches + normalize_result_column_names took 89.002µs
+01:27:56.977079 [debug]: record_current_span_status_from_attrs took 19.4µs
+01:27:56.977111 [debug]: Query executed on node unknown:
+
+SELECT
+    table_name,
+    if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+    lower(data_source_format) AS file_format,
+    table_schema,
+    table_owner,
+    table_catalog,
+    if(
+    table_type IN (
+        'EXTERNAL',
+        'MANAGED',
+        'MANAGED_SHALLOW_CLONE',
+        'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+    ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'walmart'
+    AND table_schema = 'silver_t'
+01:27:56.977472 [debug]: drop(query_span_guard) (span exit/export) took 364.007µs
+01:27:56.978198 [debug]: Downloaded [  0.69s] `walmart`.`silver_t`
+01:27:56.978612 [info ]:   Finished [  1.43s] downloading referenced relations (1 items)
+01:27:56.980856 [info ]: Started building task graph
+01:27:56.981410 [info ]: Finished building task graph [  0.00s]
+01:27:56.994559 [debug]: create_debug_span(...).entered() took 23.201µs
+01:27:57.230277 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 235.400206ms
+01:27:57.230794 [debug]: reader.schema() took 12.3µs
+01:27:57.239917 [debug]: batch-consume loop (for res in reader) took 8.591487ms
+01:27:57.242953 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 248.134283ms
+01:27:57.243065 [debug]: concat_batches + normalize_result_column_names took 27.4µs
+01:27:57.243175 [debug]: record_current_span_status_from_attrs took 13.6µs
+01:27:57.243219 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "profile_name": "walmart_project", "target_name": "dev"} */
+SHOW SCHEMAS IN `walmart`
+01:27:57.243302 [debug]: drop(query_span_guard) (span exit/export) took 86.802µs
+01:27:57.244245 [info ]: Started rendering (7 nodes)
+01:27:57.244425 [info ]: Started model dbt_schema.test
+01:27:57.244469 [debug]: Started rendering model dbt_schema.test
+01:27:57.244540 [info ]: Started model silver_t.stores_t
+01:27:57.244558 [debug]: Started rendering model silver_t.stores_t
+01:27:57.244590 [info ]: Started model silver_t.products_t
+01:27:57.244607 [debug]: Started rendering model silver_t.products_t
+01:27:57.244637 [info ]: Started model silver_t.orders_t
+01:27:57.244656 [debug]: Started rendering model silver_t.orders_t
+01:27:57.244759 [info ]: Started model silver_t.order_items_t
+01:27:57.244777 [debug]: Started rendering model silver_t.order_items_t
+01:27:57.244808 [info ]: Started model silver_t.employees_t
+01:27:57.244824 [debug]: Started rendering model silver_t.employees_t
+01:27:57.244854 [info ]: Started model silver_t.customers_t
+01:27:57.244870 [debug]: Started rendering model silver_t.customers_t
+01:27:57.246713 [debug]: Compiled SQL for node model.walmart_project.test at target/compiled/walmart_project/models/source/test.sql
+01:27:57.247048 [debug]: Finished rendering [  0.00s] model dbt_schema.test [success]
+01:27:57.247451 [info ]: Started analyzing (7 nodes)
+01:27:57.248054 [debug]: Started analyzing model dbt_schema.test
+01:27:57.252607 [debug]: Compiled SQL for node model.walmart_project.products_t at target/compiled/walmart_project/models/silver_t/products_t.sql
+01:27:57.252938 [debug]: Finished rendering [  0.01s] model silver_t.products_t [success]
+01:27:57.253538 [debug]: Started analyzing model silver_t.products_t
+01:27:57.254567 [debug]: Compiled SQL for node model.walmart_project.stores_t at target/compiled/walmart_project/models/silver_t/stores_t.sql
+01:27:57.257567 [debug]: Compiled SQL for node model.walmart_project.orders_t at target/compiled/walmart_project/models/silver_t/orders_t.sql
+01:27:57.260045 [debug]: Compiled SQL for node model.walmart_project.order_items_t at target/compiled/walmart_project/models/silver_t/order_items_t.sql
+01:27:57.261253 [debug]: Compiled SQL for node model.walmart_project.customers_t at target/compiled/walmart_project/models/silver_t/customers_t.sql
+01:27:57.265581 [debug]: Compiled SQL for node model.walmart_project.employees_t at target/compiled/walmart_project/models/silver_t/employees_t.sql
+01:27:57.268230 [debug]: Finished analyzing [  0.02s] model dbt_schema.test [success]
+01:27:57.268646 [info ]: Started running (7 nodes)
+01:27:57.268839 [info ]: Started running model dbt_schema.test
+01:27:57.271642 [debug]: Finished rendering [  0.03s] model silver_t.stores_t [success]
+01:27:57.271807 [debug]: Started analyzing model silver_t.stores_t
+01:27:57.271892 [debug]: Finished rendering [  0.03s] model silver_t.customers_t [success]
+01:27:57.271965 [debug]: Started analyzing model silver_t.customers_t
+01:27:57.272001 [debug]: Finished rendering [  0.03s] model silver_t.employees_t [success]
+01:27:57.272065 [debug]: Started analyzing model silver_t.employees_t
+01:27:57.272098 [debug]: Finished rendering [  0.03s] model silver_t.orders_t [success]
+01:27:57.272162 [debug]: Started analyzing model silver_t.orders_t
+01:27:57.272195 [debug]: Finished rendering [  0.03s] model silver_t.order_items_t [success]
+01:27:57.273309 [debug]: MATERIALIZING VIEW
+01:27:57.272246 [info ]: Finished rendering [  0.03s] (7 nodes, 0 skipped, 0 errors)
+01:27:57.274387 [debug]: Started analyzing model silver_t.order_items_t
+01:27:57.276003 [debug]: create_debug_span(...).entered() took 23.501µs
+01:27:57.279200 [debug]: Finished analyzing [  0.01s] model silver_t.stores_t [success]
+01:27:57.279305 [info ]: Started running model silver_t.stores_t
+01:27:57.279476 [debug]: Finished analyzing [  0.01s] model silver_t.customers_t [success]
+01:27:57.279565 [info ]: Started running model silver_t.customers_t
+01:27:57.294497 [debug]: Finished analyzing [  0.02s] model silver_t.employees_t [success]
+01:27:57.294618 [info ]: Started running model silver_t.employees_t
+01:27:57.295482 [debug]: Finished analyzing [  0.04s] model silver_t.products_t [success]
+01:27:57.297798 [info ]: Started running model silver_t.products_t
+01:27:57.297863 [debug]: Finished analyzing [  0.03s] model silver_t.orders_t [success]
+01:27:57.298139 [info ]: Started running model silver_t.orders_t
+01:27:57.298198 [debug]: Finished analyzing [  0.02s] model silver_t.order_items_t [success]
+01:27:57.298252 [info ]: Finished analyzing [  0.05s] (7 nodes, 0 skipped, 0 errors)
+01:27:57.298708 [info ]: Started running model silver_t.order_items_t
+01:27:57.346711 [debug]: Started thread pool wait
+01:27:57.346782 [debug]: Started thread pool wait
+01:27:57.346805 [debug]: Started thread pool wait
+01:27:57.349007 [debug]: Started thread pool wait
+01:27:57.349558 [debug]: Started thread pool wait
+01:27:57.350212 [debug]: Started thread pool wait
+01:27:57.588211 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 312.067369ms
+01:27:57.588758 [debug]: reader.schema() took 11.7µs
+01:27:57.602383 [debug]: batch-consume loop (for res in reader) took 13.322389ms
+01:27:57.607775 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 331.709695ms
+01:27:57.607873 [debug]: concat_batches + normalize_result_column_names took 36.501µs
+01:27:57.607938 [debug]: record_current_span_status_from_attrs took 34.501µs
+01:27:57.607986 [debug]: Query executed on node model.walmart_project.test:
+
+SELECT
+    table_name,
+    if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+    lower(data_source_format) AS file_format,
+    table_schema,
+    table_owner,
+    table_catalog,
+    if(
+    table_type IN (
+        'EXTERNAL',
+        'MANAGED',
+        'MANAGED_SHALLOW_CLONE',
+        'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+    ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'walmart'
+    AND table_schema = 'dbt_schema'
+01:27:57.608038 [debug]: drop(query_span_guard) (span exit/export) took 55.702µs
+01:27:57.608984 [debug]: create_debug_span(...).entered() took 25.8µs
+01:27:57.873791 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 264.701742ms
+01:27:57.873881 [debug]: reader.schema() took 6.8µs
+01:27:57.879636 [debug]: batch-consume loop (for res in reader) took 5.710724ms
+01:27:57.883293 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 274.239548ms
+01:27:57.883887 [debug]: concat_batches + normalize_result_column_names took 22.3µs
+01:27:57.884094 [debug]: record_current_span_status_from_attrs took 11.301µs
+01:27:57.884560 [debug]: Query executed on node model.walmart_project.test:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.test", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `walmart`.`dbt_schema`.`test` AS JSON
+01:27:57.884800 [debug]: drop(query_span_guard) (span exit/export) took 243.505µs
+01:27:57.886626 [debug]: Creating view `walmart`.`dbt_schema`.`test`
+01:27:57.890798 [debug]: Writing runtime sql for node "model.walmart_project.test"
+01:27:57.894620 [debug]: create_debug_span(...).entered() took 37.201µs
+01:27:58.736980 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 840.954215ms
+01:27:58.737359 [debug]: reader.schema() took 10.6µs
+01:27:58.749624 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 853.65919ms
+01:27:58.749839 [debug]: concat_batches + normalize_result_column_names took 9.2µs
+01:27:58.749886 [debug]: record_current_span_status_from_attrs took 12.5µs
+01:27:58.749925 [debug]: Query executed on node model.walmart_project.test:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.test", "profile_name": "walmart_project", "target_name": "dev"} */
+create or replace view `walmart`.`dbt_schema`.`test`
+  
+  as (
+    SELECT * FROM walmart.bronze.customers
+  )
+01:27:58.749976 [debug]: drop(query_span_guard) (span exit/export) took 55.402µs
+01:27:58.752219 [debug]: Applying tags to relation None
+01:27:58.752940 [debug]: Finished thread pool wait [  1.41s]
+01:27:58.753642 [debug]: MATERIALIZING INCREMENTAL
+01:27:58.754022 [info ]: Finished running [  1.49s] model dbt_schema.test [success]
+01:27:58.756971 [info ]:  Succeeded model dbt_schema.test (view) [1 of 7 in 1.51s]
+01:27:58.758044 [debug]: Invalid value for on_schema_change (None) specified. Setting default value of ignore.
+01:27:58.760554 [debug]: create_debug_span(...).entered() took 27.201µs
+01:27:59.181624 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 420.608303ms
+01:27:59.182112 [debug]: reader.schema() took 6.4µs
+01:27:59.186467 [debug]: batch-consume loop (for res in reader) took 3.926585ms
+01:27:59.190102 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 429.28789ms
+01:27:59.190202 [debug]: concat_batches + normalize_result_column_names took 24.001µs
+01:27:59.190244 [debug]: record_current_span_status_from_attrs took 11.4µs
+01:27:59.190293 [debug]: Query executed on node model.walmart_project.stores_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.stores_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+    table_catalog,
+    table_schema,
+    table_name,
+    filter_name,
+    target_columns
+  FROM `walmart`.`information_schema`.`row_filters`
+  WHERE table_catalog = 'walmart'
+    AND table_schema = 'silver_t'
+    AND table_name = 'stores_t'
+01:27:59.190342 [debug]: drop(query_span_guard) (span exit/export) took 52.001µs
+01:27:59.193328 [debug]: Writing runtime sql for node "model.walmart_project.stores_t"
+01:27:59.194396 [debug]: create_debug_span(...).entered() took 29.5µs
+01:28:03.211139 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 4.01645931s
+01:28:03.212441 [debug]: reader.schema() took 10.8µs
+01:28:03.223821 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 4.029203184s
+01:28:03.223902 [debug]: concat_batches + normalize_result_column_names took 14.3µs
+01:28:03.223966 [debug]: record_current_span_status_from_attrs took 12.2µs
+01:28:03.224026 [debug]: Query executed on node model.walmart_project.stores_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.stores_t", "profile_name": "walmart_project", "target_name": "dev"} */
+create or replace table `walmart`.`silver_t`.`stores_t`
+      
+      
+    
+      using delta
+    
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      as
+      SELECT
+    *, 
+    current_timestamp() AS processed_at
+FROM 
+    `walmart`.`bronze`.`stores` 
+WHERE 
+    is_active = 'Y'
+01:28:03.224395 [debug]: drop(query_span_guard) (span exit/export) took 372.308µs
+01:28:03.225096 [debug]: Applying tags to relation None
+01:28:03.226830 [debug]: Finished thread pool wait [  5.88s]
+01:28:03.227063 [info ]: Finished running [  4.54s] model silver_t.stores_t [success]
+01:28:03.227171 [info ]:  Succeeded model silver_t.stores_t (incremental) [2 of 7 in 4.58s]
+01:28:03.227883 [debug]: MATERIALIZING INCREMENTAL
+01:28:03.228905 [debug]: Invalid value for on_schema_change (None) specified. Setting default value of ignore.
+01:28:03.232616 [debug]: create_debug_span(...).entered() took 29.7µs
+01:28:03.598142 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 365.124145ms
+01:28:03.598283 [debug]: reader.schema() took 11.2µs
+01:28:03.605545 [debug]: batch-consume loop (for res in reader) took 7.205954ms
+01:28:03.610072 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 377.123403ms
+01:28:03.610163 [debug]: concat_batches + normalize_result_column_names took 19.8µs
+01:28:03.610205 [debug]: record_current_span_status_from_attrs took 11.7µs
+01:28:03.610401 [debug]: Query executed on node model.walmart_project.customers_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.customers_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+    table_catalog,
+    table_schema,
+    table_name,
+    filter_name,
+    target_columns
+  FROM `walmart`.`information_schema`.`row_filters`
+  WHERE table_catalog = 'walmart'
+    AND table_schema = 'silver_t'
+    AND table_name = 'customers_t'
+01:28:03.610792 [debug]: drop(query_span_guard) (span exit/export) took 394.509µs
+01:28:03.613204 [debug]: Writing runtime sql for node "model.walmart_project.customers_t"
+01:28:03.614495 [debug]: create_debug_span(...).entered() took 29.601µs
+01:28:06.058408 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.4437887s
+01:28:06.058531 [debug]: reader.schema() took 10.5µs
+01:28:06.076149 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.46156768s
+01:28:06.076264 [debug]: concat_batches + normalize_result_column_names took 14.7µs
+01:28:06.076307 [debug]: record_current_span_status_from_attrs took 11.901µs
+01:28:06.076341 [debug]: Query executed on node model.walmart_project.customers_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.customers_t", "profile_name": "walmart_project", "target_name": "dev"} */
+create or replace table `walmart`.`silver_t`.`customers_t`
+      
+      
+    
+      using delta
+    
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      as
+      SELECT
+    *, 
+    current_timestamp() AS processed_at
+FROM 
+    `walmart`.`bronze`.`customers` 
+WHERE 
+    is_active = 'false'
+01:28:06.076399 [debug]: drop(query_span_guard) (span exit/export) took 61.401µs
+01:28:06.077104 [debug]: Applying tags to relation None
+01:28:06.079156 [debug]: Finished thread pool wait [  8.73s]
+01:28:06.079586 [info ]: Finished running [  2.92s] model silver_t.customers_t [success]
+01:28:06.079753 [info ]:  Succeeded model silver_t.customers_t (incremental) [7 of 7 in 2.95s]
+01:28:06.082250 [debug]: MATERIALIZING INCREMENTAL
+01:28:06.083296 [debug]: create_debug_span(...).entered() took 26.9µs
+01:28:06.370302 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 286.739232ms
+01:28:06.370951 [debug]: reader.schema() took 12.101µs
+01:28:06.379801 [debug]: batch-consume loop (for res in reader) took 8.636385ms
+01:28:06.382167 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 298.805191ms
+01:28:06.382252 [debug]: concat_batches + normalize_result_column_names took 22µs
+01:28:06.382295 [debug]: record_current_span_status_from_attrs took 11.1µs
+01:28:06.382332 [debug]: Query executed on node model.walmart_project.employees_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.employees_t", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `walmart`.`silver_t`.`employees_t` AS JSON
+01:28:06.382452 [debug]: drop(query_span_guard) (span exit/export) took 123.703µs
+01:28:06.383330 [debug]: Invalid value for on_schema_change (None) specified. Setting default value of ignore.
+01:28:06.385306 [debug]: create_debug_span(...).entered() took 26.701µs
+01:28:06.734716 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 349.248368ms
+01:28:06.734796 [debug]: reader.schema() took 6.7µs
+01:28:06.738708 [debug]: batch-consume loop (for res in reader) took 3.825982ms
+01:28:06.744853 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 359.465587ms
+01:28:06.744930 [debug]: concat_batches + normalize_result_column_names took 17.1µs
+01:28:06.744971 [debug]: record_current_span_status_from_attrs took 11.1µs
+01:28:06.745004 [debug]: Query executed on node model.walmart_project.employees_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.employees_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT column_name
+            FROM `walmart`.`information_schema`.`columns`
+            WHERE table_catalog = 'walmart'
+              AND table_schema = 'silver_t'
+              AND table_name = 'employees_t'
+              AND is_nullable = 'NO'
+01:28:06.745062 [debug]: drop(query_span_guard) (span exit/export) took 61.101µs
+01:28:06.745959 [debug]: create_debug_span(...).entered() took 25.4µs
+01:28:07.443256 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 697.222395ms
+01:28:07.443354 [debug]: reader.schema() took 6.601µs
+01:28:07.447015 [debug]: batch-consume loop (for res in reader) took 3.617977ms
+01:28:07.449918 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 703.920438ms
+01:28:07.450003 [debug]: concat_batches + normalize_result_column_names took 18.2µs
+01:28:07.450050 [debug]: record_current_span_status_from_attrs took 10.901µs
+01:28:07.450103 [debug]: Query executed on node model.walmart_project.employees_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.employees_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT kcu.constraint_name, kcu.column_name
+            FROM `walmart`.information_schema.key_column_usage kcu
+            WHERE kcu.table_catalog = 'walmart'
+                AND kcu.table_schema = 'silver_t'
+                AND kcu.table_name = 'employees_t'
+                AND kcu.constraint_name = (
+                SELECT constraint_name
+                FROM `walmart`.information_schema.table_constraints
+                WHERE table_catalog = 'walmart'
+                    AND table_schema = 'silver_t'
+                    AND table_name = 'employees_t'
+                    AND constraint_type = 'PRIMARY KEY'
+                )
+            ORDER BY kcu.ordinal_position
+01:28:07.450355 [debug]: drop(query_span_guard) (span exit/export) took 253.405µs
+01:28:07.452048 [debug]: create_debug_span(...).entered() took 29.701µs
+01:28:08.274772 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 822.539454ms
+01:28:08.274852 [debug]: reader.schema() took 6.4µs
+01:28:08.282341 [debug]: batch-consume loop (for res in reader) took 7.445859ms
+01:28:08.289264 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 837.130665ms
+01:28:08.289890 [debug]: concat_batches + normalize_result_column_names took 26.101µs
+01:28:08.290175 [debug]: record_current_span_status_from_attrs took 12.3µs
+01:28:08.290539 [debug]: Query executed on node model.walmart_project.employees_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.employees_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+                kcu.constraint_name,
+                kcu.column_name AS from_column,
+                ukcu.table_catalog AS to_catalog,
+                ukcu.table_schema AS to_schema,
+                ukcu.table_name AS to_table,
+                ukcu.column_name AS to_column
+            FROM `walmart`.information_schema.key_column_usage kcu
+            JOIN `walmart`.information_schema.referential_constraints rc
+                ON kcu.constraint_name = rc.constraint_name
+            JOIN `walmart`.information_schema.key_column_usage ukcu
+                ON rc.unique_constraint_name = ukcu.constraint_name
+                AND kcu.ordinal_position = ukcu.ordinal_position
+            WHERE kcu.table_catalog = 'walmart'
+                AND kcu.table_schema = 'silver_t'
+                AND kcu.table_name = 'employees_t'
+                AND kcu.constraint_name IN (
+                SELECT constraint_name
+                FROM `walmart`.information_schema.table_constraints
+                WHERE table_catalog = 'walmart'
+                    AND table_schema = 'silver_t'
+                    AND table_name = 'employees_t'
+                    AND constraint_type = 'FOREIGN KEY'
+                )
+            ORDER BY kcu.ordinal_position
+01:28:08.291093 [debug]: drop(query_span_guard) (span exit/export) took 561.412µs
+01:28:08.292229 [debug]: create_debug_span(...).entered() took 30.101µs
+01:28:08.576588 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 283.956554ms
+01:28:08.577355 [debug]: reader.schema() took 11.801µs
+01:28:08.584727 [debug]: batch-consume loop (for res in reader) took 6.814645ms
+01:28:08.587455 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 294.878687ms
+01:28:08.587539 [debug]: concat_batches + normalize_result_column_names took 18.701µs
+01:28:08.587580 [debug]: record_current_span_status_from_attrs took 10.701µs
+01:28:08.587613 [debug]: Query executed on node model.walmart_project.employees_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.employees_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+                column_name,
+                mask_name,
+                using_columns
+            FROM `system`.`information_schema`.`column_masks`
+            WHERE table_catalog = 'walmart'
+                AND table_schema = 'silver_t'
+                AND table_name = 'employees_t'
+01:28:08.587707 [debug]: drop(query_span_guard) (span exit/export) took 97.103µs
+01:28:08.588446 [debug]: create_debug_span(...).entered() took 26.701µs
+01:28:08.860857 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 271.685992ms
+01:28:08.861328 [debug]: reader.schema() took 7.2µs
+01:28:08.865643 [debug]: batch-consume loop (for res in reader) took 4.006085ms
+01:28:08.871249 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 282.647526ms
+01:28:08.871427 [debug]: concat_batches + normalize_result_column_names took 22.2µs
+01:28:08.871469 [debug]: record_current_span_status_from_attrs took 10.7µs
+01:28:08.871502 [debug]: Query executed on node model.walmart_project.employees_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.employees_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+                table_catalog,
+                table_schema,
+                table_name,
+                filter_name,
+                target_columns
+            FROM `walmart`.`information_schema`.`row_filters`
+            WHERE table_catalog = 'walmart'
+                AND table_schema = 'silver_t'
+                AND table_name = 'employees_t'
+01:28:08.872085 [debug]: drop(query_span_guard) (span exit/export) took 585.112µs
+01:28:08.873318 [debug]: create_debug_span(...).entered() took 26.401µs
+01:28:09.154398 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 280.954185ms
+01:28:09.154535 [debug]: reader.schema() took 10.2µs
+01:28:09.161109 [debug]: batch-consume loop (for res in reader) took 6.515039ms
+01:28:09.169297 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 295.894202ms
+01:28:09.169411 [debug]: concat_batches + normalize_result_column_names took 28.901µs
+01:28:09.169492 [debug]: record_current_span_status_from_attrs took 38.801µs
+01:28:09.169534 [debug]: Query executed on node model.walmart_project.employees_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.employees_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SHOW TBLPROPERTIES `walmart`.`silver_t`.`employees_t`
+01:28:09.169639 [debug]: drop(query_span_guard) (span exit/export) took 108.403µs
+01:28:09.172058 [debug]: create_debug_span(...).entered() took 29.301µs
+01:28:09.442307 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 270.10365ms
+01:28:09.442506 [debug]: reader.schema() took 24µs
+01:28:09.446530 [debug]: batch-consume loop (for res in reader) took 3.976084ms
+01:28:09.450572 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 278.446628ms
+01:28:09.450913 [debug]: concat_batches + normalize_result_column_names took 27.8µs
+01:28:09.450973 [debug]: record_current_span_status_from_attrs took 11.1µs
+01:28:09.451235 [debug]: Query executed on node model.walmart_project.employees_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.employees_t", "profile_name": "walmart_project", "target_name": "dev"} */
+describe extended `walmart`.`silver_t`.`employees_t`
+01:28:09.451867 [debug]: drop(query_span_guard) (span exit/export) took 634.614µs
+01:28:09.456675 [debug]: create_debug_span(...).entered() took 103.002µs
+01:28:10.081923 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 625.033501ms
+01:28:10.082096 [debug]: reader.schema() took 6.4µs
+01:28:10.087000 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 630.14161ms
+01:28:10.087084 [debug]: concat_batches + normalize_result_column_names took 8µs
+01:28:10.087132 [debug]: record_current_span_status_from_attrs took 12.3µs
+01:28:10.087165 [debug]: Query executed on node model.walmart_project.employees_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.employees_t", "profile_name": "walmart_project", "target_name": "dev"} */
+create or replace temporary view `employees_t__dbt_tmp` as
+      SELECT
+    *, 
+    current_timestamp() AS processed_at
+FROM 
+    `walmart`.`bronze`.`employees` 
+WHERE 
+    is_active = 'Y'
+
+
+
+    AND updated_timestamp > (SELECT COALESCE(MAX(updated_timestamp), '1900-01-01') FROM `walmart`.`silver_t`.`employees_t`)
+01:28:10.087378 [debug]: drop(query_span_guard) (span exit/export) took 216.004µs
+01:28:10.090529 [debug]: create_debug_span(...).entered() took 28.3µs
+01:28:10.329720 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 238.972579ms
+01:28:10.329808 [debug]: reader.schema() took 6.1µs
+01:28:10.335051 [debug]: batch-consume loop (for res in reader) took 5.179611ms
+01:28:10.337928 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 247.316756ms
+01:28:10.338313 [debug]: concat_batches + normalize_result_column_names took 21.2µs
+01:28:10.338614 [debug]: record_current_span_status_from_attrs took 10.701µs
+01:28:10.338648 [debug]: Query executed on node model.walmart_project.employees_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.employees_t", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `walmart`.`silver_t`.`employees_t` AS JSON
+01:28:10.338756 [debug]: drop(query_span_guard) (span exit/export) took 111.503µs
+01:28:10.340182 [debug]: create_debug_span(...).entered() took 26.2µs
+01:28:10.490870 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 150.611ms
+01:28:10.491263 [debug]: reader.schema() took 6.5µs
+01:28:10.495034 [debug]: batch-consume loop (for res in reader) took 3.439773ms
+01:28:10.497507 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 157.276943ms
+01:28:10.497836 [debug]: concat_batches + normalize_result_column_names took 151.602µs
+01:28:10.497878 [debug]: record_current_span_status_from_attrs took 11.101µs
+01:28:10.498001 [debug]: Query executed on node model.walmart_project.employees_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.employees_t", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `employees_t__dbt_tmp` AS JSON
+01:28:10.498253 [debug]: drop(query_span_guard) (span exit/export) took 341.908µs
+01:28:10.500060 [debug]: Invalid value for on_schema_change (None) specified. Setting default value of ignore.
+01:28:10.502377 [debug]: Writing runtime sql for node "model.walmart_project.employees_t"
+01:28:10.504121 [debug]: create_debug_span(...).entered() took 28.8µs
+01:28:13.976323 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 3.472068497s
+01:28:13.976434 [debug]: reader.schema() took 9.801µs
+01:28:13.987874 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 3.483660243s
+01:28:13.987971 [debug]: concat_batches + normalize_result_column_names took 17.301µs
+01:28:13.988016 [debug]: record_current_span_status_from_attrs took 13.701µs
+01:28:13.988060 [debug]: Query executed on node model.walmart_project.employees_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.employees_t", "profile_name": "walmart_project", "target_name": "dev"} */
+-- back compat for old kwarg name
+  
+  
+  
+  
+  
+  
+      
+          
+          
+      
+  
+
+    merge
+    into
+        `walmart`.`silver_t`.`employees_t` as DBT_INTERNAL_DEST
+    using
+        `employees_t__dbt_tmp` as DBT_INTERNAL_SOURCE
+    on
+        
+              DBT_INTERNAL_SOURCE.`employee_id` <=> DBT_INTERNAL_DEST.`employee_id`
+          
+    when matched
+        then update set
+            *
+    when not matched
+        then insert
+            *
+01:28:13.988154 [debug]: drop(query_span_guard) (span exit/export) took 99.402µs
+01:28:13.990436 [debug]: Finished thread pool wait [ 16.64s]
+01:28:13.990870 [info ]: Finished running [  7.96s] model silver_t.employees_t [success]
+01:28:13.990965 [info ]:  Succeeded model silver_t.employees_t (incremental) [6 of 7 in 8.01s]
+01:28:13.991585 [debug]: MATERIALIZING INCREMENTAL
+01:28:13.992772 [debug]: create_debug_span(...).entered() took 24.4µs
+01:28:14.274358 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 281.483146ms
+01:28:14.274437 [debug]: reader.schema() took 6.5µs
+01:28:14.279399 [debug]: batch-consume loop (for res in reader) took 4.923004ms
+01:28:14.281159 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 288.342591ms
+01:28:14.281253 [debug]: concat_batches + normalize_result_column_names took 19.201µs
+01:28:14.281294 [debug]: record_current_span_status_from_attrs took 10.7µs
+01:28:14.281326 [debug]: Query executed on node model.walmart_project.products_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.products_t", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `walmart`.`silver_t`.`products_t` AS JSON
+01:28:14.281404 [debug]: drop(query_span_guard) (span exit/export) took 81.502µs
+01:28:14.282066 [debug]: Invalid value for on_schema_change (None) specified. Setting default value of ignore.
+01:28:14.285776 [debug]: create_debug_span(...).entered() took 27.5µs
+01:28:14.577034 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 291.128649ms
+01:28:14.577337 [debug]: reader.schema() took 6.2µs
+01:28:14.580840 [debug]: batch-consume loop (for res in reader) took 3.451273ms
+01:28:14.583878 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 298.031495ms
+01:28:14.583960 [debug]: concat_batches + normalize_result_column_names took 17.4µs
+01:28:14.584022 [debug]: record_current_span_status_from_attrs took 10.8µs
+01:28:14.584060 [debug]: Query executed on node model.walmart_project.products_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.products_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT column_name
+            FROM `walmart`.`information_schema`.`columns`
+            WHERE table_catalog = 'walmart'
+              AND table_schema = 'silver_t'
+              AND table_name = 'products_t'
+              AND is_nullable = 'NO'
+01:28:14.584615 [debug]: drop(query_span_guard) (span exit/export) took 557.211µs
+01:28:14.585952 [debug]: create_debug_span(...).entered() took 27.101µs
+01:28:15.453779 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 866.735192ms
+01:28:15.454375 [debug]: reader.schema() took 7.101µs
+01:28:15.458016 [debug]: batch-consume loop (for res in reader) took 3.129166ms
+01:28:15.464215 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 877.229014ms
+01:28:15.464299 [debug]: concat_batches + normalize_result_column_names took 18.2µs
+01:28:15.464340 [debug]: record_current_span_status_from_attrs took 11.601µs
+01:28:15.464373 [debug]: Query executed on node model.walmart_project.products_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.products_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT kcu.constraint_name, kcu.column_name
+            FROM `walmart`.information_schema.key_column_usage kcu
+            WHERE kcu.table_catalog = 'walmart'
+                AND kcu.table_schema = 'silver_t'
+                AND kcu.table_name = 'products_t'
+                AND kcu.constraint_name = (
+                SELECT constraint_name
+                FROM `walmart`.information_schema.table_constraints
+                WHERE table_catalog = 'walmart'
+                    AND table_schema = 'silver_t'
+                    AND table_name = 'products_t'
+                    AND constraint_type = 'PRIMARY KEY'
+                )
+            ORDER BY kcu.ordinal_position
+01:28:15.464968 [debug]: drop(query_span_guard) (span exit/export) took 597.313µs
+01:28:15.466648 [debug]: create_debug_span(...).entered() took 31µs
+01:28:16.457280 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 990.483774ms
+01:28:16.457634 [debug]: reader.schema() took 7.3µs
+01:28:16.462026 [debug]: batch-consume loop (for res in reader) took 4.076686ms
+01:28:16.465246 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 998.36424ms
+01:28:16.465326 [debug]: concat_batches + normalize_result_column_names took 21.8µs
+01:28:16.465368 [debug]: record_current_span_status_from_attrs took 11.5µs
+01:28:16.465403 [debug]: Query executed on node model.walmart_project.products_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.products_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+                kcu.constraint_name,
+                kcu.column_name AS from_column,
+                ukcu.table_catalog AS to_catalog,
+                ukcu.table_schema AS to_schema,
+                ukcu.table_name AS to_table,
+                ukcu.column_name AS to_column
+            FROM `walmart`.information_schema.key_column_usage kcu
+            JOIN `walmart`.information_schema.referential_constraints rc
+                ON kcu.constraint_name = rc.constraint_name
+            JOIN `walmart`.information_schema.key_column_usage ukcu
+                ON rc.unique_constraint_name = ukcu.constraint_name
+                AND kcu.ordinal_position = ukcu.ordinal_position
+            WHERE kcu.table_catalog = 'walmart'
+                AND kcu.table_schema = 'silver_t'
+                AND kcu.table_name = 'products_t'
+                AND kcu.constraint_name IN (
+                SELECT constraint_name
+                FROM `walmart`.information_schema.table_constraints
+                WHERE table_catalog = 'walmart'
+                    AND table_schema = 'silver_t'
+                    AND table_name = 'products_t'
+                    AND constraint_type = 'FOREIGN KEY'
+                )
+            ORDER BY kcu.ordinal_position
+01:28:16.465868 [debug]: drop(query_span_guard) (span exit/export) took 469.81µs
+01:28:16.466841 [debug]: create_debug_span(...).entered() took 25.7µs
+01:28:16.735939 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 268.982465ms
+01:28:16.736070 [debug]: reader.schema() took 20.701µs
+01:28:16.748167 [debug]: batch-consume loop (for res in reader) took 12.022553ms
+01:28:16.753142 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 286.225627ms
+01:28:16.753222 [debug]: concat_batches + normalize_result_column_names took 19.701µs
+01:28:16.753309 [debug]: record_current_span_status_from_attrs took 11.3µs
+01:28:16.753367 [debug]: Query executed on node model.walmart_project.products_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.products_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+                column_name,
+                mask_name,
+                using_columns
+            FROM `system`.`information_schema`.`column_masks`
+            WHERE table_catalog = 'walmart'
+                AND table_schema = 'silver_t'
+                AND table_name = 'products_t'
+01:28:16.755020 [debug]: drop(query_span_guard) (span exit/export) took 1.654435ms
+01:28:16.756102 [debug]: create_debug_span(...).entered() took 27.701µs
+01:28:17.017593 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 261.376203ms
+01:28:17.017763 [debug]: reader.schema() took 6.5µs
+01:28:17.021343 [debug]: batch-consume loop (for res in reader) took 3.522774ms
+01:28:17.023520 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 267.220126ms
+01:28:17.023684 [debug]: concat_batches + normalize_result_column_names took 23.1µs
+01:28:17.023951 [debug]: record_current_span_status_from_attrs took 11µs
+01:28:17.023985 [debug]: Query executed on node model.walmart_project.products_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.products_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+                table_catalog,
+                table_schema,
+                table_name,
+                filter_name,
+                target_columns
+            FROM `walmart`.`information_schema`.`row_filters`
+            WHERE table_catalog = 'walmart'
+                AND table_schema = 'silver_t'
+                AND table_name = 'products_t'
+01:28:17.024473 [debug]: drop(query_span_guard) (span exit/export) took 492.21µs
+01:28:17.025285 [debug]: create_debug_span(...).entered() took 26.9µs
+01:28:17.281400 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 256.010183ms
+01:28:17.281550 [debug]: reader.schema() took 9.8µs
+01:28:17.287589 [debug]: batch-consume loop (for res in reader) took 5.981326ms
+01:28:17.291593 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 266.237598ms
+01:28:17.291774 [debug]: concat_batches + normalize_result_column_names took 108.002µs
+01:28:17.291851 [debug]: record_current_span_status_from_attrs took 13.301µs
+01:28:17.291918 [debug]: Query executed on node model.walmart_project.products_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.products_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SHOW TBLPROPERTIES `walmart`.`silver_t`.`products_t`
+01:28:17.292487 [debug]: drop(query_span_guard) (span exit/export) took 572.312µs
+01:28:17.293789 [debug]: create_debug_span(...).entered() took 132.103µs
+01:28:17.534253 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 240.313953ms
+01:28:17.534385 [debug]: reader.schema() took 11.5µs
+01:28:17.542200 [debug]: batch-consume loop (for res in reader) took 7.751662ms
+01:28:17.546643 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 252.774315ms
+01:28:17.546847 [debug]: concat_batches + normalize_result_column_names took 32.301µs
+01:28:17.546894 [debug]: record_current_span_status_from_attrs took 12.401µs
+01:28:17.546932 [debug]: Query executed on node model.walmart_project.products_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.products_t", "profile_name": "walmart_project", "target_name": "dev"} */
+describe extended `walmart`.`silver_t`.`products_t`
+01:28:17.547143 [debug]: drop(query_span_guard) (span exit/export) took 214.505µs
+01:28:17.549089 [debug]: create_debug_span(...).entered() took 28.401µs
+01:28:18.114040 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 564.145058ms
+01:28:18.114175 [debug]: reader.schema() took 11.601µs
+01:28:18.126153 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 576.992528ms
+01:28:18.126265 [debug]: concat_batches + normalize_result_column_names took 9.3µs
+01:28:18.126314 [debug]: record_current_span_status_from_attrs took 13.3µs
+01:28:18.126354 [debug]: Query executed on node model.walmart_project.products_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.products_t", "profile_name": "walmart_project", "target_name": "dev"} */
+create or replace temporary view `products_t__dbt_tmp` as
+      SELECT
+    *, 
+    current_timestamp() AS processed_at
+FROM 
+    `walmart`.`bronze`.`products` 
+WHERE 
+    is_active = 'Y'
+
+
+
+    AND updated_timestamp > (SELECT COALESCE(MAX(updated_timestamp), '1900-01-01') FROM `walmart`.`silver_t`.`products_t`)
+01:28:18.126475 [debug]: drop(query_span_guard) (span exit/export) took 125.603µs
+01:28:18.129311 [debug]: create_debug_span(...).entered() took 29.4µs
+01:28:18.363883 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 233.698806ms
+01:28:18.363968 [debug]: reader.schema() took 6.401µs
+01:28:18.368362 [debug]: batch-consume loop (for res in reader) took 4.352891ms
+01:28:18.374617 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 244.488433ms
+01:28:18.374771 [debug]: concat_batches + normalize_result_column_names took 21.3µs
+01:28:18.374811 [debug]: record_current_span_status_from_attrs took 10.6µs
+01:28:18.374845 [debug]: Query executed on node model.walmart_project.products_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.products_t", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `walmart`.`silver_t`.`products_t` AS JSON
+01:28:18.375455 [debug]: drop(query_span_guard) (span exit/export) took 612.213µs
+01:28:18.377954 [debug]: create_debug_span(...).entered() took 29.7µs
+01:28:18.513362 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 134.567025ms
+01:28:18.513460 [debug]: reader.schema() took 6.2µs
+01:28:18.517840 [debug]: batch-consume loop (for res in reader) took 4.343191ms
+01:28:18.520139 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 141.384968ms
+01:28:18.520227 [debug]: concat_batches + normalize_result_column_names took 20µs
+01:28:18.520269 [debug]: record_current_span_status_from_attrs took 10.9µs
+01:28:18.520302 [debug]: Query executed on node model.walmart_project.products_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.products_t", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `products_t__dbt_tmp` AS JSON
+01:28:18.520714 [debug]: drop(query_span_guard) (span exit/export) took 414.408µs
+01:28:18.521840 [debug]: Invalid value for on_schema_change (None) specified. Setting default value of ignore.
+01:28:18.523485 [debug]: Writing runtime sql for node "model.walmart_project.products_t"
+01:28:18.524877 [debug]: create_debug_span(...).entered() took 27.501µs
+01:28:20.652187 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.127210085s
+01:28:20.652302 [debug]: reader.schema() took 6.6µs
+01:28:20.665819 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.140868471s
+01:28:20.665924 [debug]: concat_batches + normalize_result_column_names took 15.5µs
+01:28:20.665966 [debug]: record_current_span_status_from_attrs took 11.701µs
+01:28:20.666002 [debug]: Query executed on node model.walmart_project.products_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.products_t", "profile_name": "walmart_project", "target_name": "dev"} */
+-- back compat for old kwarg name
+  
+  
+  
+  
+  
+  
+      
+          
+          
+      
+  
+
+    merge
+    into
+        `walmart`.`silver_t`.`products_t` as DBT_INTERNAL_DEST
+    using
+        `products_t__dbt_tmp` as DBT_INTERNAL_SOURCE
+    on
+        
+              DBT_INTERNAL_SOURCE.`product_id` <=> DBT_INTERNAL_DEST.`product_id`
+          
+    when matched
+        then update set
+            *
+    when not matched
+        then insert
+            *
+01:28:20.666091 [debug]: drop(query_span_guard) (span exit/export) took 93.402µs
+01:28:20.669791 [debug]: Finished thread pool wait [ 23.32s]
+01:28:20.669962 [info ]: Finished running [  6.73s] model silver_t.products_t [success]
+01:28:20.671581 [debug]: MATERIALIZING INCREMENTAL
+01:28:20.670875 [info ]:  Succeeded model silver_t.products_t (incremental) [3 of 7 in 6.78s]
+01:28:20.673446 [debug]: create_debug_span(...).entered() took 89.101µs
+01:28:20.946467 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 272.869711ms
+01:28:20.946550 [debug]: reader.schema() took 6.1µs
+01:28:20.953172 [debug]: batch-consume loop (for res in reader) took 6.581938ms
+01:28:20.956360 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 282.867221ms
+01:28:20.956492 [debug]: concat_batches + normalize_result_column_names took 21.901µs
+01:28:20.956532 [debug]: record_current_span_status_from_attrs took 10.5µs
+01:28:20.956565 [debug]: Query executed on node model.walmart_project.orders_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.orders_t", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `walmart`.`silver_t`.`orders_t` AS JSON
+01:28:20.956623 [debug]: drop(query_span_guard) (span exit/export) took 62.101µs
+01:28:20.957258 [debug]: Invalid value for on_schema_change (None) specified. Setting default value of ignore.
+01:28:20.968055 [debug]: create_debug_span(...).entered() took 29.801µs
+01:28:21.201911 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 233.751887ms
+01:28:21.201999 [debug]: reader.schema() took 7.3µs
+01:28:21.209328 [debug]: batch-consume loop (for res in reader) took 7.276253ms
+01:28:21.212603 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 244.481411ms
+01:28:21.212734 [debug]: concat_batches + normalize_result_column_names took 17.2µs
+01:28:21.212776 [debug]: record_current_span_status_from_attrs took 11µs
+01:28:21.212809 [debug]: Query executed on node model.walmart_project.orders_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.orders_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT column_name
+            FROM `walmart`.`information_schema`.`columns`
+            WHERE table_catalog = 'walmart'
+              AND table_schema = 'silver_t'
+              AND table_name = 'orders_t'
+              AND is_nullable = 'NO'
+01:28:21.213448 [debug]: drop(query_span_guard) (span exit/export) took 642.013µs
+01:28:21.215780 [debug]: create_debug_span(...).entered() took 147.303µs
+01:28:21.616496 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 400.293066ms
+01:28:21.616576 [debug]: reader.schema() took 6.5µs
+01:28:21.621831 [debug]: batch-consume loop (for res in reader) took 5.211109ms
+01:28:21.624149 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 408.306533ms
+01:28:21.624389 [debug]: concat_batches + normalize_result_column_names took 18.401µs
+01:28:21.624763 [debug]: record_current_span_status_from_attrs took 11.1µs
+01:28:21.625057 [debug]: Query executed on node model.walmart_project.orders_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.orders_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT kcu.constraint_name, kcu.column_name
+            FROM `walmart`.information_schema.key_column_usage kcu
+            WHERE kcu.table_catalog = 'walmart'
+                AND kcu.table_schema = 'silver_t'
+                AND kcu.table_name = 'orders_t'
+                AND kcu.constraint_name = (
+                SELECT constraint_name
+                FROM `walmart`.information_schema.table_constraints
+                WHERE table_catalog = 'walmart'
+                    AND table_schema = 'silver_t'
+                    AND table_name = 'orders_t'
+                    AND constraint_type = 'PRIMARY KEY'
+                )
+            ORDER BY kcu.ordinal_position
+01:28:21.625370 [debug]: drop(query_span_guard) (span exit/export) took 404.209µs
+01:28:21.626417 [debug]: create_debug_span(...).entered() took 31.901µs
+01:28:22.744540 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.117693636s
+01:28:22.746895 [debug]: reader.schema() took 20.7µs
+01:28:22.754871 [debug]: batch-consume loop (for res in reader) took 7.847563ms
+01:28:22.757856 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 1.131197617s
+01:28:22.758028 [debug]: concat_batches + normalize_result_column_names took 24.5µs
+01:28:22.758099 [debug]: record_current_span_status_from_attrs took 11.2µs
+01:28:22.758141 [debug]: Query executed on node model.walmart_project.orders_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.orders_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+                kcu.constraint_name,
+                kcu.column_name AS from_column,
+                ukcu.table_catalog AS to_catalog,
+                ukcu.table_schema AS to_schema,
+                ukcu.table_name AS to_table,
+                ukcu.column_name AS to_column
+            FROM `walmart`.information_schema.key_column_usage kcu
+            JOIN `walmart`.information_schema.referential_constraints rc
+                ON kcu.constraint_name = rc.constraint_name
+            JOIN `walmart`.information_schema.key_column_usage ukcu
+                ON rc.unique_constraint_name = ukcu.constraint_name
+                AND kcu.ordinal_position = ukcu.ordinal_position
+            WHERE kcu.table_catalog = 'walmart'
+                AND kcu.table_schema = 'silver_t'
+                AND kcu.table_name = 'orders_t'
+                AND kcu.constraint_name IN (
+                SELECT constraint_name
+                FROM `walmart`.information_schema.table_constraints
+                WHERE table_catalog = 'walmart'
+                    AND table_schema = 'silver_t'
+                    AND table_name = 'orders_t'
+                    AND constraint_type = 'FOREIGN KEY'
+                )
+            ORDER BY kcu.ordinal_position
+01:28:22.758225 [debug]: drop(query_span_guard) (span exit/export) took 88.401µs
+01:28:22.759056 [debug]: create_debug_span(...).entered() took 25.401µs
+01:28:23.015023 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 255.872238ms
+01:28:23.015247 [debug]: reader.schema() took 6.6µs
+01:28:23.021930 [debug]: batch-consume loop (for res in reader) took 6.524136ms
+01:28:23.025667 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 266.551462ms
+01:28:23.025924 [debug]: concat_batches + normalize_result_column_names took 39.301µs
+01:28:23.026241 [debug]: record_current_span_status_from_attrs took 11.601µs
+01:28:23.026451 [debug]: Query executed on node model.walmart_project.orders_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.orders_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+                column_name,
+                mask_name,
+                using_columns
+            FROM `system`.`information_schema`.`column_masks`
+            WHERE table_catalog = 'walmart'
+                AND table_schema = 'silver_t'
+                AND table_name = 'orders_t'
+01:28:23.026771 [debug]: drop(query_span_guard) (span exit/export) took 322.907µs
+01:28:23.028091 [debug]: create_debug_span(...).entered() took 27.401µs
+01:28:23.569003 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 540.678067ms
+01:28:23.569131 [debug]: reader.schema() took 10.101µs
+01:28:23.580603 [debug]: batch-consume loop (for res in reader) took 11.413638ms
+01:28:23.583795 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 555.512175ms
+01:28:23.584199 [debug]: concat_batches + normalize_result_column_names took 23µs
+01:28:23.585585 [debug]: record_current_span_status_from_attrs took 13.201µs
+01:28:23.585653 [debug]: Query executed on node model.walmart_project.orders_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.orders_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+                table_catalog,
+                table_schema,
+                table_name,
+                filter_name,
+                target_columns
+            FROM `walmart`.`information_schema`.`row_filters`
+            WHERE table_catalog = 'walmart'
+                AND table_schema = 'silver_t'
+                AND table_name = 'orders_t'
+01:28:23.585758 [debug]: drop(query_span_guard) (span exit/export) took 108.902µs
+01:28:23.587039 [debug]: create_debug_span(...).entered() took 27.201µs
+01:28:23.795547 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 208.095436ms
+01:28:23.795890 [debug]: reader.schema() took 9.6µs
+01:28:23.806163 [debug]: batch-consume loop (for res in reader) took 10.219113ms
+01:28:23.811056 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 223.706662ms
+01:28:23.811147 [debug]: concat_batches + normalize_result_column_names took 24.7µs
+01:28:23.811189 [debug]: record_current_span_status_from_attrs took 11.6µs
+01:28:23.811224 [debug]: Query executed on node model.walmart_project.orders_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.orders_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SHOW TBLPROPERTIES `walmart`.`silver_t`.`orders_t`
+01:28:23.811296 [debug]: drop(query_span_guard) (span exit/export) took 76.502µs
+01:28:23.812357 [debug]: create_debug_span(...).entered() took 27.7µs
+01:28:24.003153 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 190.683372ms
+01:28:24.003373 [debug]: reader.schema() took 6.301µs
+01:28:24.008755 [debug]: batch-consume loop (for res in reader) took 5.126307ms
+01:28:24.013394 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 200.966787ms
+01:28:24.013496 [debug]: concat_batches + normalize_result_column_names took 28.4µs
+01:28:24.013538 [debug]: record_current_span_status_from_attrs took 10.8µs
+01:28:24.013572 [debug]: Query executed on node model.walmart_project.orders_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.orders_t", "profile_name": "walmart_project", "target_name": "dev"} */
+describe extended `walmart`.`silver_t`.`orders_t`
+01:28:24.014140 [debug]: drop(query_span_guard) (span exit/export) took 469.509µs
+01:28:24.016916 [debug]: create_debug_span(...).entered() took 28.1µs
+01:28:25.059844 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.042815594s
+01:28:25.059953 [debug]: reader.schema() took 9.1µs
+01:28:25.070023 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 1.053028406s
+01:28:25.070103 [debug]: concat_batches + normalize_result_column_names took 8.1µs
+01:28:25.070146 [debug]: record_current_span_status_from_attrs took 11.701µs
+01:28:25.070179 [debug]: Query executed on node model.walmart_project.orders_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.orders_t", "profile_name": "walmart_project", "target_name": "dev"} */
+create or replace temporary view `orders_t__dbt_tmp` as
+      SELECT
+    *, 
+    current_timestamp() AS processed_at
+FROM 
+    `walmart`.`bronze`.`orders` 
+WHERE 
+    is_active = 'Y'
+
+
+
+    AND updated_timestamp > (SELECT COALESCE(MAX(updated_timestamp), '1900-01-01') FROM `walmart`.`silver_t`.`orders_t`)
+01:28:25.070239 [debug]: drop(query_span_guard) (span exit/export) took 63.801µs
+01:28:25.072944 [debug]: create_debug_span(...).entered() took 29.201µs
+01:28:25.314465 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 241.369314ms
+01:28:25.314792 [debug]: reader.schema() took 9.3µs
+01:28:25.319466 [debug]: batch-consume loop (for res in reader) took 4.588996ms
+01:28:25.323785 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 250.75481ms
+01:28:25.323870 [debug]: concat_batches + normalize_result_column_names took 19.701µs
+01:28:25.323912 [debug]: record_current_span_status_from_attrs took 10.9µs
+01:28:25.323945 [debug]: Query executed on node model.walmart_project.orders_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.orders_t", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `walmart`.`silver_t`.`orders_t` AS JSON
+01:28:25.323993 [debug]: drop(query_span_guard) (span exit/export) took 52.001µs
+01:28:25.325445 [debug]: create_debug_span(...).entered() took 27.301µs
+01:28:25.488786 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 163.228191ms
+01:28:25.488897 [debug]: reader.schema() took 10.1µs
+01:28:25.492987 [debug]: batch-consume loop (for res in reader) took 4.051184ms
+01:28:25.494441 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 168.919509ms
+01:28:25.494590 [debug]: concat_batches + normalize_result_column_names took 30.501µs
+01:28:25.494651 [debug]: record_current_span_status_from_attrs took 10.3µs
+01:28:25.494773 [debug]: Query executed on node model.walmart_project.orders_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.orders_t", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `orders_t__dbt_tmp` AS JSON
+01:28:25.494820 [debug]: drop(query_span_guard) (span exit/export) took 51.201µs
+01:28:25.495328 [debug]: Invalid value for on_schema_change (None) specified. Setting default value of ignore.
+01:28:25.497205 [debug]: Writing runtime sql for node "model.walmart_project.orders_t"
+01:28:25.498831 [debug]: create_debug_span(...).entered() took 25.7µs
+01:28:27.493487 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.994557574s
+01:28:27.493595 [debug]: reader.schema() took 7.2µs
+01:28:27.500363 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.001468417s
+01:28:27.500474 [debug]: concat_batches + normalize_result_column_names took 14.3µs
+01:28:27.500516 [debug]: record_current_span_status_from_attrs took 11.701µs
+01:28:27.500550 [debug]: Query executed on node model.walmart_project.orders_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.orders_t", "profile_name": "walmart_project", "target_name": "dev"} */
+-- back compat for old kwarg name
+  
+  
+  
+  
+  
+  
+      
+          
+          
+      
+  
+
+    merge
+    into
+        `walmart`.`silver_t`.`orders_t` as DBT_INTERNAL_DEST
+    using
+        `orders_t__dbt_tmp` as DBT_INTERNAL_SOURCE
+    on
+        
+              DBT_INTERNAL_SOURCE.`order_id` <=> DBT_INTERNAL_DEST.`order_id`
+          
+    when matched
+        then update set
+            *
+    when not matched
+        then insert
+            *
+01:28:27.500608 [debug]: drop(query_span_guard) (span exit/export) took 61.802µs
+01:28:27.503045 [debug]: Finished thread pool wait [ 30.15s]
+01:28:27.503908 [debug]: MATERIALIZING INCREMENTAL
+01:28:27.503468 [info ]: Finished running [  6.89s] model silver_t.orders_t [success]
+01:28:27.504554 [debug]: Invalid value for on_schema_change (None) specified. Setting default value of ignore.
+01:28:27.505800 [info ]:  Succeeded model silver_t.orders_t (incremental) [4 of 7 in 6.94s]
+01:28:27.506571 [debug]: create_debug_span(...).entered() took 29.201µs
+01:28:27.784799 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 278.004659ms
+01:28:27.784941 [debug]: reader.schema() took 12.5µs
+01:28:27.797205 [debug]: batch-consume loop (for res in reader) took 12.197453ms
+01:28:27.805206 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 298.554583ms
+01:28:27.805288 [debug]: concat_batches + normalize_result_column_names took 21µs
+01:28:27.805329 [debug]: record_current_span_status_from_attrs took 10.4µs
+01:28:27.805377 [debug]: Query executed on node model.walmart_project.order_items_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.order_items_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+    table_catalog,
+    table_schema,
+    table_name,
+    filter_name,
+    target_columns
+  FROM `walmart`.`information_schema`.`row_filters`
+  WHERE table_catalog = 'walmart'
+    AND table_schema = 'silver_t'
+    AND table_name = 'order_items_t'
+01:28:27.805424 [debug]: drop(query_span_guard) (span exit/export) took 50.301µs
+01:28:27.807876 [debug]: Writing runtime sql for node "model.walmart_project.order_items_t"
+01:28:27.810360 [debug]: create_debug_span(...).entered() took 1.710835ms
+01:28:30.339159 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.528693453s
+01:28:30.339250 [debug]: reader.schema() took 6.7µs
+01:28:30.347256 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.53681892s
+01:28:30.347352 [debug]: concat_batches + normalize_result_column_names took 13.9µs
+01:28:30.347414 [debug]: record_current_span_status_from_attrs took 11.7µs
+01:28:30.347473 [debug]: Query executed on node model.walmart_project.order_items_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c48f-9780-7260-8644-a7cedfb18120", "node_id": "model.walmart_project.order_items_t", "profile_name": "walmart_project", "target_name": "dev"} */
+create or replace table `walmart`.`silver_t`.`order_items_t`
+      
+      
+    
+      using delta
+    
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      as
+      SELECT
+    *, 
+    current_timestamp() AS processed_at
+FROM 
+    `walmart`.`bronze`.`order_items` 
+WHERE 
+    is_active = 'Y'
+01:28:30.347530 [debug]: drop(query_span_guard) (span exit/export) took 61.101µs
+01:28:30.348230 [debug]: Applying tags to relation None
+01:28:30.351098 [info ]: Finished running [  2.90s] model silver_t.order_items_t [success]
+01:28:30.351459 [info ]: Finished running [ 33.08s] (7 nodes, 0 skipped, 0 errors)
+01:28:30.351922 [info ]:  Succeeded model silver_t.order_items_t (incremental) [5 of 7 in 2.95s]
+01:28:30.685199 [info ]: 
+==================== Execution Summary =====================
+Finished 'run' successfully for target 'dev' [36.2s]
+Processed: 7 models
+Summary: 7 total | 7 success
+==================== 2026-12-30T02:08:34.384379Z | 01a2c4b4-d1b9-7642-a489-6c27a0fa840a ====================
+02:08:34.385484 [info ]: dbt 2.0.20
+02:08:34.403303 [info ]: Started loading project
+02:08:34.444346 [info ]: Loading profiles.yml
+02:08:34.532090 [debug]:    Started loading packages
+02:08:34.542887 [debug]:     Loaded [  0.01s] packages
+02:08:34.559613 [info ]: Finished loading project [  0.16s]
+02:08:34.581908 [info ]: Started parsing (10 nodes)
+02:08:34.809827 [debug]: Finished parsing models/silver_t/properties.yml [  0.00s]
+02:08:34.810303 [debug]: Finished parsing models/source/sources.yml [  0.00s]
+02:08:34.821201 [debug]: Finished parsing models/silver_b/obt_b.sql [  0.00s]
+02:08:34.822431 [debug]:    Started building model nodes
+02:08:34.822488 [debug]:   Finished [  0.00s] building model nodes
+02:08:34.825989 [debug]:    Started resolving data tests
+02:08:34.826069 [debug]:   Finished [  0.00s] resolving data tests
+02:08:34.826457 [debug]:    Started building model nodes
+02:08:34.826483 [debug]:   Finished [  0.00s] building model nodes
+02:08:34.827090 [debug]:    Started resolving data tests
+02:08:34.827128 [debug]:   Finished [  0.00s] resolving data tests
+02:08:34.827514 [debug]:    Started building model nodes
+02:08:34.828040 [debug]:   Finished [  0.00s] building model nodes
+02:08:34.830883 [debug]:    Started resolving data tests
+02:08:34.831553 [debug]:   Finished [  0.00s] resolving data tests
+02:08:34.836425 [debug]: Finished parsing models/silver_t/customers_t.sql [  0.02s]
+02:08:34.840739 [debug]: Finished parsing models/silver_t/employees_t.sql [  0.00s]
+02:08:34.843026 [debug]: Finished parsing models/silver_t/order_items_t.sql [  0.00s]
+02:08:34.846806 [debug]: Finished parsing models/silver_t/orders_t.sql [  0.00s]
+02:08:34.849126 [debug]: Finished parsing models/silver_t/products_t.sql [  0.00s]
+02:08:34.852511 [debug]: Finished parsing models/silver_t/stores_t.sql [  0.00s]
+02:08:34.853639 [debug]: Finished parsing models/source/test.sql [  0.00s]
+02:08:34.854042 [debug]:    Started building model nodes
+02:08:34.871947 [debug]:   Finished [  0.02s] building model nodes
+02:08:34.890010 [debug]:    Started resolving data tests
+02:08:34.891809 [debug]: Finished parsing target/generic_tests/not_null_employees_t_employee_id.sql [  0.00s]
+02:08:34.892346 [debug]: Finished parsing target/generic_tests/unique_employees_t_employee_id.sql [  0.00s]
+02:08:34.896325 [debug]: Finished parsing target/generic_tests/not_null_employees_t_first_name.sql [  0.00s]
+02:08:34.898361 [debug]: Finished parsing target/generic_tests/not_null_employees_t_last_name.sql [  0.00s]
+02:08:34.899946 [debug]: Finished parsing target/generic_tests/not_null_orders_t_order_id.sql [  0.00s]
+02:08:34.902440 [debug]: Finished parsing target/generic_tests/unique_orders_t_order_id.sql [  0.00s]
+02:08:34.904458 [debug]: Finished parsing target/generic_tests/not_null_orders_t_payment_method.sql [  0.00s]
+02:08:34.906182 [debug]: Finished parsing target/generic_tests/not_null_orders_t_total_amount.sql [  0.00s]
+02:08:34.909280 [debug]: Finished parsing target/generic_tests/greater_than_orders_t_total_amount.sql [  0.00s]
+02:08:34.910111 [debug]: Finished parsing target/generic_tests/not_null_products_t_price.sql [  0.00s]
+02:08:34.910872 [debug]: Finished parsing target/generic_tests/greater_than_products_t_price.sql [  0.00s]
+02:08:34.913181 [debug]: Finished parsing target/generic_tests/not_null_products_t_product_id.sql [  0.00s]
+02:08:34.914051 [debug]: Finished parsing target/generic_tests/unique_products_t_product_id.sql [  0.00s]
+02:08:34.914617 [debug]: Finished parsing target/generic_tests/not_null_products_t_product_name.sql [  0.00s]
+02:08:34.926748 [debug]:   Finished [  0.04s] resolving data tests
+02:08:34.927494 [debug]:    Started typechecking macros
+02:08:35.172568 [debug]:   Finished [  0.25s] typechecking macros
+02:08:35.173869 [info ]: Finished parsing [  0.59s] (10 nodes, 0 skipped, 0 errors)
+02:08:35.275320 [info ]: Started scheduling
+02:08:35.275833 [info ]: Finished scheduling [  0.00s]
+02:08:35.285622 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "walmart", schema: "bronze", table: "orders" }) and interval: None
+02:08:35.285741 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "walmart", schema: "bronze", table: "order_items" }) and interval: None
+02:08:35.285766 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "walmart", schema: "bronze", table: "products" }) and interval: None
+02:08:35.285932 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "walmart", schema: "bronze", table: "customers" }) and interval: None
+02:08:35.285973 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "walmart", schema: "bronze", table: "stores" }) and interval: None
+02:08:35.285997 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "walmart", schema: "bronze", table: "employees" }) and interval: None
+02:08:35.294226 [info ]:    Started downloading referenced relations (1 items)
+02:08:35.295625 [debug]: Databricks driver resolved: databricks 0.21.0.dev+dbt0.21.15
+02:08:39.221282 [debug]:    Started downloading `walmart`.`silver_t`
+02:08:39.223092 [debug]: create_debug_span(...).entered() took 420.807µs
+02:08:40.530203 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.306664966s
+02:08:40.530775 [debug]: reader.schema() took 11.4µs
+02:08:40.539005 [debug]: batch-consume loop (for res in reader) took 7.927223ms
+02:08:40.551113 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 1.327693095s
+02:08:40.551340 [debug]: concat_batches + normalize_result_column_names took 131.901µs
+02:08:40.551392 [debug]: record_current_span_status_from_attrs took 21.2µs
+02:08:40.551425 [debug]: Query executed on node unknown:
+
+SELECT
+    table_name,
+    if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+    lower(data_source_format) AS file_format,
+    table_schema,
+    table_owner,
+    table_catalog,
+    if(
+    table_type IN (
+        'EXTERNAL',
+        'MANAGED',
+        'MANAGED_SHALLOW_CLONE',
+        'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+    ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'walmart'
+    AND table_schema = 'silver_t'
+02:08:40.551856 [debug]: drop(query_span_guard) (span exit/export) took 432.407µs
+02:08:40.555078 [debug]: Downloaded [  1.33s] `walmart`.`silver_t`
+02:08:40.557215 [info ]:   Finished [  5.26s] downloading referenced relations (1 items)
+02:08:40.559868 [info ]: Started building task graph
+02:08:40.563304 [info ]: Finished building task graph [  0.00s]
+02:08:40.607301 [debug]: create_debug_span(...).entered() took 30µs
+02:08:40.941044 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 333.528198ms
+02:08:40.941193 [debug]: reader.schema() took 11.6µs
+02:08:40.947043 [debug]: batch-consume loop (for res in reader) took 5.78539ms
+02:08:40.953159 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 345.765189ms
+02:08:40.953296 [debug]: concat_batches + normalize_result_column_names took 29.8µs
+02:08:40.953353 [debug]: record_current_span_status_from_attrs took 14.5µs
+02:08:40.953399 [debug]: Query executed on node unknown:
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "profile_name": "walmart_project", "target_name": "dev"} */
+SHOW SCHEMAS IN `walmart`
+02:08:40.953462 [debug]: drop(query_span_guard) (span exit/export) took 66.901µs
+02:08:40.955132 [info ]: Started rendering (7 nodes)
+02:08:40.955400 [info ]: Started model dbt_schema.test
+02:08:40.955451 [debug]: Started rendering model dbt_schema.test
+02:08:40.955547 [info ]: Started model silver_t.stores_t
+02:08:40.955565 [debug]: Started rendering model silver_t.stores_t
+02:08:40.955607 [info ]: Started model silver_t.products_t
+02:08:40.955634 [debug]: Started rendering model silver_t.products_t
+02:08:40.955713 [info ]: Started model silver_t.orders_t
+02:08:40.955730 [debug]: Started rendering model silver_t.orders_t
+02:08:40.955777 [info ]: Started model silver_t.order_items_t
+02:08:40.955793 [debug]: Started rendering model silver_t.order_items_t
+02:08:40.955831 [info ]: Started model silver_t.employees_t
+02:08:40.955857 [debug]: Started rendering model silver_t.employees_t
+02:08:40.955894 [info ]: Started model silver_t.customers_t
+02:08:40.955920 [debug]: Started rendering model silver_t.customers_t
+02:08:40.958425 [debug]: Compiled SQL for node model.walmart_project.test at target/compiled/walmart_project/models/source/test.sql
+02:08:40.958809 [debug]: Finished rendering [  0.00s] model dbt_schema.test [success]
+02:08:40.959888 [info ]: Started analyzing (7 nodes)
+02:08:40.960040 [debug]: Started analyzing model dbt_schema.test
+02:08:40.962832 [debug]: Compiled SQL for node model.walmart_project.stores_t at target/compiled/walmart_project/models/silver_t/stores_t.sql
+02:08:40.963328 [debug]: Finished rendering [  0.01s] model silver_t.stores_t [success]
+02:08:40.963549 [debug]: Started analyzing model silver_t.stores_t
+02:08:40.966109 [debug]: Compiled SQL for node model.walmart_project.products_t at target/compiled/walmart_project/models/silver_t/products_t.sql
+02:08:40.972275 [debug]: Compiled SQL for node model.walmart_project.orders_t at target/compiled/walmart_project/models/silver_t/orders_t.sql
+02:08:40.982621 [debug]: Compiled SQL for node model.walmart_project.order_items_t at target/compiled/walmart_project/models/silver_t/order_items_t.sql
+02:08:40.987708 [debug]: Compiled SQL for node model.walmart_project.employees_t at target/compiled/walmart_project/models/silver_t/employees_t.sql
+02:08:40.989198 [debug]: Compiled SQL for node model.walmart_project.customers_t at target/compiled/walmart_project/models/silver_t/customers_t.sql
+02:08:41.001176 [debug]: Finished analyzing [  0.04s] model dbt_schema.test [success]
+02:08:41.003898 [info ]: Started running (7 nodes)
+02:08:41.004042 [info ]: Started running model dbt_schema.test
+02:08:41.005940 [debug]: MATERIALIZING VIEW
+02:08:41.006103 [debug]: Finished rendering [  0.05s] model silver_t.products_t [success]
+02:08:41.009830 [debug]: Started analyzing model silver_t.products_t
+02:08:41.009924 [debug]: Finished rendering [  0.05s] model silver_t.orders_t [success]
+02:08:41.011329 [debug]: Started analyzing model silver_t.orders_t
+02:08:41.011493 [debug]: create_debug_span(...).entered() took 27.701µs
+02:08:41.011401 [debug]: Finished analyzing [  0.05s] model silver_t.stores_t [success]
+02:08:41.013052 [info ]: Started running model silver_t.stores_t
+02:08:41.013140 [debug]: Finished rendering [  0.06s] model silver_t.employees_t [success]
+02:08:41.015375 [debug]: Started analyzing model silver_t.employees_t
+02:08:41.015439 [debug]: Finished rendering [  0.06s] model silver_t.customers_t [success]
+02:08:41.016895 [debug]: Started analyzing model silver_t.customers_t
+02:08:41.017100 [debug]: Finished rendering [  0.06s] model silver_t.order_items_t [success]
+02:08:41.017271 [info ]: Finished rendering [  0.06s] (7 nodes, 0 skipped, 0 errors)
+02:08:41.018462 [debug]: Started analyzing model silver_t.order_items_t
+02:08:41.018520 [debug]: Finished analyzing [  0.01s] model silver_t.products_t [success]
+02:08:41.020140 [info ]: Started running model silver_t.products_t
+02:08:41.020234 [debug]: Finished analyzing [  0.01s] model silver_t.orders_t [success]
+02:08:41.020320 [info ]: Started running model silver_t.orders_t
+02:08:41.020352 [debug]: Finished analyzing [  0.00s] model silver_t.employees_t [success]
+02:08:41.020417 [info ]: Started running model silver_t.employees_t
+02:08:41.020448 [debug]: Finished analyzing [  0.00s] model silver_t.customers_t [success]
+02:08:41.020514 [info ]: Started running model silver_t.customers_t
+02:08:41.020545 [debug]: Finished analyzing [  0.00s] model silver_t.order_items_t [success]
+02:08:41.020598 [info ]: Finished analyzing [  0.06s] (7 nodes, 0 skipped, 0 errors)
+02:08:41.021937 [info ]: Started running model silver_t.order_items_t
+02:08:41.065371 [debug]: Started thread pool wait
+02:08:41.071252 [debug]: Started thread pool wait
+02:08:41.071629 [debug]: Started thread pool wait
+02:08:41.072550 [debug]: Started thread pool wait
+02:08:41.072803 [debug]: Started thread pool wait
+02:08:41.074029 [debug]: Started thread pool wait
+02:08:41.914089 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 902.452565ms
+02:08:41.914225 [debug]: reader.schema() took 10µs
+02:08:41.920846 [debug]: batch-consume loop (for res in reader) took 6.554602ms
+02:08:41.924132 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 912.589523ms
+02:08:41.924296 [debug]: concat_batches + normalize_result_column_names took 38.901µs
+02:08:41.924336 [debug]: record_current_span_status_from_attrs took 10.7µs
+02:08:41.924370 [debug]: Query executed on node model.walmart_project.test:
+
+SELECT
+    table_name,
+    if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+    lower(data_source_format) AS file_format,
+    table_schema,
+    table_owner,
+    table_catalog,
+    if(
+    table_type IN (
+        'EXTERNAL',
+        'MANAGED',
+        'MANAGED_SHALLOW_CLONE',
+        'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+    ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'walmart'
+    AND table_schema = 'dbt_schema'
+02:08:41.924418 [debug]: drop(query_span_guard) (span exit/export) took 52.501µs
+02:08:41.927251 [debug]: create_debug_span(...).entered() took 28.501µs
+02:08:42.203440 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 276.088103ms
+02:08:42.203760 [debug]: reader.schema() took 6.7µs
+02:08:42.207188 [debug]: batch-consume loop (for res in reader) took 3.385053ms
+02:08:42.209204 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 281.887793ms
+02:08:42.209288 [debug]: concat_batches + normalize_result_column_names took 24µs
+02:08:42.209328 [debug]: record_current_span_status_from_attrs took 11µs
+02:08:42.209376 [debug]: Query executed on node model.walmart_project.test:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.test", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `walmart`.`dbt_schema`.`test` AS JSON
+02:08:42.209428 [debug]: drop(query_span_guard) (span exit/export) took 55.401µs
+02:08:42.212368 [debug]: Creating view `walmart`.`dbt_schema`.`test`
+02:08:42.219149 [debug]: Writing runtime sql for node "model.walmart_project.test"
+02:08:42.220513 [debug]: create_debug_span(...).entered() took 28.1µs
+02:08:43.393842 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.173211983s
+02:08:43.393923 [debug]: reader.schema() took 6.6µs
+02:08:43.401300 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 1.1807047s
+02:08:43.401376 [debug]: concat_batches + normalize_result_column_names took 8.001µs
+02:08:43.401452 [debug]: record_current_span_status_from_attrs took 11.2µs
+02:08:43.401486 [debug]: Query executed on node model.walmart_project.test:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.test", "profile_name": "walmart_project", "target_name": "dev"} */
+create or replace view `walmart`.`dbt_schema`.`test`
+  
+  as (
+    SELECT * FROM walmart.bronze.customers
+  )
+02:08:43.401535 [debug]: drop(query_span_guard) (span exit/export) took 53.101µs
+02:08:43.402271 [debug]: Applying tags to relation None
+02:08:43.406195 [debug]: Finished thread pool wait [  2.34s]
+02:08:43.406885 [debug]: MATERIALIZING INCREMENTAL
+02:08:43.407924 [info ]: Finished running [  2.40s] model dbt_schema.test [success]
+02:08:43.408055 [info ]:  Succeeded model dbt_schema.test (view) [1 of 7 in 2.45s]
+02:08:43.409532 [debug]: create_debug_span(...).entered() took 26.901µs
+02:08:43.859987 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 450.252117ms
+02:08:43.860115 [debug]: reader.schema() took 8.4µs
+02:08:43.863869 [debug]: batch-consume loop (for res in reader) took 3.694258ms
+02:08:43.868607 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 459.026453ms
+02:08:43.868746 [debug]: concat_batches + normalize_result_column_names took 25.9µs
+02:08:43.868789 [debug]: record_current_span_status_from_attrs took 11.3µs
+02:08:43.868825 [debug]: Query executed on node model.walmart_project.stores_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.stores_t", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `walmart`.`silver_t`.`stores_t` AS JSON
+02:08:43.868874 [debug]: drop(query_span_guard) (span exit/export) took 54.101µs
+02:08:43.869594 [debug]: Invalid value for on_schema_change (None) specified. Setting default value of ignore.
+02:08:43.872400 [debug]: create_debug_span(...).entered() took 28.701µs
+02:08:44.294451 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 421.936975ms
+02:08:44.295530 [debug]: reader.schema() took 11.7µs
+02:08:44.302038 [debug]: batch-consume loop (for res in reader) took 6.437ms
+02:08:44.306883 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 434.415569ms
+02:08:44.307513 [debug]: concat_batches + normalize_result_column_names took 24.501µs
+02:08:44.307953 [debug]: record_current_span_status_from_attrs took 12.401µs
+02:08:44.307993 [debug]: Query executed on node model.walmart_project.stores_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.stores_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+    table_catalog,
+    table_schema,
+    table_name,
+    filter_name,
+    target_columns
+  FROM `walmart`.`information_schema`.`row_filters`
+  WHERE table_catalog = 'walmart'
+    AND table_schema = 'silver_t'
+    AND table_name = 'stores_t'
+02:08:44.308058 [debug]: drop(query_span_guard) (span exit/export) took 69.501µs
+02:08:44.311867 [debug]: Writing runtime sql for node "model.walmart_project.stores_t"
+02:08:44.314275 [debug]: create_debug_span(...).entered() took 26.9µs
+02:08:48.588258 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 4.272010657s
+02:08:48.588339 [debug]: reader.schema() took 6.6µs
+02:08:48.594281 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 4.279920781s
+02:08:48.594361 [debug]: concat_batches + normalize_result_column_names took 14.801µs
+02:08:48.594607 [debug]: record_current_span_status_from_attrs took 214.203µs
+02:08:48.594826 [debug]: Query executed on node model.walmart_project.stores_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.stores_t", "profile_name": "walmart_project", "target_name": "dev"} */
+create or replace table `walmart`.`silver_t`.`stores_t`
+      
+      
+    
+      using delta
+    
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      as
+      SELECT
+    *, 
+    current_timestamp() AS processed_at
+FROM 
+    `walmart`.`bronze`.`stores`
+02:08:48.594963 [debug]: drop(query_span_guard) (span exit/export) took 307.805µs
+02:08:48.595939 [debug]: Applying tags to relation None
+02:08:48.597751 [debug]: Finished thread pool wait [  7.53s]
+02:08:48.598163 [info ]: Finished running [  5.25s] model silver_t.stores_t [success]
+02:08:48.598525 [debug]: MATERIALIZING INCREMENTAL
+02:08:48.599496 [debug]: create_debug_span(...).entered() took 28.001µs
+02:08:48.598370 [info ]:  Succeeded model silver_t.stores_t (incremental) [2 of 7 in 5.30s]
+02:08:49.016309 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 416.719192ms
+02:08:49.016453 [debug]: reader.schema() took 10.9µs
+02:08:49.022280 [debug]: batch-consume loop (for res in reader) took 5.766789ms
+02:08:49.025568 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 426.024937ms
+02:08:49.025651 [debug]: concat_batches + normalize_result_column_names took 23.501µs
+02:08:49.025740 [debug]: record_current_span_status_from_attrs took 11.1µs
+02:08:49.025795 [debug]: Query executed on node model.walmart_project.products_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.products_t", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `walmart`.`silver_t`.`products_t` AS JSON
+02:08:49.025857 [debug]: drop(query_span_guard) (span exit/export) took 67.002µs
+02:08:49.026743 [debug]: Invalid value for on_schema_change (None) specified. Setting default value of ignore.
+02:08:49.029520 [debug]: create_debug_span(...).entered() took 32.1µs
+02:08:49.355316 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 325.691173ms
+02:08:49.355437 [debug]: reader.schema() took 10.3µs
+02:08:49.363140 [debug]: batch-consume loop (for res in reader) took 7.647518ms
+02:08:49.367762 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 338.176768ms
+02:08:49.367847 [debug]: concat_batches + normalize_result_column_names took 22.701µs
+02:08:49.367888 [debug]: record_current_span_status_from_attrs took 11.1µs
+02:08:49.368092 [debug]: Query executed on node model.walmart_project.products_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.products_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+    table_catalog,
+    table_schema,
+    table_name,
+    filter_name,
+    target_columns
+  FROM `walmart`.`information_schema`.`row_filters`
+  WHERE table_catalog = 'walmart'
+    AND table_schema = 'silver_t'
+    AND table_name = 'products_t'
+02:08:49.368142 [debug]: drop(query_span_guard) (span exit/export) took 53.701µs
+02:08:49.372415 [debug]: Writing runtime sql for node "model.walmart_project.products_t"
+02:08:49.374267 [debug]: create_debug_span(...).entered() took 31µs
+02:08:51.458285 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.083882958s
+02:08:51.458367 [debug]: reader.schema() took 6.7µs
+02:08:51.465326 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.090987469s
+02:08:51.465429 [debug]: concat_batches + normalize_result_column_names took 15.001µs
+02:08:51.465470 [debug]: record_current_span_status_from_attrs took 11.6µs
+02:08:51.465504 [debug]: Query executed on node model.walmart_project.products_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.products_t", "profile_name": "walmart_project", "target_name": "dev"} */
+create or replace table `walmart`.`silver_t`.`products_t`
+      
+      
+    
+      using delta
+    
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      as
+      SELECT
+    *, 
+    current_timestamp() AS processed_at
+FROM 
+    `walmart`.`bronze`.`products`
+02:08:51.465575 [debug]: drop(query_span_guard) (span exit/export) took 75.601µs
+02:08:51.467375 [debug]: Applying tags to relation None
+02:08:51.470823 [debug]: Finished thread pool wait [ 10.40s]
+02:08:51.471530 [debug]: MATERIALIZING INCREMENTAL
+02:08:51.471497 [info ]: Finished running [  2.93s] model silver_t.products_t [success]
+02:08:51.471630 [info ]:  Succeeded model silver_t.products_t (incremental) [3 of 7 in 2.98s]
+02:08:51.475741 [debug]: create_debug_span(...).entered() took 82.701µs
+02:08:51.905131 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 429.286986ms
+02:08:51.905214 [debug]: reader.schema() took 6.2µs
+02:08:51.910802 [debug]: batch-consume loop (for res in reader) took 5.545585ms
+02:08:51.917919 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 442.111586ms
+02:08:51.918351 [debug]: concat_batches + normalize_result_column_names took 78.502µs
+02:08:51.918796 [debug]: record_current_span_status_from_attrs took 11.701µs
+02:08:51.919245 [debug]: Query executed on node model.walmart_project.orders_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.orders_t", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `walmart`.`silver_t`.`orders_t` AS JSON
+02:08:51.919568 [debug]: drop(query_span_guard) (span exit/export) took 324.604µs
+02:08:51.921018 [debug]: Invalid value for on_schema_change (None) specified. Setting default value of ignore.
+02:08:51.927650 [debug]: create_debug_span(...).entered() took 652.11µs
+02:08:52.267538 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 338.210367ms
+02:08:52.267769 [debug]: reader.schema() took 9.9µs
+02:08:52.276685 [debug]: batch-consume loop (for res in reader) took 8.859038ms
+02:08:52.279549 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 350.281155ms
+02:08:52.279639 [debug]: concat_batches + normalize_result_column_names took 23.7µs
+02:08:52.279746 [debug]: record_current_span_status_from_attrs took 10.8µs
+02:08:52.279800 [debug]: Query executed on node model.walmart_project.orders_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.orders_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+    table_catalog,
+    table_schema,
+    table_name,
+    filter_name,
+    target_columns
+  FROM `walmart`.`information_schema`.`row_filters`
+  WHERE table_catalog = 'walmart'
+    AND table_schema = 'silver_t'
+    AND table_name = 'orders_t'
+02:08:52.279870 [debug]: drop(query_span_guard) (span exit/export) took 74.202µs
+02:08:52.282910 [debug]: Writing runtime sql for node "model.walmart_project.orders_t"
+02:08:52.285308 [debug]: create_debug_span(...).entered() took 68.801µs
+02:08:54.383110 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 2.097686566s
+02:08:54.383515 [debug]: reader.schema() took 10.1µs
+02:08:54.394020 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 2.108631236s
+02:08:54.394152 [debug]: concat_batches + normalize_result_column_names took 16.9µs
+02:08:54.394202 [debug]: record_current_span_status_from_attrs took 13.3µs
+02:08:54.394244 [debug]: Query executed on node model.walmart_project.orders_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.orders_t", "profile_name": "walmart_project", "target_name": "dev"} */
+create or replace table `walmart`.`silver_t`.`orders_t`
+      
+      
+    
+      using delta
+    
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      as
+      SELECT
+    *, 
+    current_timestamp() AS processed_at
+FROM 
+    `walmart`.`bronze`.`orders`
+02:08:54.394325 [debug]: drop(query_span_guard) (span exit/export) took 85.301µs
+02:08:54.395248 [debug]: Applying tags to relation None
+02:08:54.397541 [debug]: Finished thread pool wait [ 13.32s]
+02:08:54.398298 [info ]: Finished running [  2.98s] model silver_t.orders_t [success]
+02:08:54.398984 [debug]: MATERIALIZING INCREMENTAL
+02:08:54.399020 [info ]:  Succeeded model silver_t.orders_t (incremental) [4 of 7 in 3.04s]
+02:08:54.400911 [debug]: create_debug_span(...).entered() took 27.5µs
+02:08:54.778721 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 377.63528ms
+02:08:54.778832 [debug]: reader.schema() took 9µs
+02:08:54.783642 [debug]: batch-consume loop (for res in reader) took 4.757074ms
+02:08:54.788986 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 387.992141ms
+02:08:54.789082 [debug]: concat_batches + normalize_result_column_names took 23.4µs
+02:08:54.789133 [debug]: record_current_span_status_from_attrs took 12.4µs
+02:08:54.789168 [debug]: Query executed on node model.walmart_project.employees_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.employees_t", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `walmart`.`silver_t`.`employees_t` AS JSON
+02:08:54.789810 [debug]: drop(query_span_guard) (span exit/export) took 646.31µs
+02:08:54.790558 [debug]: Invalid value for on_schema_change (None) specified. Setting default value of ignore.
+02:08:54.792976 [debug]: create_debug_span(...).entered() took 28µs
+02:08:55.073771 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 280.505368ms
+02:08:55.073858 [debug]: reader.schema() took 7.101µs
+02:08:55.081322 [debug]: batch-consume loop (for res in reader) took 7.410815ms
+02:08:55.089071 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 296.021709ms
+02:08:55.089163 [debug]: concat_batches + normalize_result_column_names took 24.901µs
+02:08:55.089205 [debug]: record_current_span_status_from_attrs took 11.5µs
+02:08:55.089240 [debug]: Query executed on node model.walmart_project.employees_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.employees_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+    table_catalog,
+    table_schema,
+    table_name,
+    filter_name,
+    target_columns
+  FROM `walmart`.`information_schema`.`row_filters`
+  WHERE table_catalog = 'walmart'
+    AND table_schema = 'silver_t'
+    AND table_name = 'employees_t'
+02:08:55.090644 [debug]: drop(query_span_guard) (span exit/export) took 1.403421ms
+02:08:55.094038 [debug]: Writing runtime sql for node "model.walmart_project.employees_t"
+02:08:55.096388 [debug]: create_debug_span(...).entered() took 27.7µs
+02:08:57.052628 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.956100856s
+02:08:57.052798 [debug]: reader.schema() took 6.5µs
+02:08:57.057680 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 1.961210635s
+02:08:57.057812 [debug]: concat_batches + normalize_result_column_names took 15.301µs
+02:08:57.057854 [debug]: record_current_span_status_from_attrs took 11.4µs
+02:08:57.057890 [debug]: Query executed on node model.walmart_project.employees_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.employees_t", "profile_name": "walmart_project", "target_name": "dev"} */
+create or replace table `walmart`.`silver_t`.`employees_t`
+      
+      
+    
+      using delta
+    
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      as
+      SELECT
+    *, 
+    current_timestamp() AS processed_at
+FROM 
+    `walmart`.`bronze`.`employees`
+02:08:57.057954 [debug]: drop(query_span_guard) (span exit/export) took 68.901µs
+02:08:57.060119 [debug]: Applying tags to relation None
+02:08:57.068259 [debug]: Finished thread pool wait [ 16.00s]
+02:08:57.069600 [debug]: MATERIALIZING INCREMENTAL
+02:08:57.069898 [info ]: Finished running [  2.73s] model silver_t.employees_t [success]
+02:08:57.071055 [info ]:  Succeeded model silver_t.employees_t (incremental) [6 of 7 in 2.79s]
+02:08:57.073562 [debug]: create_debug_span(...).entered() took 29.401µs
+02:08:57.319871 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 245.952829ms
+02:08:57.320192 [debug]: reader.schema() took 28.9µs
+02:08:57.323124 [debug]: batch-consume loop (for res in reader) took 2.735143ms
+02:08:57.325548 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 251.743819ms
+02:08:57.325637 [debug]: concat_batches + normalize_result_column_names took 23.9µs
+02:08:57.325727 [debug]: record_current_span_status_from_attrs took 11.701µs
+02:08:57.325762 [debug]: Query executed on node model.walmart_project.customers_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.customers_t", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `walmart`.`silver_t`.`customers_t` AS JSON
+02:08:57.325818 [debug]: drop(query_span_guard) (span exit/export) took 60.701µs
+02:08:57.326421 [debug]: Invalid value for on_schema_change (None) specified. Setting default value of ignore.
+02:08:57.329142 [debug]: create_debug_span(...).entered() took 27.401µs
+02:08:57.647423 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 317.994851ms
+02:08:57.647710 [debug]: reader.schema() took 6.3µs
+02:08:57.652496 [debug]: batch-consume loop (for res in reader) took 4.592671ms
+02:08:57.654946 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 325.575569ms
+02:08:57.655194 [debug]: concat_batches + normalize_result_column_names took 22.7µs
+02:08:57.656086 [debug]: record_current_span_status_from_attrs took 14.1µs
+02:08:57.656306 [debug]: Query executed on node model.walmart_project.customers_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.customers_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+    table_catalog,
+    table_schema,
+    table_name,
+    filter_name,
+    target_columns
+  FROM `walmart`.`information_schema`.`row_filters`
+  WHERE table_catalog = 'walmart'
+    AND table_schema = 'silver_t'
+    AND table_name = 'customers_t'
+02:08:57.656722 [debug]: drop(query_span_guard) (span exit/export) took 420.106µs
+02:08:57.660757 [debug]: Writing runtime sql for node "model.walmart_project.customers_t"
+02:08:57.662123 [debug]: create_debug_span(...).entered() took 29.001µs
+02:08:59.566893 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.904427245s
+02:08:59.568187 [debug]: reader.schema() took 7.8µs
+02:08:59.576858 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 1.914534004s
+02:08:59.577148 [debug]: concat_batches + normalize_result_column_names took 36.301µs
+02:08:59.577792 [debug]: record_current_span_status_from_attrs took 11.9µs
+02:08:59.578007 [debug]: Query executed on node model.walmart_project.customers_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.customers_t", "profile_name": "walmart_project", "target_name": "dev"} */
+create or replace table `walmart`.`silver_t`.`customers_t`
+      
+      
+    
+      using delta
+    
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      as
+      SELECT
+    *, 
+    current_timestamp() AS processed_at
+FROM 
+    `walmart`.`bronze`.`customers`
+02:08:59.578355 [debug]: drop(query_span_guard) (span exit/export) took 350.705µs
+02:08:59.579241 [debug]: Applying tags to relation None
+02:08:59.581282 [info ]: Finished running [  2.57s] model silver_t.customers_t [success]
+02:08:59.582853 [debug]: Finished thread pool wait [ 18.51s]
+02:08:59.581736 [info ]:  Succeeded model silver_t.customers_t (incremental) [7 of 7 in 2.63s]
+02:08:59.585038 [debug]: MATERIALIZING INCREMENTAL
+02:08:59.586325 [debug]: create_debug_span(...).entered() took 27.5µs
+02:08:59.968122 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 381.213934ms
+02:08:59.968211 [debug]: reader.schema() took 6.9µs
+02:08:59.972419 [debug]: batch-consume loop (for res in reader) took 4.165865ms
+02:08:59.976426 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 389.617165ms
+02:08:59.977065 [debug]: concat_batches + normalize_result_column_names took 413.807µs
+02:08:59.977252 [debug]: record_current_span_status_from_attrs took 11.401µs
+02:08:59.977571 [debug]: Query executed on node model.walmart_project.order_items_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.order_items_t", "profile_name": "walmart_project", "target_name": "dev"} */
+DESCRIBE TABLE EXTENDED `walmart`.`silver_t`.`order_items_t` AS JSON
+02:08:59.977663 [debug]: drop(query_span_guard) (span exit/export) took 93.302µs
+02:08:59.979309 [debug]: Invalid value for on_schema_change (None) specified. Setting default value of ignore.
+02:08:59.985578 [debug]: create_debug_span(...).entered() took 33.5µs
+02:09:00.273898 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 288.006583ms
+02:09:00.274251 [debug]: reader.schema() took 10.6µs
+02:09:00.280294 [debug]: batch-consume loop (for res in reader) took 5.774989ms
+02:09:00.283805 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 297.965738ms
+02:09:00.283894 [debug]: concat_batches + normalize_result_column_names took 22.8µs
+02:09:00.283935 [debug]: record_current_span_status_from_attrs took 10.8µs
+02:09:00.283969 [debug]: Query executed on node model.walmart_project.order_items_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.order_items_t", "profile_name": "walmart_project", "target_name": "dev"} */
+SELECT
+    table_catalog,
+    table_schema,
+    table_name,
+    filter_name,
+    target_columns
+  FROM `walmart`.`information_schema`.`row_filters`
+  WHERE table_catalog = 'walmart'
+    AND table_schema = 'silver_t'
+    AND table_name = 'order_items_t'
+02:09:00.284052 [debug]: drop(query_span_guard) (span exit/export) took 86.201µs
+02:09:00.288532 [debug]: Writing runtime sql for node "model.walmart_project.order_items_t"
+02:09:00.292289 [debug]: create_debug_span(...).entered() took 34.3µs
+02:09:02.214074 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.921300304s
+02:09:02.215076 [debug]: reader.schema() took 7µs
+02:09:02.222795 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 1.930268143s
+02:09:02.222886 [debug]: concat_batches + normalize_result_column_names took 15.6µs
+02:09:02.222929 [debug]: record_current_span_status_from_attrs took 12µs
+02:09:02.222964 [debug]: Query executed on node model.walmart_project.order_items_t:
+/* {"app": "dbt", "dbt_version": "2.0.0", "invocation_id": "01a2c4b4-d1b9-7642-a489-6c27a0fa840a", "node_id": "model.walmart_project.order_items_t", "profile_name": "walmart_project", "target_name": "dev"} */
+create or replace table `walmart`.`silver_t`.`order_items_t`
+      
+      
+    
+      using delta
+    
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      as
+      SELECT
+    *, 
+    current_timestamp() AS processed_at
+FROM 
+    `walmart`.`bronze`.`order_items`
+02:09:02.223056 [debug]: drop(query_span_guard) (span exit/export) took 93.402µs
+02:09:02.223819 [debug]: Applying tags to relation None
+02:09:02.226409 [info ]: Finished running [  2.70s] model silver_t.order_items_t [success]
+02:09:02.227966 [info ]: Finished running [ 21.22s] (7 nodes, 0 skipped, 0 errors)
+02:09:02.228400 [info ]:  Succeeded model silver_t.order_items_t (incremental) [5 of 7 in 2.76s]
+02:09:02.745867 [info ]: 
+==================== Execution Summary =====================
+Finished 'run' successfully for target 'dev' [28.4s]
+Processed: 7 models
+Summary: 7 total | 7 success
