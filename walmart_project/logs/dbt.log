@@ -13097,3 +13097,1459 @@ FROM
 Finished 'run' successfully for target 'dev' [28.4s]
 Processed: 7 models
 Summary: 7 total | 7 success
+[0m15:10:46.216490 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7299a8d89a90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7299aaf54910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7299a78bbb10>]}
+
+
+============================== 15:10:46.280482 | 79ade873-880c-4608-9fd5-814de898a90f ==============================
+[0m15:10:46.280482 [info ] [MainThread]: Running with dbt=1.12.8
+[0m15:10:46.281919 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'empty': 'None', 'profiles_dir': '/home/tmxcode/Desktop/Data_Project_DBT/walmart_project', 'no_print': 'None', 'warn_error': 'None', 'hints_enabled': 'True', 'write_json': 'True', 'printer_width': '80', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'fail_fast': 'False', 'maximum_seed_size_mib': '1', 'use_colors': 'True', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'log_format': 'default', 'use_experimental_parser': 'False', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt test', 'partial_parse': 'True', 'indirect_selection': 'eager', 'quiet': 'False', 'log_path': '/home/tmxcode/Desktop/Data_Project_DBT/walmart_project/logs', 'static_parser': 'True'}
+[0m15:10:48.429610 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m15:10:48.430764 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m15:10:48.431710 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m15:10:50.724497 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '79ade873-880c-4608-9fd5-814de898a90f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7299a8aaeb10>]}
+[0m15:10:50.829782 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '79ade873-880c-4608-9fd5-814de898a90f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7299a8aed040>]}
+[0m15:10:50.830631 [info ] [MainThread]: Registered adapter: databricks=1.13.2
+[0m15:10:51.186034 [debug] [MainThread]: checksum: ee80a3227dd07f0b1adbdf801366f7fe3e9c26ef73bf49e047fe3d079ad3df15, vars: {}, profile: walmart_project, target: dev, version: 1.12.8
+[0m15:10:51.510487 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 2 files added, 6 files changed.
+[0m15:10:51.511159 [debug] [MainThread]: Partial parsing: added file: walmart_project://models/silver_b/refer.sql
+[0m15:10:51.511582 [debug] [MainThread]: Partial parsing: added file: walmart_project://models/silver_b/obt_b.sql
+[0m15:10:51.512035 [debug] [MainThread]: Partial parsing: updated file: walmart_project://models/silver_t/customers_t.sql
+[0m15:10:51.512563 [debug] [MainThread]: Partial parsing: updated file: walmart_project://models/silver_t/products_t.sql
+[0m15:10:51.513068 [debug] [MainThread]: Partial parsing: updated file: walmart_project://models/silver_t/orders_t.sql
+[0m15:10:51.513558 [debug] [MainThread]: Partial parsing: updated file: walmart_project://models/silver_t/order_items_t.sql
+[0m15:10:51.514011 [debug] [MainThread]: Partial parsing: updated file: walmart_project://models/silver_t/stores_t.sql
+[0m15:10:51.514500 [debug] [MainThread]: Partial parsing: updated file: walmart_project://models/silver_t/employees_t.sql
+[0m15:10:51.772769 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Compilation Error in model obt_b (models/silver_b/obt_b.sql)
+  expected token ':', got ','
+    line 19
+      "table" "walmart.silver_t.customers_t",
+[0m15:10:51.773648 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": false, "command_wall_clock_time": 5.707695, "process_in_blocks": "109304", "process_kernel_time": 0.542094, "process_mem_max_rss": "257756", "process_out_blocks": "24", "process_user_time": 5.58589}
+[0m15:10:51.774406 [debug] [MainThread]: Command `dbt test` failed at 15:10:51.774302 after 5.71 seconds
+[0m15:10:51.774898 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7299905c6150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7299905c6350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72999064dc70>]}
+[0m15:10:51.775314 [debug] [MainThread]: Flushing usage events
+[0m15:10:52.028044 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:12:12.442040 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b58e2079a90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b58e437c910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b58e0babb10>]}
+
+
+============================== 15:12:12.445399 | f27d64b7-ca06-4be2-8580-b1d374120c28 ==============================
+[0m15:12:12.445399 [info ] [MainThread]: Running with dbt=1.12.8
+[0m15:12:12.446229 [debug] [MainThread]: running dbt with arguments {'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'log_format': 'default', 'partial_parse': 'True', 'log_path': '/home/tmxcode/Desktop/Data_Project_DBT/walmart_project/logs', 'no_print': 'None', 'log_cache_events': 'False', 'maximum_seed_size_mib': '1', 'invocation_command': 'dbt test', 'fail_fast': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'version_check': 'True', 'empty': 'None', 'static_parser': 'True', 'target_path': 'None', 'profiles_dir': '/home/tmxcode/Desktop/Data_Project_DBT/walmart_project', 'printer_width': '80', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None'}
+[0m15:12:13.643934 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m15:12:13.644522 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m15:12:13.645017 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m15:12:14.261592 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'f27d64b7-ca06-4be2-8580-b1d374120c28', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b58e1daeb10>]}
+[0m15:12:14.340201 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'f27d64b7-ca06-4be2-8580-b1d374120c28', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b58e1ddd040>]}
+[0m15:12:14.341171 [info ] [MainThread]: Registered adapter: databricks=1.13.2
+[0m15:12:14.503692 [debug] [MainThread]: checksum: ee80a3227dd07f0b1adbdf801366f7fe3e9c26ef73bf49e047fe3d079ad3df15, vars: {}, profile: walmart_project, target: dev, version: 1.12.8
+[0m15:12:14.831325 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:12:14.831807 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m15:12:14.832140 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:12:14.845087 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'f27d64b7-ca06-4be2-8580-b1d374120c28', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b58c5a23a50>]}
+[0m15:12:15.034353 [debug] [MainThread]: Wrote artifact WritableManifest to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/manifest.json
+[0m15:12:15.095587 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/semantic_manifest.json
+[0m15:12:15.152390 [debug] [MainThread]: Wrote artifact OsiDocument to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/osi_document.json
+[0m15:12:15.293186 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'f27d64b7-ca06-4be2-8580-b1d374120c28', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b58c587f200>]}
+[0m15:12:15.294414 [info ] [MainThread]: Found 9 models, 14 data tests, 6 sources, 791 macros
+[0m15:12:15.295379 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'f27d64b7-ca06-4be2-8580-b1d374120c28', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b58c588f230>]}
+[0m15:12:15.301791 [info ] [MainThread]: 
+[0m15:12:15.302834 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:12:15.303669 [info ] [MainThread]: 
+[0m15:12:15.304947 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=master) - Creating connection
+[0m15:12:15.305711 [debug] [MainThread]: Acquiring new databricks connection 'master'
+[0m15:12:15.319290 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=list_walmart_silver_t) - Creating connection
+[0m15:12:15.320421 [debug] [ThreadPool]: Acquiring new databricks connection 'list_walmart_silver_t'
+[0m15:12:15.343740 [debug] [ThreadPool]: Using databricks connection "list_walmart_silver_t"
+[0m15:12:15.344331 [debug] [ThreadPool]: On list_walmart_silver_t: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "f27d64b7-ca06-4be2-8580-b1d374120c28", "connection_name": "list_walmart_silver_t"} */
+
+    
+SELECT
+  table_name,
+  if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+  lower(data_source_format) AS file_format,
+  table_owner,
+  if(
+    table_type IN (
+      'EXTERNAL',
+      'MANAGED',
+      'MANAGED_SHALLOW_CLONE',
+      'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+  ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'walmart'
+  AND table_schema = 'silver_t'
+
+  
+[0m15:12:15.344781 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:12:16.387286 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f2048d-4ed0-153e-bdb3-979ff0871f23) - Created
+[0m15:12:20.875962 [debug] [ThreadPool]: SQL status: OK in 5.530 seconds
+[0m15:12:21.020739 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f2048d-4ed0-153e-bdb3-979ff0871f23, command-id=01f2048d-4efe-15d0-83e3-b0a071817a54) - Closing
+[0m15:12:21.116156 [debug] [ThreadPool]: On list_walmart_silver_t: Close
+[0m15:12:21.117229 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f2048d-4ed0-153e-bdb3-979ff0871f23) - Closing
+[0m15:12:21.208328 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=list_walmart_dbt_schema) - Creating connection
+[0m15:12:21.211027 [debug] [ThreadPool]: Acquiring new databricks connection 'list_walmart_dbt_schema'
+[0m15:12:21.213641 [debug] [ThreadPool]: Using databricks connection "list_walmart_dbt_schema"
+[0m15:12:21.214642 [debug] [ThreadPool]: On list_walmart_dbt_schema: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "f27d64b7-ca06-4be2-8580-b1d374120c28", "connection_name": "list_walmart_dbt_schema"} */
+
+    
+SELECT
+  table_name,
+  if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+  lower(data_source_format) AS file_format,
+  table_owner,
+  if(
+    table_type IN (
+      'EXTERNAL',
+      'MANAGED',
+      'MANAGED_SHALLOW_CLONE',
+      'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+  ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'walmart'
+  AND table_schema = 'dbt_schema'
+
+  
+[0m15:12:21.215577 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:12:21.384155 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f2048d-51eb-15ad-b989-3f3892b04859) - Created
+[0m15:12:21.908199 [debug] [ThreadPool]: SQL status: OK in 0.690 seconds
+[0m15:12:21.953922 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f2048d-51eb-15ad-b989-3f3892b04859, command-id=01f2048d-51fa-11ee-bfaf-d993a959d061) - Closing
+[0m15:12:21.955439 [debug] [ThreadPool]: On list_walmart_dbt_schema: Close
+[0m15:12:21.956370 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f2048d-51eb-15ad-b989-3f3892b04859) - Closing
+[0m15:12:22.060640 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'f27d64b7-ca06-4be2-8580-b1d374120c28', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b58c4dedf30>]}
+[0m15:12:22.094738 [debug] [Thread-3 (]: Began running node test.walmart_project.greater_than_orders_t_total_amount.68f650d56e
+[0m15:12:22.095321 [info ] [Thread-3 (]: 1 of 14 START test greater_than_orders_t_total_amount .......................... [RUN]
+[0m15:12:22.096132 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.greater_than_orders_t_total_amount.68f650d56e) - Creating connection
+[0m15:12:22.096630 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.greater_than_orders_t_total_amount.68f650d56e'
+[0m15:12:22.097063 [debug] [Thread-3 (]: Began compiling node test.walmart_project.greater_than_orders_t_total_amount.68f650d56e
+[0m15:12:22.115502 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.greater_than_orders_t_total_amount.68f650d56e"
+[0m15:12:22.116757 [debug] [Thread-3 (]: Began executing node test.walmart_project.greater_than_orders_t_total_amount.68f650d56e
+[0m15:12:22.138184 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.greater_than_orders_t_total_amount.68f650d56e"
+[0m15:12:22.139063 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.greater_than_orders_t_total_amount.68f650d56e"
+[0m15:12:22.139645 [debug] [Thread-3 (]: On test.walmart_project.greater_than_orders_t_total_amount.68f650d56e: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "f27d64b7-ca06-4be2-8580-b1d374120c28", "node_id": "test.walmart_project.greater_than_orders_t_total_amount.68f650d56e"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+
+select *
+from `walmart`.`silver_t`.`orders_t`
+where total_amount <= 0
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:12:22.140160 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:12:22.327529 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-527a-1bab-84ca-5476662503a2) - Created
+[0m15:12:23.674442 [debug] [Thread-3 (]: SQL status: OK in 1.530 seconds
+[0m15:12:23.737266 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f2048d-527a-1bab-84ca-5476662503a2, command-id=01f2048d-528a-10fb-a741-2c928fce9312) - Closing
+[0m15:12:23.746367 [debug] [Thread-3 (]: On test.walmart_project.greater_than_orders_t_total_amount.68f650d56e: Close
+[0m15:12:23.747474 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-527a-1bab-84ca-5476662503a2) - Closing
+[0m15:12:23.836881 [info ] [Thread-3 (]: 1 of 14 PASS greater_than_orders_t_total_amount ................................ [[32mPASS[0m in 1.74s]
+[0m15:12:23.838126 [debug] [Thread-3 (]: Finished running node test.walmart_project.greater_than_orders_t_total_amount.68f650d56e
+[0m15:12:23.839041 [debug] [Thread-3 (]: Began running node test.walmart_project.greater_than_products_t_price.4c1c38b750
+[0m15:12:23.840049 [info ] [Thread-3 (]: 2 of 14 START test greater_than_products_t_price ............................... [RUN]
+[0m15:12:23.841712 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.greater_than_products_t_price.4c1c38b750) - Creating connection
+[0m15:12:23.842716 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.greater_than_products_t_price.4c1c38b750'
+[0m15:12:23.843582 [debug] [Thread-3 (]: Began compiling node test.walmart_project.greater_than_products_t_price.4c1c38b750
+[0m15:12:23.856763 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.greater_than_products_t_price.4c1c38b750"
+[0m15:12:23.858124 [debug] [Thread-3 (]: Began executing node test.walmart_project.greater_than_products_t_price.4c1c38b750
+[0m15:12:23.860642 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.greater_than_products_t_price.4c1c38b750"
+[0m15:12:23.861351 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.greater_than_products_t_price.4c1c38b750"
+[0m15:12:23.861851 [debug] [Thread-3 (]: On test.walmart_project.greater_than_products_t_price.4c1c38b750: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "f27d64b7-ca06-4be2-8580-b1d374120c28", "node_id": "test.walmart_project.greater_than_products_t_price.4c1c38b750"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+
+select *
+from `walmart`.`silver_t`.`products_t`
+where price <= 0
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:12:23.862300 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:12:24.088646 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-5388-1864-8e13-72bd8f7f972c) - Created
+[0m15:12:24.749297 [debug] [Thread-3 (]: SQL status: OK in 0.890 seconds
+[0m15:12:24.756425 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f2048d-5388-1864-8e13-72bd8f7f972c, command-id=01f2048d-5395-1cd1-93e6-e2b2bff956e6) - Closing
+[0m15:12:24.757299 [debug] [Thread-3 (]: On test.walmart_project.greater_than_products_t_price.4c1c38b750: Close
+[0m15:12:24.757769 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-5388-1864-8e13-72bd8f7f972c) - Closing
+[0m15:12:24.838072 [info ] [Thread-3 (]: 2 of 14 PASS greater_than_products_t_price ..................................... [[32mPASS[0m in 1.00s]
+[0m15:12:24.839734 [debug] [Thread-3 (]: Finished running node test.walmart_project.greater_than_products_t_price.4c1c38b750
+[0m15:12:24.840730 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_employees_t_employee_id.f8f9467a05
+[0m15:12:24.841691 [info ] [Thread-3 (]: 3 of 14 START test not_null_employees_t_employee_id ............................ [RUN]
+[0m15:12:24.843147 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_employees_t_employee_id.f8f9467a05) - Creating connection
+[0m15:12:24.844169 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_employees_t_employee_id.f8f9467a05'
+[0m15:12:24.844930 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_employees_t_employee_id.f8f9467a05
+[0m15:12:24.868358 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_employees_t_employee_id.f8f9467a05"
+[0m15:12:24.870069 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_employees_t_employee_id.f8f9467a05
+[0m15:12:24.874006 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_employees_t_employee_id.f8f9467a05"
+[0m15:12:24.875425 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_employees_t_employee_id.f8f9467a05"
+[0m15:12:24.876542 [debug] [Thread-3 (]: On test.walmart_project.not_null_employees_t_employee_id.f8f9467a05: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "f27d64b7-ca06-4be2-8580-b1d374120c28", "node_id": "test.walmart_project.not_null_employees_t_employee_id.f8f9467a05"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select employee_id
+from `walmart`.`silver_t`.`employees_t`
+where employee_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:12:24.877542 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:12:25.035512 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-5419-1770-a12b-6039a6463df4) - Created
+[0m15:12:25.686230 [debug] [Thread-3 (]: SQL status: OK in 0.810 seconds
+[0m15:12:25.698510 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f2048d-5419-1770-a12b-6039a6463df4, command-id=01f2048d-5427-1570-ae65-e377ba2c0f6f) - Closing
+[0m15:12:25.700226 [debug] [Thread-3 (]: On test.walmart_project.not_null_employees_t_employee_id.f8f9467a05: Close
+[0m15:12:25.701551 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-5419-1770-a12b-6039a6463df4) - Closing
+[0m15:12:25.783671 [info ] [Thread-3 (]: 3 of 14 PASS not_null_employees_t_employee_id .................................. [[32mPASS[0m in 0.94s]
+[0m15:12:25.784881 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_employees_t_employee_id.f8f9467a05
+[0m15:12:25.785920 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_employees_t_first_name.b40d9bc240
+[0m15:12:25.786921 [info ] [Thread-3 (]: 4 of 14 START test not_null_employees_t_first_name ............................. [RUN]
+[0m15:12:25.788348 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_employees_t_first_name.b40d9bc240) - Creating connection
+[0m15:12:25.789308 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_employees_t_first_name.b40d9bc240'
+[0m15:12:25.790120 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_employees_t_first_name.b40d9bc240
+[0m15:12:25.802598 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_employees_t_first_name.b40d9bc240"
+[0m15:12:25.803782 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_employees_t_first_name.b40d9bc240
+[0m15:12:25.806518 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_employees_t_first_name.b40d9bc240"
+[0m15:12:25.807479 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_employees_t_first_name.b40d9bc240"
+[0m15:12:25.808137 [debug] [Thread-3 (]: On test.walmart_project.not_null_employees_t_first_name.b40d9bc240: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "f27d64b7-ca06-4be2-8580-b1d374120c28", "node_id": "test.walmart_project.not_null_employees_t_first_name.b40d9bc240"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select first_name
+from `walmart`.`silver_t`.`employees_t`
+where first_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:12:25.808853 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:12:25.953898 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-54a9-139f-89d5-13e4d0f86514) - Created
+[0m15:12:26.406867 [debug] [Thread-3 (]: SQL status: OK in 0.600 seconds
+[0m15:12:26.417970 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f2048d-54a9-139f-89d5-13e4d0f86514, command-id=01f2048d-54b3-1b90-ac2f-6edf68384b93) - Closing
+[0m15:12:26.419688 [debug] [Thread-3 (]: On test.walmart_project.not_null_employees_t_first_name.b40d9bc240: Close
+[0m15:12:26.420810 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-54a9-139f-89d5-13e4d0f86514) - Closing
+[0m15:12:26.503428 [info ] [Thread-3 (]: 4 of 14 PASS not_null_employees_t_first_name ................................... [[32mPASS[0m in 0.72s]
+[0m15:12:26.504672 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_employees_t_first_name.b40d9bc240
+[0m15:12:26.505176 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_employees_t_last_name.365c3f1d8c
+[0m15:12:26.505619 [info ] [Thread-3 (]: 5 of 14 START test not_null_employees_t_last_name .............................. [RUN]
+[0m15:12:26.506323 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_employees_t_last_name.365c3f1d8c) - Creating connection
+[0m15:12:26.506780 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_employees_t_last_name.365c3f1d8c'
+[0m15:12:26.507212 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_employees_t_last_name.365c3f1d8c
+[0m15:12:26.517080 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_employees_t_last_name.365c3f1d8c"
+[0m15:12:26.518254 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_employees_t_last_name.365c3f1d8c
+[0m15:12:26.520907 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_employees_t_last_name.365c3f1d8c"
+[0m15:12:26.521755 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_employees_t_last_name.365c3f1d8c"
+[0m15:12:26.522426 [debug] [Thread-3 (]: On test.walmart_project.not_null_employees_t_last_name.365c3f1d8c: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "f27d64b7-ca06-4be2-8580-b1d374120c28", "node_id": "test.walmart_project.not_null_employees_t_last_name.365c3f1d8c"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select last_name
+from `walmart`.`silver_t`.`employees_t`
+where last_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:12:26.522936 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:12:26.698173 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-5516-166e-81f1-10483793f609) - Created
+[0m15:12:27.062732 [debug] [Thread-3 (]: SQL status: OK in 0.540 seconds
+[0m15:12:27.069686 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f2048d-5516-166e-81f1-10483793f609, command-id=01f2048d-5524-1117-ba67-f6e0a57dfb73) - Closing
+[0m15:12:27.070513 [debug] [Thread-3 (]: On test.walmart_project.not_null_employees_t_last_name.365c3f1d8c: Close
+[0m15:12:27.070970 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-5516-166e-81f1-10483793f609) - Closing
+[0m15:12:27.147464 [info ] [Thread-3 (]: 5 of 14 PASS not_null_employees_t_last_name .................................... [[32mPASS[0m in 0.64s]
+[0m15:12:27.148932 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_employees_t_last_name.365c3f1d8c
+[0m15:12:27.149770 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_orders_t_order_id.b12105be37
+[0m15:12:27.150782 [info ] [Thread-3 (]: 6 of 14 START test not_null_orders_t_order_id .................................. [RUN]
+[0m15:12:27.152297 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_orders_t_order_id.b12105be37) - Creating connection
+[0m15:12:27.153162 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_orders_t_order_id.b12105be37'
+[0m15:12:27.154068 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_orders_t_order_id.b12105be37
+[0m15:12:27.170825 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_orders_t_order_id.b12105be37"
+[0m15:12:27.172086 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_orders_t_order_id.b12105be37
+[0m15:12:27.175823 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_orders_t_order_id.b12105be37"
+[0m15:12:27.177147 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_orders_t_order_id.b12105be37"
+[0m15:12:27.178274 [debug] [Thread-3 (]: On test.walmart_project.not_null_orders_t_order_id.b12105be37: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "f27d64b7-ca06-4be2-8580-b1d374120c28", "node_id": "test.walmart_project.not_null_orders_t_order_id.b12105be37"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from `walmart`.`silver_t`.`orders_t`
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:12:27.179119 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:12:27.329481 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-557a-187b-aae4-e9da8e8e508c) - Created
+[0m15:12:27.685139 [debug] [Thread-3 (]: SQL status: OK in 0.510 seconds
+[0m15:12:27.697262 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f2048d-557a-187b-aae4-e9da8e8e508c, command-id=01f2048d-5585-1c2a-90cb-1bbefed01b9c) - Closing
+[0m15:12:27.699017 [debug] [Thread-3 (]: On test.walmart_project.not_null_orders_t_order_id.b12105be37: Close
+[0m15:12:27.700056 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-557a-187b-aae4-e9da8e8e508c) - Closing
+[0m15:12:27.777004 [info ] [Thread-3 (]: 6 of 14 PASS not_null_orders_t_order_id ........................................ [[32mPASS[0m in 0.62s]
+[0m15:12:27.778603 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_orders_t_order_id.b12105be37
+[0m15:12:27.779680 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2
+[0m15:12:27.780707 [info ] [Thread-3 (]: 7 of 14 START test not_null_orders_t_payment_method ............................ [RUN]
+[0m15:12:27.782052 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2) - Creating connection
+[0m15:12:27.782835 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2'
+[0m15:12:27.783360 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2
+[0m15:12:27.792342 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2"
+[0m15:12:27.793321 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2
+[0m15:12:27.796854 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2"
+[0m15:12:27.798114 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2"
+[0m15:12:27.799236 [debug] [Thread-3 (]: On test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "f27d64b7-ca06-4be2-8580-b1d374120c28", "node_id": "test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select payment_method
+from `walmart`.`silver_t`.`orders_t`
+where payment_method is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:12:27.800412 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:12:27.939987 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-55d8-1375-a295-72c73553ce1c) - Created
+[0m15:12:28.343659 [debug] [Thread-3 (]: SQL status: OK in 0.540 seconds
+[0m15:12:28.355677 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f2048d-55d8-1375-a295-72c73553ce1c, command-id=01f2048d-55e2-143a-9e05-41470a50df59) - Closing
+[0m15:12:28.357352 [debug] [Thread-3 (]: On test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2: Close
+[0m15:12:28.358434 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-55d8-1375-a295-72c73553ce1c) - Closing
+[0m15:12:28.435530 [info ] [Thread-3 (]: 7 of 14 PASS not_null_orders_t_payment_method .................................. [[32mPASS[0m in 0.65s]
+[0m15:12:28.436625 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2
+[0m15:12:28.437184 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba
+[0m15:12:28.437933 [info ] [Thread-3 (]: 8 of 14 START test not_null_orders_t_total_amount .............................. [RUN]
+[0m15:12:28.439365 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba) - Creating connection
+[0m15:12:28.440352 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba'
+[0m15:12:28.441262 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba
+[0m15:12:28.458245 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba"
+[0m15:12:28.459892 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba
+[0m15:12:28.462192 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba"
+[0m15:12:28.462861 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba"
+[0m15:12:28.463389 [debug] [Thread-3 (]: On test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "f27d64b7-ca06-4be2-8580-b1d374120c28", "node_id": "test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select total_amount
+from `walmart`.`silver_t`.`orders_t`
+where total_amount is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:12:28.463890 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:12:28.658501 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-563e-1391-ba85-6347a4a4fe75) - Created
+[0m15:12:28.996506 [debug] [Thread-3 (]: SQL status: OK in 0.530 seconds
+[0m15:12:29.007134 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f2048d-563e-1391-ba85-6347a4a4fe75, command-id=01f2048d-5650-1036-8320-e8677f713c85) - Closing
+[0m15:12:29.008017 [debug] [Thread-3 (]: On test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba: Close
+[0m15:12:29.008503 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-563e-1391-ba85-6347a4a4fe75) - Closing
+[0m15:12:29.091070 [info ] [Thread-3 (]: 8 of 14 PASS not_null_orders_t_total_amount .................................... [[32mPASS[0m in 0.65s]
+[0m15:12:29.092749 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba
+[0m15:12:29.093840 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_products_t_price.1039e9eb74
+[0m15:12:29.094853 [info ] [Thread-3 (]: 9 of 14 START test not_null_products_t_price ................................... [RUN]
+[0m15:12:29.096386 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_products_t_price.1039e9eb74) - Creating connection
+[0m15:12:29.097459 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_products_t_price.1039e9eb74'
+[0m15:12:29.098254 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_products_t_price.1039e9eb74
+[0m15:12:29.112935 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_products_t_price.1039e9eb74"
+[0m15:12:29.114082 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_products_t_price.1039e9eb74
+[0m15:12:29.116953 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_products_t_price.1039e9eb74"
+[0m15:12:29.118280 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_products_t_price.1039e9eb74"
+[0m15:12:29.119107 [debug] [Thread-3 (]: On test.walmart_project.not_null_products_t_price.1039e9eb74: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "f27d64b7-ca06-4be2-8580-b1d374120c28", "node_id": "test.walmart_project.not_null_products_t_price.1039e9eb74"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select price
+from `walmart`.`silver_t`.`products_t`
+where price is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:12:29.119894 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:12:29.310117 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-56a9-1fde-9cef-821c92b70930) - Created
+[0m15:12:29.697756 [debug] [Thread-3 (]: SQL status: OK in 0.580 seconds
+[0m15:12:29.703636 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f2048d-56a9-1fde-9cef-821c92b70930, command-id=01f2048d-56b4-17d4-ad27-e874d6902f9b) - Closing
+[0m15:12:29.704437 [debug] [Thread-3 (]: On test.walmart_project.not_null_products_t_price.1039e9eb74: Close
+[0m15:12:29.704897 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-56a9-1fde-9cef-821c92b70930) - Closing
+[0m15:12:29.822950 [info ] [Thread-3 (]: 9 of 14 PASS not_null_products_t_price ......................................... [[32mPASS[0m in 0.73s]
+[0m15:12:29.824524 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_products_t_price.1039e9eb74
+[0m15:12:29.825706 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_products_t_product_id.ce54de85ec
+[0m15:12:29.826502 [info ] [Thread-3 (]: 10 of 14 START test not_null_products_t_product_id ............................. [RUN]
+[0m15:12:29.827925 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_products_t_product_id.ce54de85ec) - Creating connection
+[0m15:12:29.828892 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_products_t_product_id.ce54de85ec'
+[0m15:12:29.829728 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_products_t_product_id.ce54de85ec
+[0m15:12:29.848919 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_products_t_product_id.ce54de85ec"
+[0m15:12:29.850157 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_products_t_product_id.ce54de85ec
+[0m15:12:29.852613 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_products_t_product_id.ce54de85ec"
+[0m15:12:29.853393 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_products_t_product_id.ce54de85ec"
+[0m15:12:29.853959 [debug] [Thread-3 (]: On test.walmart_project.not_null_products_t_product_id.ce54de85ec: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "f27d64b7-ca06-4be2-8580-b1d374120c28", "node_id": "test.walmart_project.not_null_products_t_product_id.ce54de85ec"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select product_id
+from `walmart`.`silver_t`.`products_t`
+where product_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:12:29.854438 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:12:30.096173 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-5721-1017-a918-92876daf52a2) - Created
+[0m15:12:30.441929 [debug] [Thread-3 (]: SQL status: OK in 0.590 seconds
+[0m15:12:30.448024 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f2048d-5721-1017-a918-92876daf52a2, command-id=01f2048d-572b-10c8-8086-f417a67abf89) - Closing
+[0m15:12:30.448937 [debug] [Thread-3 (]: On test.walmart_project.not_null_products_t_product_id.ce54de85ec: Close
+[0m15:12:30.449442 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-5721-1017-a918-92876daf52a2) - Closing
+[0m15:12:30.593747 [info ] [Thread-3 (]: 10 of 14 PASS not_null_products_t_product_id ................................... [[32mPASS[0m in 0.77s]
+[0m15:12:30.595431 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_products_t_product_id.ce54de85ec
+[0m15:12:30.596178 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_products_t_product_name.83672bbfbd
+[0m15:12:30.596695 [info ] [Thread-3 (]: 11 of 14 START test not_null_products_t_product_name ........................... [RUN]
+[0m15:12:30.597604 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_products_t_product_name.83672bbfbd) - Creating connection
+[0m15:12:30.598100 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_products_t_product_name.83672bbfbd'
+[0m15:12:30.598544 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_products_t_product_name.83672bbfbd
+[0m15:12:30.607015 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_products_t_product_name.83672bbfbd"
+[0m15:12:30.607791 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_products_t_product_name.83672bbfbd
+[0m15:12:30.609436 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_products_t_product_name.83672bbfbd"
+[0m15:12:30.609968 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_products_t_product_name.83672bbfbd"
+[0m15:12:30.610435 [debug] [Thread-3 (]: On test.walmart_project.not_null_products_t_product_name.83672bbfbd: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "f27d64b7-ca06-4be2-8580-b1d374120c28", "node_id": "test.walmart_project.not_null_products_t_product_name.83672bbfbd"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select product_name
+from `walmart`.`silver_t`.`products_t`
+where product_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:12:30.610896 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:12:30.782904 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-5788-1aa7-98ca-3c383567510b) - Created
+[0m15:12:31.137309 [debug] [Thread-3 (]: SQL status: OK in 0.530 seconds
+[0m15:12:31.143936 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f2048d-5788-1aa7-98ca-3c383567510b, command-id=01f2048d-5795-1153-9c35-c65a86cbfeff) - Closing
+[0m15:12:31.145231 [debug] [Thread-3 (]: On test.walmart_project.not_null_products_t_product_name.83672bbfbd: Close
+[0m15:12:31.146292 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-5788-1aa7-98ca-3c383567510b) - Closing
+[0m15:12:31.231841 [info ] [Thread-3 (]: 11 of 14 PASS not_null_products_t_product_name ................................. [[32mPASS[0m in 0.63s]
+[0m15:12:31.233299 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_products_t_product_name.83672bbfbd
+[0m15:12:31.234408 [debug] [Thread-3 (]: Began running node test.walmart_project.unique_employees_t_employee_id.b1107b6654
+[0m15:12:31.235405 [info ] [Thread-3 (]: 12 of 14 START test unique_employees_t_employee_id ............................. [RUN]
+[0m15:12:31.236876 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.unique_employees_t_employee_id.b1107b6654) - Creating connection
+[0m15:12:31.237867 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.unique_employees_t_employee_id.b1107b6654'
+[0m15:12:31.238810 [debug] [Thread-3 (]: Began compiling node test.walmart_project.unique_employees_t_employee_id.b1107b6654
+[0m15:12:31.258860 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.unique_employees_t_employee_id.b1107b6654"
+[0m15:12:31.260043 [debug] [Thread-3 (]: Began executing node test.walmart_project.unique_employees_t_employee_id.b1107b6654
+[0m15:12:31.263783 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.unique_employees_t_employee_id.b1107b6654"
+[0m15:12:31.265292 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.unique_employees_t_employee_id.b1107b6654"
+[0m15:12:31.266386 [debug] [Thread-3 (]: On test.walmart_project.unique_employees_t_employee_id.b1107b6654: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "f27d64b7-ca06-4be2-8580-b1d374120c28", "node_id": "test.walmart_project.unique_employees_t_employee_id.b1107b6654"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    employee_id as unique_field,
+    count(*) as n_records
+
+from `walmart`.`silver_t`.`employees_t`
+where employee_id is not null
+group by employee_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:12:31.267573 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:12:31.536666 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-57fc-185f-b3a4-9cc8c5e700c8) - Created
+[0m15:12:32.499485 [debug] [Thread-3 (]: SQL status: OK in 1.230 seconds
+[0m15:12:32.511403 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f2048d-57fc-185f-b3a4-9cc8c5e700c8, command-id=01f2048d-5807-139c-a69e-b1c7a366618f) - Closing
+[0m15:12:32.513110 [debug] [Thread-3 (]: On test.walmart_project.unique_employees_t_employee_id.b1107b6654: Close
+[0m15:12:32.514150 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-57fc-185f-b3a4-9cc8c5e700c8) - Closing
+[0m15:12:32.613814 [info ] [Thread-3 (]: 12 of 14 PASS unique_employees_t_employee_id ................................... [[32mPASS[0m in 1.38s]
+[0m15:12:32.615119 [debug] [Thread-3 (]: Finished running node test.walmart_project.unique_employees_t_employee_id.b1107b6654
+[0m15:12:32.616214 [debug] [Thread-3 (]: Began running node test.walmart_project.unique_orders_t_order_id.2d8d10a28b
+[0m15:12:32.617260 [info ] [Thread-3 (]: 13 of 14 START test unique_orders_t_order_id ................................... [RUN]
+[0m15:12:32.618735 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.unique_orders_t_order_id.2d8d10a28b) - Creating connection
+[0m15:12:32.619650 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.unique_orders_t_order_id.2d8d10a28b'
+[0m15:12:32.620515 [debug] [Thread-3 (]: Began compiling node test.walmart_project.unique_orders_t_order_id.2d8d10a28b
+[0m15:12:32.633677 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.unique_orders_t_order_id.2d8d10a28b"
+[0m15:12:32.634901 [debug] [Thread-3 (]: Began executing node test.walmart_project.unique_orders_t_order_id.2d8d10a28b
+[0m15:12:32.638742 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.unique_orders_t_order_id.2d8d10a28b"
+[0m15:12:32.639993 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.unique_orders_t_order_id.2d8d10a28b"
+[0m15:12:32.641036 [debug] [Thread-3 (]: On test.walmart_project.unique_orders_t_order_id.2d8d10a28b: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "f27d64b7-ca06-4be2-8580-b1d374120c28", "node_id": "test.walmart_project.unique_orders_t_order_id.2d8d10a28b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    order_id as unique_field,
+    count(*) as n_records
+
+from `walmart`.`silver_t`.`orders_t`
+where order_id is not null
+group by order_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:12:32.642156 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:12:32.831051 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-58c1-111d-bcad-841491830e86) - Created
+[0m15:12:33.334241 [debug] [Thread-3 (]: SQL status: OK in 0.690 seconds
+[0m15:12:33.346361 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f2048d-58c1-111d-bcad-841491830e86, command-id=01f2048d-58cc-1289-975a-6344581b73c3) - Closing
+[0m15:12:33.348074 [debug] [Thread-3 (]: On test.walmart_project.unique_orders_t_order_id.2d8d10a28b: Close
+[0m15:12:33.349130 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-58c1-111d-bcad-841491830e86) - Closing
+[0m15:12:33.436708 [info ] [Thread-3 (]: 13 of 14 PASS unique_orders_t_order_id ......................................... [[32mPASS[0m in 0.82s]
+[0m15:12:33.438471 [debug] [Thread-3 (]: Finished running node test.walmart_project.unique_orders_t_order_id.2d8d10a28b
+[0m15:12:33.439595 [debug] [Thread-3 (]: Began running node test.walmart_project.unique_products_t_product_id.df1897612f
+[0m15:12:33.440608 [info ] [Thread-3 (]: 14 of 14 START test unique_products_t_product_id ............................... [RUN]
+[0m15:12:33.442187 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.unique_products_t_product_id.df1897612f) - Creating connection
+[0m15:12:33.443089 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.unique_products_t_product_id.df1897612f'
+[0m15:12:33.443725 [debug] [Thread-3 (]: Began compiling node test.walmart_project.unique_products_t_product_id.df1897612f
+[0m15:12:33.460753 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.unique_products_t_product_id.df1897612f"
+[0m15:12:33.461895 [debug] [Thread-3 (]: Began executing node test.walmart_project.unique_products_t_product_id.df1897612f
+[0m15:12:33.464519 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.unique_products_t_product_id.df1897612f"
+[0m15:12:33.465439 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.unique_products_t_product_id.df1897612f"
+[0m15:12:33.466192 [debug] [Thread-3 (]: On test.walmart_project.unique_products_t_product_id.df1897612f: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "f27d64b7-ca06-4be2-8580-b1d374120c28", "node_id": "test.walmart_project.unique_products_t_product_id.df1897612f"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    product_id as unique_field,
+    count(*) as n_records
+
+from `walmart`.`silver_t`.`products_t`
+where product_id is not null
+group by product_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:12:33.466900 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:12:33.606592 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-5939-15d9-9719-53c464699388) - Created
+[0m15:12:34.113563 [debug] [Thread-3 (]: SQL status: OK in 0.650 seconds
+[0m15:12:34.124957 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f2048d-5939-15d9-9719-53c464699388, command-id=01f2048d-5943-107f-9cc9-59c3ad165234) - Closing
+[0m15:12:34.126659 [debug] [Thread-3 (]: On test.walmart_project.unique_products_t_product_id.df1897612f: Close
+[0m15:12:34.127716 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f2048d-5939-15d9-9719-53c464699388) - Closing
+[0m15:12:34.203182 [info ] [Thread-3 (]: 14 of 14 PASS unique_products_t_product_id ..................................... [[32mPASS[0m in 0.76s]
+[0m15:12:34.204825 [debug] [Thread-3 (]: Finished running node test.walmart_project.unique_products_t_product_id.df1897612f
+[0m15:12:34.207108 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=master) - Creating connection
+[0m15:12:34.207770 [debug] [MainThread]: Acquiring new databricks connection 'master'
+[0m15:12:34.208574 [info ] [MainThread]: 
+[0m15:12:34.209182 [info ] [MainThread]: Finished running 14 data tests in 0 hours 0 minutes and 18.90 seconds (18.90s).
+[0m15:12:34.213753 [debug] [MainThread]: Command end result
+[0m15:12:34.288767 [debug] [MainThread]: Wrote artifact WritableManifest to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/manifest.json
+[0m15:12:34.291379 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/semantic_manifest.json
+[0m15:12:34.293415 [debug] [MainThread]: Wrote artifact OsiDocument to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/osi_document.json
+[0m15:12:34.302216 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/run_results.json
+[0m15:12:34.302729 [info ] [MainThread]: 
+[0m15:12:34.303261 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m15:12:34.303784 [info ] [MainThread]: 
+[0m15:12:34.304271 [info ] [MainThread]: Done. PASS=14 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=14
+[0m15:12:34.305114 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 21.952343, "process_in_blocks": "15408", "process_kernel_time": 0.363908, "process_mem_max_rss": "277036", "process_out_blocks": "4744", "process_user_time": 5.493623}
+[0m15:12:34.305837 [debug] [MainThread]: Command `dbt test` succeeded at 15:12:34.305731 after 21.95 seconds
+[0m15:12:34.306303 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b58e0e7ee10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b58c4e94f70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b58c4e95180>]}
+[0m15:12:34.306765 [debug] [MainThread]: Flushing usage events
+[0m15:12:34.510662 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:36:47.343268 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b3d5ae91a90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b3d5d3a4910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b3d599c3b10>]}
+
+
+============================== 15:36:47.346638 | d7f62d15-e037-49d5-896c-1babdf494bd3 ==============================
+[0m15:36:47.346638 [info ] [MainThread]: Running with dbt=1.12.8
+[0m15:36:47.347419 [debug] [MainThread]: running dbt with arguments {'log_path': '/home/tmxcode/Desktop/Data_Project_DBT/walmart_project/logs', 'version_check': 'True', 'log_format': 'default', 'use_experimental_parser': 'False', 'quiet': 'False', 'fail_fast': 'False', 'no_print': 'None', 'warn_error': 'None', 'indirect_selection': 'eager', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '/home/tmxcode/Desktop/Data_Project_DBT/walmart_project', 'maximum_seed_size_mib': '1', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'empty': 'None', 'introspect': 'True', 'invocation_command': 'dbt test', 'static_parser': 'True', 'cache_selected_only': 'False', 'hints_enabled': 'True', 'use_colors': 'True', 'partial_parse': 'True', 'printer_width': '80', 'target_path': 'None', 'debug': 'False'}
+[0m15:36:48.507079 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m15:36:48.507652 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m15:36:48.508157 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m15:36:49.110860 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'd7f62d15-e037-49d5-896c-1babdf494bd3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b3d5abb6b10>]}
+[0m15:36:49.179861 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'd7f62d15-e037-49d5-896c-1babdf494bd3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b3d5abf5040>]}
+[0m15:36:49.180762 [info ] [MainThread]: Registered adapter: databricks=1.13.2
+[0m15:36:49.332360 [debug] [MainThread]: checksum: ee80a3227dd07f0b1adbdf801366f7fe3e9c26ef73bf49e047fe3d079ad3df15, vars: {}, profile: walmart_project, target: dev, version: 1.12.8
+[0m15:36:49.620019 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:36:49.620495 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m15:36:49.620846 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:36:49.633731 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'd7f62d15-e037-49d5-896c-1babdf494bd3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b3d3e79f850>]}
+[0m15:36:49.811474 [debug] [MainThread]: Wrote artifact WritableManifest to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/manifest.json
+[0m15:36:49.813772 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/semantic_manifest.json
+[0m15:36:49.825662 [debug] [MainThread]: Wrote artifact OsiDocument to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/osi_document.json
+[0m15:36:49.843639 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'd7f62d15-e037-49d5-896c-1babdf494bd3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b3d3e403200>]}
+[0m15:36:49.844221 [info ] [MainThread]: Found 8 models, 14 data tests, 6 sources, 791 macros
+[0m15:36:49.844644 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'd7f62d15-e037-49d5-896c-1babdf494bd3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b3d3e5d3930>]}
+[0m15:36:49.847363 [info ] [MainThread]: 
+[0m15:36:49.847801 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:36:49.848213 [info ] [MainThread]: 
+[0m15:36:49.848924 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=master) - Creating connection
+[0m15:36:49.849295 [debug] [MainThread]: Acquiring new databricks connection 'master'
+[0m15:36:49.858880 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=list_walmart_silver_t) - Creating connection
+[0m15:36:49.859931 [debug] [ThreadPool]: Acquiring new databricks connection 'list_walmart_silver_t'
+[0m15:36:49.877204 [debug] [ThreadPool]: Using databricks connection "list_walmart_silver_t"
+[0m15:36:49.877826 [debug] [ThreadPool]: On list_walmart_silver_t: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "d7f62d15-e037-49d5-896c-1babdf494bd3", "connection_name": "list_walmart_silver_t"} */
+
+    
+SELECT
+  table_name,
+  if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+  lower(data_source_format) AS file_format,
+  table_owner,
+  if(
+    table_type IN (
+      'EXTERNAL',
+      'MANAGED',
+      'MANAGED_SHALLOW_CLONE',
+      'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+  ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'walmart'
+  AND table_schema = 'silver_t'
+
+  
+[0m15:36:49.878289 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:36:50.724760 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f20490-bd9c-17ed-a800-68e33465c6ee) - Created
+[0m15:36:53.040552 [debug] [ThreadPool]: SQL status: OK in 3.160 seconds
+[0m15:36:53.056632 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f20490-bd9c-17ed-a800-68e33465c6ee, command-id=01f20490-bdc6-1790-9106-9ce355346bb7) - Closing
+[0m15:36:53.057896 [debug] [ThreadPool]: On list_walmart_silver_t: Close
+[0m15:36:53.058509 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f20490-bd9c-17ed-a800-68e33465c6ee) - Closing
+[0m15:36:53.148309 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=list_walmart_dbt_schema) - Creating connection
+[0m15:36:53.150639 [debug] [ThreadPool]: Acquiring new databricks connection 'list_walmart_dbt_schema'
+[0m15:36:53.153206 [debug] [ThreadPool]: Using databricks connection "list_walmart_dbt_schema"
+[0m15:36:53.154175 [debug] [ThreadPool]: On list_walmart_dbt_schema: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "d7f62d15-e037-49d5-896c-1babdf494bd3", "connection_name": "list_walmart_dbt_schema"} */
+
+    
+SELECT
+  table_name,
+  if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+  lower(data_source_format) AS file_format,
+  table_owner,
+  if(
+    table_type IN (
+      'EXTERNAL',
+      'MANAGED',
+      'MANAGED_SHALLOW_CLONE',
+      'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+  ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'walmart'
+  AND table_schema = 'dbt_schema'
+
+  
+[0m15:36:53.155103 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:36:53.351661 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f20490-bf44-1918-b66b-351d92105242) - Created
+[0m15:36:53.710343 [debug] [ThreadPool]: SQL status: OK in 0.560 seconds
+[0m15:36:53.721698 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f20490-bf44-1918-b66b-351d92105242, command-id=01f20490-bf55-1bbd-ade1-ea745eabaffc) - Closing
+[0m15:36:53.723080 [debug] [ThreadPool]: On list_walmart_dbt_schema: Close
+[0m15:36:53.724001 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f20490-bf44-1918-b66b-351d92105242) - Closing
+[0m15:36:53.804133 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'd7f62d15-e037-49d5-896c-1babdf494bd3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b3d3db75cc0>]}
+[0m15:36:53.808699 [debug] [Thread-3 (]: Began running node test.walmart_project.greater_than_orders_t_total_amount.68f650d56e
+[0m15:36:53.809218 [info ] [Thread-3 (]: 1 of 14 START test greater_than_orders_t_total_amount .......................... [RUN]
+[0m15:36:53.809995 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.greater_than_orders_t_total_amount.68f650d56e) - Creating connection
+[0m15:36:53.810442 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.greater_than_orders_t_total_amount.68f650d56e'
+[0m15:36:53.810937 [debug] [Thread-3 (]: Began compiling node test.walmart_project.greater_than_orders_t_total_amount.68f650d56e
+[0m15:36:53.829220 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.greater_than_orders_t_total_amount.68f650d56e"
+[0m15:36:53.830315 [debug] [Thread-3 (]: Began executing node test.walmart_project.greater_than_orders_t_total_amount.68f650d56e
+[0m15:36:53.852771 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.greater_than_orders_t_total_amount.68f650d56e"
+[0m15:36:53.853768 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.greater_than_orders_t_total_amount.68f650d56e"
+[0m15:36:53.854296 [debug] [Thread-3 (]: On test.walmart_project.greater_than_orders_t_total_amount.68f650d56e: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "d7f62d15-e037-49d5-896c-1babdf494bd3", "node_id": "test.walmart_project.greater_than_orders_t_total_amount.68f650d56e"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+
+select *
+from `walmart`.`silver_t`.`orders_t`
+where total_amount <= 0
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:36:53.854778 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:36:54.005628 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-bfad-1591-b602-5f7e4a2ae57d) - Created
+[0m15:36:55.083162 [debug] [Thread-3 (]: SQL status: OK in 1.230 seconds
+[0m15:36:55.095655 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f20490-bfad-1591-b602-5f7e4a2ae57d, command-id=01f20490-bfb9-1bfd-b8d9-beb0e5a6bb7a) - Closing
+[0m15:36:55.104715 [debug] [Thread-3 (]: On test.walmart_project.greater_than_orders_t_total_amount.68f650d56e: Close
+[0m15:36:55.105819 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-bfad-1591-b602-5f7e4a2ae57d) - Closing
+[0m15:36:55.194945 [info ] [Thread-3 (]: 1 of 14 PASS greater_than_orders_t_total_amount ................................ [[32mPASS[0m in 1.38s]
+[0m15:36:55.196679 [debug] [Thread-3 (]: Finished running node test.walmart_project.greater_than_orders_t_total_amount.68f650d56e
+[0m15:36:55.197774 [debug] [Thread-3 (]: Began running node test.walmart_project.greater_than_products_t_price.4c1c38b750
+[0m15:36:55.198776 [info ] [Thread-3 (]: 2 of 14 START test greater_than_products_t_price ............................... [RUN]
+[0m15:36:55.200373 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.greater_than_products_t_price.4c1c38b750) - Creating connection
+[0m15:36:55.201274 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.greater_than_products_t_price.4c1c38b750'
+[0m15:36:55.202285 [debug] [Thread-3 (]: Began compiling node test.walmart_project.greater_than_products_t_price.4c1c38b750
+[0m15:36:55.214659 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.greater_than_products_t_price.4c1c38b750"
+[0m15:36:55.215692 [debug] [Thread-3 (]: Began executing node test.walmart_project.greater_than_products_t_price.4c1c38b750
+[0m15:36:55.217876 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.greater_than_products_t_price.4c1c38b750"
+[0m15:36:55.218715 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.greater_than_products_t_price.4c1c38b750"
+[0m15:36:55.219300 [debug] [Thread-3 (]: On test.walmart_project.greater_than_products_t_price.4c1c38b750: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "d7f62d15-e037-49d5-896c-1babdf494bd3", "node_id": "test.walmart_project.greater_than_products_t_price.4c1c38b750"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+
+select *
+from `walmart`.`silver_t`.`products_t`
+where price <= 0
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:36:55.219859 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:36:55.361753 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c07e-1b40-903d-1978e2999f36) - Created
+[0m15:36:55.740242 [debug] [Thread-3 (]: SQL status: OK in 0.520 seconds
+[0m15:36:55.746206 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f20490-c07e-1b40-903d-1978e2999f36, command-id=01f20490-c088-1fe4-9606-b2a70c0fac70) - Closing
+[0m15:36:55.747084 [debug] [Thread-3 (]: On test.walmart_project.greater_than_products_t_price.4c1c38b750: Close
+[0m15:36:55.747600 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c07e-1b40-903d-1978e2999f36) - Closing
+[0m15:36:55.822128 [info ] [Thread-3 (]: 2 of 14 PASS greater_than_products_t_price ..................................... [[32mPASS[0m in 0.62s]
+[0m15:36:55.823849 [debug] [Thread-3 (]: Finished running node test.walmart_project.greater_than_products_t_price.4c1c38b750
+[0m15:36:55.824909 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_employees_t_employee_id.f8f9467a05
+[0m15:36:55.825897 [info ] [Thread-3 (]: 3 of 14 START test not_null_employees_t_employee_id ............................ [RUN]
+[0m15:36:55.827331 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_employees_t_employee_id.f8f9467a05) - Creating connection
+[0m15:36:55.828520 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_employees_t_employee_id.f8f9467a05'
+[0m15:36:55.829538 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_employees_t_employee_id.f8f9467a05
+[0m15:36:55.851639 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_employees_t_employee_id.f8f9467a05"
+[0m15:36:55.852443 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_employees_t_employee_id.f8f9467a05
+[0m15:36:55.854202 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_employees_t_employee_id.f8f9467a05"
+[0m15:36:55.854727 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_employees_t_employee_id.f8f9467a05"
+[0m15:36:55.855196 [debug] [Thread-3 (]: On test.walmart_project.not_null_employees_t_employee_id.f8f9467a05: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "d7f62d15-e037-49d5-896c-1babdf494bd3", "node_id": "test.walmart_project.not_null_employees_t_employee_id.f8f9467a05"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select employee_id
+from `walmart`.`silver_t`.`employees_t`
+where employee_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:36:55.855658 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:36:56.067597 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c0e8-1616-87f6-78988029a7fd) - Created
+[0m15:36:56.425323 [debug] [Thread-3 (]: SQL status: OK in 0.570 seconds
+[0m15:36:56.437129 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f20490-c0e8-1616-87f6-78988029a7fd, command-id=01f20490-c0f4-14a3-a77c-2ce8ffe5e3ce) - Closing
+[0m15:36:56.438763 [debug] [Thread-3 (]: On test.walmart_project.not_null_employees_t_employee_id.f8f9467a05: Close
+[0m15:36:56.439823 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c0e8-1616-87f6-78988029a7fd) - Closing
+[0m15:36:56.530575 [info ] [Thread-3 (]: 3 of 14 PASS not_null_employees_t_employee_id .................................. [[32mPASS[0m in 0.70s]
+[0m15:36:56.532217 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_employees_t_employee_id.f8f9467a05
+[0m15:36:56.533300 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_employees_t_first_name.b40d9bc240
+[0m15:36:56.534300 [info ] [Thread-3 (]: 4 of 14 START test not_null_employees_t_first_name ............................. [RUN]
+[0m15:36:56.535762 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_employees_t_first_name.b40d9bc240) - Creating connection
+[0m15:36:56.536768 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_employees_t_first_name.b40d9bc240'
+[0m15:36:56.537758 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_employees_t_first_name.b40d9bc240
+[0m15:36:56.555462 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_employees_t_first_name.b40d9bc240"
+[0m15:36:56.557086 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_employees_t_first_name.b40d9bc240
+[0m15:36:56.560897 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_employees_t_first_name.b40d9bc240"
+[0m15:36:56.562367 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_employees_t_first_name.b40d9bc240"
+[0m15:36:56.563410 [debug] [Thread-3 (]: On test.walmart_project.not_null_employees_t_first_name.b40d9bc240: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "d7f62d15-e037-49d5-896c-1babdf494bd3", "node_id": "test.walmart_project.not_null_employees_t_first_name.b40d9bc240"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select first_name
+from `walmart`.`silver_t`.`employees_t`
+where first_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:36:56.564483 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:36:56.757234 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c14e-1891-877b-b346962cd7de) - Created
+[0m15:36:57.064188 [debug] [Thread-3 (]: SQL status: OK in 0.500 seconds
+[0m15:36:57.076014 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f20490-c14e-1891-877b-b346962cd7de, command-id=01f20490-c15d-1bfc-901c-10cfead44e48) - Closing
+[0m15:36:57.077641 [debug] [Thread-3 (]: On test.walmart_project.not_null_employees_t_first_name.b40d9bc240: Close
+[0m15:36:57.078697 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c14e-1891-877b-b346962cd7de) - Closing
+[0m15:36:57.154912 [info ] [Thread-3 (]: 4 of 14 PASS not_null_employees_t_first_name ................................... [[32mPASS[0m in 0.62s]
+[0m15:36:57.156441 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_employees_t_first_name.b40d9bc240
+[0m15:36:57.157555 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_employees_t_last_name.365c3f1d8c
+[0m15:36:57.158613 [info ] [Thread-3 (]: 5 of 14 START test not_null_employees_t_last_name .............................. [RUN]
+[0m15:36:57.159994 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_employees_t_last_name.365c3f1d8c) - Creating connection
+[0m15:36:57.161000 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_employees_t_last_name.365c3f1d8c'
+[0m15:36:57.161905 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_employees_t_last_name.365c3f1d8c
+[0m15:36:57.181148 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_employees_t_last_name.365c3f1d8c"
+[0m15:36:57.182840 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_employees_t_last_name.365c3f1d8c
+[0m15:36:57.186699 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_employees_t_last_name.365c3f1d8c"
+[0m15:36:57.187962 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_employees_t_last_name.365c3f1d8c"
+[0m15:36:57.189081 [debug] [Thread-3 (]: On test.walmart_project.not_null_employees_t_last_name.365c3f1d8c: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "d7f62d15-e037-49d5-896c-1babdf494bd3", "node_id": "test.walmart_project.not_null_employees_t_last_name.365c3f1d8c"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select last_name
+from `walmart`.`silver_t`.`employees_t`
+where last_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:36:57.190191 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:36:57.331697 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c1aa-118d-a8d5-a9cf0661dec6) - Created
+[0m15:36:57.600276 [debug] [Thread-3 (]: SQL status: OK in 0.410 seconds
+[0m15:36:57.611988 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f20490-c1aa-118d-a8d5-a9cf0661dec6, command-id=01f20490-c1b5-1176-9492-6595a83ed1af) - Closing
+[0m15:36:57.613629 [debug] [Thread-3 (]: On test.walmart_project.not_null_employees_t_last_name.365c3f1d8c: Close
+[0m15:36:57.614689 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c1aa-118d-a8d5-a9cf0661dec6) - Closing
+[0m15:36:57.689322 [info ] [Thread-3 (]: 5 of 14 PASS not_null_employees_t_last_name .................................... [[32mPASS[0m in 0.53s]
+[0m15:36:57.690901 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_employees_t_last_name.365c3f1d8c
+[0m15:36:57.692009 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_orders_t_order_id.b12105be37
+[0m15:36:57.693015 [info ] [Thread-3 (]: 6 of 14 START test not_null_orders_t_order_id .................................. [RUN]
+[0m15:36:57.694421 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_orders_t_order_id.b12105be37) - Creating connection
+[0m15:36:57.695329 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_orders_t_order_id.b12105be37'
+[0m15:36:57.696341 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_orders_t_order_id.b12105be37
+[0m15:36:57.707188 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_orders_t_order_id.b12105be37"
+[0m15:36:57.708226 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_orders_t_order_id.b12105be37
+[0m15:36:57.710441 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_orders_t_order_id.b12105be37"
+[0m15:36:57.711695 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_orders_t_order_id.b12105be37"
+[0m15:36:57.712743 [debug] [Thread-3 (]: On test.walmart_project.not_null_orders_t_order_id.b12105be37: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "d7f62d15-e037-49d5-896c-1babdf494bd3", "node_id": "test.walmart_project.not_null_orders_t_order_id.b12105be37"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from `walmart`.`silver_t`.`orders_t`
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:36:57.713509 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:36:58.034923 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c214-1559-bbd3-24cb5682818d) - Created
+[0m15:36:58.348361 [debug] [Thread-3 (]: SQL status: OK in 0.630 seconds
+[0m15:36:58.360042 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f20490-c214-1559-bbd3-24cb5682818d, command-id=01f20490-c222-1c6c-847a-cd98f901bb6d) - Closing
+[0m15:36:58.361658 [debug] [Thread-3 (]: On test.walmart_project.not_null_orders_t_order_id.b12105be37: Close
+[0m15:36:58.362708 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c214-1559-bbd3-24cb5682818d) - Closing
+[0m15:36:58.445542 [info ] [Thread-3 (]: 6 of 14 PASS not_null_orders_t_order_id ........................................ [[32mPASS[0m in 0.75s]
+[0m15:36:58.447090 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_orders_t_order_id.b12105be37
+[0m15:36:58.448173 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2
+[0m15:36:58.449192 [info ] [Thread-3 (]: 7 of 14 START test not_null_orders_t_payment_method ............................ [RUN]
+[0m15:36:58.450731 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2) - Creating connection
+[0m15:36:58.451558 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2'
+[0m15:36:58.452423 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2
+[0m15:36:58.467950 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2"
+[0m15:36:58.469562 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2
+[0m15:36:58.473119 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2"
+[0m15:36:58.474382 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2"
+[0m15:36:58.475551 [debug] [Thread-3 (]: On test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "d7f62d15-e037-49d5-896c-1babdf494bd3", "node_id": "test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select payment_method
+from `walmart`.`silver_t`.`orders_t`
+where payment_method is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:36:58.476605 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:36:58.629523 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c271-12dc-87a5-df1ac0f0fd3c) - Created
+[0m15:36:58.915599 [debug] [Thread-3 (]: SQL status: OK in 0.440 seconds
+[0m15:36:58.927401 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f20490-c271-12dc-87a5-df1ac0f0fd3c, command-id=01f20490-c27b-1d6b-9e63-6a780d26fba4) - Closing
+[0m15:36:58.929044 [debug] [Thread-3 (]: On test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2: Close
+[0m15:36:58.930112 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c271-12dc-87a5-df1ac0f0fd3c) - Closing
+[0m15:36:59.013503 [info ] [Thread-3 (]: 7 of 14 PASS not_null_orders_t_payment_method .................................. [[32mPASS[0m in 0.56s]
+[0m15:36:59.015177 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_orders_t_payment_method.578ed8c8a2
+[0m15:36:59.016278 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba
+[0m15:36:59.017299 [info ] [Thread-3 (]: 8 of 14 START test not_null_orders_t_total_amount .............................. [RUN]
+[0m15:36:59.018838 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba) - Creating connection
+[0m15:36:59.019898 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba'
+[0m15:36:59.020904 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba
+[0m15:36:59.037521 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba"
+[0m15:36:59.038528 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba
+[0m15:36:59.040646 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba"
+[0m15:36:59.041352 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba"
+[0m15:36:59.041856 [debug] [Thread-3 (]: On test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "d7f62d15-e037-49d5-896c-1babdf494bd3", "node_id": "test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select total_amount
+from `walmart`.`silver_t`.`orders_t`
+where total_amount is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:36:59.042302 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:36:59.189022 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c2c6-15f0-8221-2fb0c4446102) - Created
+[0m15:36:59.466137 [debug] [Thread-3 (]: SQL status: OK in 0.420 seconds
+[0m15:36:59.477884 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f20490-c2c6-15f0-8221-2fb0c4446102, command-id=01f20490-c2d1-1061-8673-a5481b1f98da) - Closing
+[0m15:36:59.479508 [debug] [Thread-3 (]: On test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba: Close
+[0m15:36:59.480567 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c2c6-15f0-8221-2fb0c4446102) - Closing
+[0m15:36:59.570999 [info ] [Thread-3 (]: 8 of 14 PASS not_null_orders_t_total_amount .................................... [[32mPASS[0m in 0.55s]
+[0m15:36:59.572031 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_orders_t_total_amount.9bc7c1dcba
+[0m15:36:59.572675 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_products_t_price.1039e9eb74
+[0m15:36:59.573261 [info ] [Thread-3 (]: 9 of 14 START test not_null_products_t_price ................................... [RUN]
+[0m15:36:59.574623 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_products_t_price.1039e9eb74) - Creating connection
+[0m15:36:59.575687 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_products_t_price.1039e9eb74'
+[0m15:36:59.576690 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_products_t_price.1039e9eb74
+[0m15:36:59.593551 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_products_t_price.1039e9eb74"
+[0m15:36:59.595048 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_products_t_price.1039e9eb74
+[0m15:36:59.597389 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_products_t_price.1039e9eb74"
+[0m15:36:59.598400 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_products_t_price.1039e9eb74"
+[0m15:36:59.599046 [debug] [Thread-3 (]: On test.walmart_project.not_null_products_t_price.1039e9eb74: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "d7f62d15-e037-49d5-896c-1babdf494bd3", "node_id": "test.walmart_project.not_null_products_t_price.1039e9eb74"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select price
+from `walmart`.`silver_t`.`products_t`
+where price is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:36:59.599550 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:36:59.763738 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c31e-11e2-a232-b40b0687f778) - Created
+[0m15:37:00.119420 [debug] [Thread-3 (]: SQL status: OK in 0.520 seconds
+[0m15:37:00.131315 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f20490-c31e-11e2-a232-b40b0687f778, command-id=01f20490-c32c-10f3-a7ee-c3250f15a3ed) - Closing
+[0m15:37:00.133057 [debug] [Thread-3 (]: On test.walmart_project.not_null_products_t_price.1039e9eb74: Close
+[0m15:37:00.134109 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c31e-11e2-a232-b40b0687f778) - Closing
+[0m15:37:00.216699 [info ] [Thread-3 (]: 9 of 14 PASS not_null_products_t_price ......................................... [[32mPASS[0m in 0.64s]
+[0m15:37:00.218355 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_products_t_price.1039e9eb74
+[0m15:37:00.219500 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_products_t_product_id.ce54de85ec
+[0m15:37:00.220536 [info ] [Thread-3 (]: 10 of 14 START test not_null_products_t_product_id ............................. [RUN]
+[0m15:37:00.222129 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_products_t_product_id.ce54de85ec) - Creating connection
+[0m15:37:00.223141 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_products_t_product_id.ce54de85ec'
+[0m15:37:00.224748 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_products_t_product_id.ce54de85ec
+[0m15:37:00.246028 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_products_t_product_id.ce54de85ec"
+[0m15:37:00.247554 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_products_t_product_id.ce54de85ec
+[0m15:37:00.251138 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_products_t_product_id.ce54de85ec"
+[0m15:37:00.252321 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_products_t_product_id.ce54de85ec"
+[0m15:37:00.253355 [debug] [Thread-3 (]: On test.walmart_project.not_null_products_t_product_id.ce54de85ec: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "d7f62d15-e037-49d5-896c-1babdf494bd3", "node_id": "test.walmart_project.not_null_products_t_product_id.ce54de85ec"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select product_id
+from `walmart`.`silver_t`.`products_t`
+where product_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:37:00.254403 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:37:00.413153 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c37f-1132-83b7-1f28f757982f) - Created
+[0m15:37:00.709879 [debug] [Thread-3 (]: SQL status: OK in 0.460 seconds
+[0m15:37:00.716847 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f20490-c37f-1132-83b7-1f28f757982f, command-id=01f20490-c38b-1f78-8be4-c0b1cb3c2a49) - Closing
+[0m15:37:00.717814 [debug] [Thread-3 (]: On test.walmart_project.not_null_products_t_product_id.ce54de85ec: Close
+[0m15:37:00.718375 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c37f-1132-83b7-1f28f757982f) - Closing
+[0m15:37:00.798065 [info ] [Thread-3 (]: 10 of 14 PASS not_null_products_t_product_id ................................... [[32mPASS[0m in 0.58s]
+[0m15:37:00.799671 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_products_t_product_id.ce54de85ec
+[0m15:37:00.800736 [debug] [Thread-3 (]: Began running node test.walmart_project.not_null_products_t_product_name.83672bbfbd
+[0m15:37:00.801722 [info ] [Thread-3 (]: 11 of 14 START test not_null_products_t_product_name ........................... [RUN]
+[0m15:37:00.803322 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.not_null_products_t_product_name.83672bbfbd) - Creating connection
+[0m15:37:00.804173 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.not_null_products_t_product_name.83672bbfbd'
+[0m15:37:00.804857 [debug] [Thread-3 (]: Began compiling node test.walmart_project.not_null_products_t_product_name.83672bbfbd
+[0m15:37:00.818166 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.not_null_products_t_product_name.83672bbfbd"
+[0m15:37:00.818930 [debug] [Thread-3 (]: Began executing node test.walmart_project.not_null_products_t_product_name.83672bbfbd
+[0m15:37:00.820631 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.not_null_products_t_product_name.83672bbfbd"
+[0m15:37:00.821374 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.not_null_products_t_product_name.83672bbfbd"
+[0m15:37:00.822225 [debug] [Thread-3 (]: On test.walmart_project.not_null_products_t_product_name.83672bbfbd: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "d7f62d15-e037-49d5-896c-1babdf494bd3", "node_id": "test.walmart_project.not_null_products_t_product_name.83672bbfbd"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select product_name
+from `walmart`.`silver_t`.`products_t`
+where product_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:37:00.822719 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:37:01.003036 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c3db-183f-ace8-bef0ec17edbf) - Created
+[0m15:37:01.280083 [debug] [Thread-3 (]: SQL status: OK in 0.460 seconds
+[0m15:37:01.291842 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f20490-c3db-183f-ace8-bef0ec17edbf, command-id=01f20490-c3e5-1d70-999e-d1d26c8aabc3) - Closing
+[0m15:37:01.293433 [debug] [Thread-3 (]: On test.walmart_project.not_null_products_t_product_name.83672bbfbd: Close
+[0m15:37:01.294525 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c3db-183f-ace8-bef0ec17edbf) - Closing
+[0m15:37:01.373959 [info ] [Thread-3 (]: 11 of 14 PASS not_null_products_t_product_name ................................. [[32mPASS[0m in 0.57s]
+[0m15:37:01.375546 [debug] [Thread-3 (]: Finished running node test.walmart_project.not_null_products_t_product_name.83672bbfbd
+[0m15:37:01.376630 [debug] [Thread-3 (]: Began running node test.walmart_project.unique_employees_t_employee_id.b1107b6654
+[0m15:37:01.377654 [info ] [Thread-3 (]: 12 of 14 START test unique_employees_t_employee_id ............................. [RUN]
+[0m15:37:01.379007 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.unique_employees_t_employee_id.b1107b6654) - Creating connection
+[0m15:37:01.380010 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.unique_employees_t_employee_id.b1107b6654'
+[0m15:37:01.380900 [debug] [Thread-3 (]: Began compiling node test.walmart_project.unique_employees_t_employee_id.b1107b6654
+[0m15:37:01.402185 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.unique_employees_t_employee_id.b1107b6654"
+[0m15:37:01.403789 [debug] [Thread-3 (]: Began executing node test.walmart_project.unique_employees_t_employee_id.b1107b6654
+[0m15:37:01.407392 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.unique_employees_t_employee_id.b1107b6654"
+[0m15:37:01.408523 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.unique_employees_t_employee_id.b1107b6654"
+[0m15:37:01.409640 [debug] [Thread-3 (]: On test.walmart_project.unique_employees_t_employee_id.b1107b6654: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "d7f62d15-e037-49d5-896c-1babdf494bd3", "node_id": "test.walmart_project.unique_employees_t_employee_id.b1107b6654"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    employee_id as unique_field,
+    count(*) as n_records
+
+from `walmart`.`silver_t`.`employees_t`
+where employee_id is not null
+group by employee_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:37:01.410703 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:37:01.594465 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c431-1e13-b28a-82a4ddca1095) - Created
+[0m15:37:01.913136 [debug] [Thread-3 (]: SQL status: OK in 0.500 seconds
+[0m15:37:01.925003 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f20490-c431-1e13-b28a-82a4ddca1095, command-id=01f20490-c440-1b8a-8443-7cdf38fcb492) - Closing
+[0m15:37:01.926638 [debug] [Thread-3 (]: On test.walmart_project.unique_employees_t_employee_id.b1107b6654: Close
+[0m15:37:01.927698 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c431-1e13-b28a-82a4ddca1095) - Closing
+[0m15:37:02.014683 [info ] [Thread-3 (]: 12 of 14 PASS unique_employees_t_employee_id ................................... [[32mPASS[0m in 0.64s]
+[0m15:37:02.016292 [debug] [Thread-3 (]: Finished running node test.walmart_project.unique_employees_t_employee_id.b1107b6654
+[0m15:37:02.017375 [debug] [Thread-3 (]: Began running node test.walmart_project.unique_orders_t_order_id.2d8d10a28b
+[0m15:37:02.018397 [info ] [Thread-3 (]: 13 of 14 START test unique_orders_t_order_id ................................... [RUN]
+[0m15:37:02.019779 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.unique_orders_t_order_id.2d8d10a28b) - Creating connection
+[0m15:37:02.020983 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.unique_orders_t_order_id.2d8d10a28b'
+[0m15:37:02.021898 [debug] [Thread-3 (]: Began compiling node test.walmart_project.unique_orders_t_order_id.2d8d10a28b
+[0m15:37:02.038175 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.unique_orders_t_order_id.2d8d10a28b"
+[0m15:37:02.039744 [debug] [Thread-3 (]: Began executing node test.walmart_project.unique_orders_t_order_id.2d8d10a28b
+[0m15:37:02.042934 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.unique_orders_t_order_id.2d8d10a28b"
+[0m15:37:02.044217 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.unique_orders_t_order_id.2d8d10a28b"
+[0m15:37:02.045274 [debug] [Thread-3 (]: On test.walmart_project.unique_orders_t_order_id.2d8d10a28b: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "d7f62d15-e037-49d5-896c-1babdf494bd3", "node_id": "test.walmart_project.unique_orders_t_order_id.2d8d10a28b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    order_id as unique_field,
+    count(*) as n_records
+
+from `walmart`.`silver_t`.`orders_t`
+where order_id is not null
+group by order_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:37:02.046372 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:37:02.190242 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c491-1091-b9f2-ce0c00e7be92) - Created
+[0m15:37:02.483464 [debug] [Thread-3 (]: SQL status: OK in 0.440 seconds
+[0m15:37:02.495140 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f20490-c491-1091-b9f2-ce0c00e7be92, command-id=01f20490-c49b-1a23-8ed1-70d199a5acc0) - Closing
+[0m15:37:02.496738 [debug] [Thread-3 (]: On test.walmart_project.unique_orders_t_order_id.2d8d10a28b: Close
+[0m15:37:02.497781 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c491-1091-b9f2-ce0c00e7be92) - Closing
+[0m15:37:02.578092 [info ] [Thread-3 (]: 13 of 14 PASS unique_orders_t_order_id ......................................... [[32mPASS[0m in 0.56s]
+[0m15:37:02.579797 [debug] [Thread-3 (]: Finished running node test.walmart_project.unique_orders_t_order_id.2d8d10a28b
+[0m15:37:02.580858 [debug] [Thread-3 (]: Began running node test.walmart_project.unique_products_t_product_id.df1897612f
+[0m15:37:02.581889 [info ] [Thread-3 (]: 14 of 14 START test unique_products_t_product_id ............................... [RUN]
+[0m15:37:02.583351 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=test.walmart_project.unique_products_t_product_id.df1897612f) - Creating connection
+[0m15:37:02.584355 [debug] [Thread-3 (]: Acquiring new databricks connection 'test.walmart_project.unique_products_t_product_id.df1897612f'
+[0m15:37:02.585207 [debug] [Thread-3 (]: Began compiling node test.walmart_project.unique_products_t_product_id.df1897612f
+[0m15:37:02.600865 [debug] [Thread-3 (]: Writing injected SQL for node "test.walmart_project.unique_products_t_product_id.df1897612f"
+[0m15:37:02.602474 [debug] [Thread-3 (]: Began executing node test.walmart_project.unique_products_t_product_id.df1897612f
+[0m15:37:02.606155 [debug] [Thread-3 (]: Writing runtime sql for node "test.walmart_project.unique_products_t_product_id.df1897612f"
+[0m15:37:02.607393 [debug] [Thread-3 (]: Using databricks connection "test.walmart_project.unique_products_t_product_id.df1897612f"
+[0m15:37:02.608349 [debug] [Thread-3 (]: On test.walmart_project.unique_products_t_product_id.df1897612f: /* {"app": "dbt", "dbt_version": "1.12.8", "dbt_databricks_version": "1.13.2", "databricks_sql_connector_version": "4.9.0", "profile_name": "walmart_project", "target_name": "dev", "invocation_id": "d7f62d15-e037-49d5-896c-1babdf494bd3", "node_id": "test.walmart_project.unique_products_t_product_id.df1897612f"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    product_id as unique_field,
+    count(*) as n_records
+
+from `walmart`.`silver_t`.`products_t`
+where product_id is not null
+group by product_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:37:02.609075 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:37:02.750536 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c4e6-1b3e-b656-9974216b8b42) - Created
+[0m15:37:03.016657 [debug] [Thread-3 (]: SQL status: OK in 0.410 seconds
+[0m15:37:03.028340 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f20490-c4e6-1b3e-b656-9974216b8b42, command-id=01f20490-c4ef-1e0e-b336-1122959a58db) - Closing
+[0m15:37:03.029956 [debug] [Thread-3 (]: On test.walmart_project.unique_products_t_product_id.df1897612f: Close
+[0m15:37:03.031017 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f20490-c4e6-1b3e-b656-9974216b8b42) - Closing
+[0m15:37:03.100925 [info ] [Thread-3 (]: 14 of 14 PASS unique_products_t_product_id ..................................... [[32mPASS[0m in 0.52s]
+[0m15:37:03.102563 [debug] [Thread-3 (]: Finished running node test.walmart_project.unique_products_t_product_id.df1897612f
+[0m15:37:03.105242 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=master) - Creating connection
+[0m15:37:03.106186 [debug] [MainThread]: Acquiring new databricks connection 'master'
+[0m15:37:03.107505 [info ] [MainThread]: 
+[0m15:37:03.108280 [info ] [MainThread]: Finished running 14 data tests in 0 hours 0 minutes and 13.26 seconds (13.26s).
+[0m15:37:03.113705 [debug] [MainThread]: Command end result
+[0m15:37:03.205034 [debug] [MainThread]: Wrote artifact WritableManifest to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/manifest.json
+[0m15:37:03.207273 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/semantic_manifest.json
+[0m15:37:03.209308 [debug] [MainThread]: Wrote artifact OsiDocument to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/osi_document.json
+[0m15:37:03.218106 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/tmxcode/Desktop/Data_Project_DBT/walmart_project/target/run_results.json
+[0m15:37:03.218599 [info ] [MainThread]: 
+[0m15:37:03.219125 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m15:37:03.219660 [info ] [MainThread]: 
+[0m15:37:03.220113 [info ] [MainThread]: Done. PASS=14 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=14
+[0m15:37:03.220968 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 15.960964, "process_in_blocks": "0", "process_kernel_time": 0.365909, "process_mem_max_rss": "276976", "process_out_blocks": "4720", "process_user_time": 5.381378}
+[0m15:37:03.221723 [debug] [MainThread]: Command `dbt test` succeeded at 15:37:03.221612 after 15.96 seconds
+[0m15:37:03.222193 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b3d59c96e10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b3d3d228ec0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b3d3d2281b0>]}
+[0m15:37:03.222647 [debug] [MainThread]: Flushing usage events
+[0m15:37:03.418038 [debug] [MainThread]: An error was encountered while trying to flush usage events

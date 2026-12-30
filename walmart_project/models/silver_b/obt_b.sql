@@ -16,7 +16,7 @@
         "alias": "o"
     },
     {
-        "table" "walmart.silver_t.customers_t",
+        "table": "walmart.silver_t.customers_t",
         "columns" : """
             c.customer_id,
             c.first_name AS customer_first_name,
@@ -44,7 +44,7 @@
             oi.created_timestamp as order_item_created_timestamp,
             oi.updated_timestamp as order_item_updated_timestamp,
             oi.is_active as order_item_is_active,
-            oi.processed_at as order_item_processed_at,
+            oi.processed_at as order_item_processed_at
         """,
         "alias": "oi",
         "join_condition": "o.order_id = oi.order_id"
@@ -95,7 +95,7 @@
             e.processed_at as employee_processed_at
         """,
         "alias": "e",
-        "join_condition": "o.employee_id = e.employee_id"   
+        "join_condition": "o.store_id = e.store_id"  
     }
 
 ]%}
@@ -106,9 +106,11 @@ SELECT
     {% endfor %}
 FROM
     {% for config in configs %}
-        {{ config.table }} AS {{ config.alias }}
+        {% if loop.first %}
+            {{ config.table }} AS {{ config.alias }}
+        {% endif %}
         {% if not loop.first %}
-            JOIN {{ config.table }} AS {{ config.alias }}
+            LEFT JOIN {{ config.table }} AS {{ config.alias }}
             ON {{ config.join_condition }}
         {% endif %}
     {% endfor %}    
